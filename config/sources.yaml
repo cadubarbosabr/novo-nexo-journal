@@ -1,0 +1,125 @@
+# Fontes iniciais do Radar Útil.
+# Regra editorial: nenhuma fonte é assumida como livre de política; o filtro político
+# é aplicado item a item. Apenas feeds verificados como RSS/Atom válidos ficam habilitados.
+
+sources:
+  - name: "Nature"
+    url: "https://www.nature.com/nature.rss"
+    categories: ["science", "health"]
+    language: "en"
+    source_type: "rss"
+    reliability: "A"
+    enabled: true
+
+  - name: "ScienceDaily"
+    url: "https://www.sciencedaily.com/rss/all.xml"
+    categories: ["science", "health", "technology"]
+    language: "en"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true
+
+  - name: "MIT Technology Review"
+    url: "https://www.technologyreview.com/feed/"
+    categories: ["technology", "science"]
+    language: "en"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true
+
+  - name: "Ars Technica"
+    url: "https://feeds.arstechnica.com/arstechnica/index"
+    categories: ["technology", "science"]
+    language: "en"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true
+
+  - name: "The Verge"
+    url: "https://www.theverge.com/rss/index.xml"
+    categories: ["technology", "sports_entertainment"]
+    language: "en"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true
+
+  - name: "Wired"
+    url: "https://www.wired.com/feed/rss"
+    categories: ["technology", "science"]
+    language: "en"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true
+
+  - name: "IEEE Spectrum"
+    url: "https://spectrum.ieee.org/feeds/feed.rss"
+    categories: ["technology", "energy", "science"]
+    language: "en"
+    source_type: "rss"
+    reliability: "A"
+    enabled: false
+    notes: "Desabilitado na verificação inicial por falha de resolução DNS (getaddrinfo failed)."
+
+  - name: "TechCrunch"
+    url: "https://techcrunch.com/feed/"
+    categories: ["technology", "markets"]
+    language: "en"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true
+
+  - name: "NASA Breaking News"
+    url: "https://www.nasa.gov/rss/dyn/breaking_news.rss"
+    categories: ["science"]
+    language: "en"
+    source_type: "rss"
+    reliability: "A"
+    enabled: true
+
+  - name: "Phys.org"
+    url: "https://phys.org/rss-feed/"
+    categories: ["science", "energy", "technology"]
+    language: "en"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true
+
+  - name: "Pesquisa FAPESP"
+    url: "https://revistapesquisa.fapesp.br/feed/"
+    categories: ["science", "health", "technology"]
+    language: "pt-BR"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true
+
+  - name: "Tecnoblog"
+    url: "https://tecnoblog.net/feed/"
+    categories: ["technology"]
+    language: "pt-BR"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true
+
+  - name: "InfoMoney"
+    url: "https://www.infomoney.com.br/feed/"
+    categories: ["markets", "energy"]
+    language: "pt-BR"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true
+
+  - name: "Vatican News (Português)"
+    url: "https://www.vaticannews.va/pt.rss.xml"
+    categories: ["catholic"]
+    language: "pt-BR"
+    source_type: "rss"
+    reliability: "A"
+    enabled: true
+
+  - name: "ge (Esportes)"
+    url: "https://ge.globo.com/rss/ge/"
+    categories: ["sports_entertainment"]
+    language: "pt-BR"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true

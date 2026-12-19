@@ -1,0 +1,43 @@
+# Ambiente virtual e Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Segredos e variáveis locais
+.env
+.env.local
+.env.*.local
+
+# Banco de dados local
+data/*
+!data/.gitkeep
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/*
+!logs/.gitkeep
+*.log
+
+# Edições geradas localmente (HTML e PDF) e pasta temporária de deploy
+output/*
+!output/.gitkeep
+site/
+*.pdf
+
+# Arquivos de IDE e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

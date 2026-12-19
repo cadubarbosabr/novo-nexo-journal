@@ -1,0 +1,110 @@
+name: Edição Diária Novo Nexo (GitHub Pages)
+
+on:
+  schedule:
+    # Roda todo dia às 07:17 BRT (10:17 UTC) para evitar fila de minuto cheio
+    - cron: "17 10 * * *"
+  workflow_dispatch:
+    inputs:
+      period:
+        description: "Janela de coleta (ex.: 24h, 48h, 7d)"
+        required: false
+        default: "24h"
+        type: string
+      force_collect:
+        description: "Coletar novamente mesmo se já existir edição de hoje"
+        required: false
+        default: false
+        type: boolean
+  push:
+    branches:
+      - main
+    paths:
+      - "editions/**"
+      - "radar/templates/atlas_broadsheet.html"
+      - "radar/publishers/html_generator.py"
+      - "scripts/build_pages.py"
+      - "config/**"
+      - ".github/workflows/daily-edition.yml"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-novo-nexo"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      TZ: America/Sao_Paulo
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Instalar dependências
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Coletar e salvar edição do dia (quando agendado ou manual)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          TODAY=$(date +%Y-%m-%d)
+          FORCE="${{ inputs.force_collect }}"
+          PERIOD="${{ inputs.period || '24h' }}"
+          TARGET="editions/${TODAY}.json"
+
+          if [ -f "$TARGET" ] && [ "$FORCE" != "true" ] && [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "Edição ${TARGET} já existe (possível revisão manual). Mantendo arquivo atual."
+            exit 0
+          fi
+
+          mkdir -p editions data output logs
+          python main.py generate --period "$PERIOD"
+          cp data/latest_edition.json "$TARGET"
+          echo "Edição salva em $TARGET"
+
+      - name: Montar site estático (Atlas Broadsheet)
+        run: python scripts/build_pages.py
+
+      - name: Salvar histórico em editions/ (evita pausa de 60 dias do cron)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add editions/
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração nova em editions/."
+          else
+            TODAY=$(date +%Y-%m-%d)
+            git commit -m "edition: publica edição ${TODAY} [skip ci]"
+            git push origin main
+          fi
+
+      - name: Publicar artefato do GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy para GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

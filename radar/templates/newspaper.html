@@ -1,0 +1,2447 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1b2a41">
+  <title>NOVO NEXO | {{ edition_long_date }}{% if edition.edition_type.value == 'demo' %} (EDIÇÃO DE DEMONSTRAÇÃO){% endif %}</title>
+  <meta name="description" content="Novo Nexo: jornal digital factual, sem política, com curadoria editorial de tecnologia, ciência, mercados, energia, saúde e informação útil.">
+  <style>
+    :root {
+      --desk-bg: #272522;
+      --paper: #faf6ee;
+      --paper-warm: #f3ecde;
+      --paper-edge: #e5dcc9;
+      --ink: #171614;
+      --ink-soft: #3a3731;
+      --ink-muted: #666055;
+      --rule-heavy: #1a222d;
+      --rule-thin: #cbc2af;
+      --navy: #1b2a41;
+      --gold: #c9a252;
+      --crimson: #8b1e24;
+      --sec-accent: #8b1e24;
+      --sec-tint: rgba(139, 30, 36, 0.055);
+      --crimson-tint: rgba(139, 30, 36, 0.055);
+      --demo-bg: #f6e7c1;
+      --demo-border: #8a4b08;
+      --serif: Georgia, "Times New Roman", "Liberation Serif", Cambria, serif;
+      --display: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Times New Roman", serif;
+      --sans: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      --flip-ms: 620ms;
+      --font-scale: 1;
+    }
+
+    /* Identidade cromática sóbria por caderno (estilo jornal de domingo) */
+    .newspaper-sheet[id^="sec-technology"] {
+      --sec-accent: #184e77;
+      --sec-tint: rgba(24, 78, 119, 0.06);
+    }
+    .newspaper-sheet[id^="sec-science"] {
+      --sec-accent: #1b6352;
+      --sec-tint: rgba(27, 99, 82, 0.06);
+    }
+    .newspaper-sheet[id^="sec-markets"] {
+      --sec-accent: #935a12;
+      --sec-tint: rgba(147, 90, 18, 0.065);
+    }
+    .newspaper-sheet[id^="sec-energy"] {
+      --sec-accent: #a2431d;
+      --sec-tint: rgba(162, 67, 29, 0.06);
+    }
+    .newspaper-sheet[id^="sec-health"] {
+      --sec-accent: #1f6f78;
+      --sec-tint: rgba(31, 111, 120, 0.06);
+    }
+    .newspaper-sheet[id^="sec-sports_entertainment"] {
+      --sec-accent: #a6232b;
+      --sec-tint: rgba(166, 35, 43, 0.06);
+    }
+    .newspaper-sheet[id^="sec-catholic"] {
+      --sec-accent: #5e2c6d;
+      --sec-tint: rgba(94, 44, 109, 0.06);
+    }
+    .newspaper-sheet[id="page-radar"] {
+      --sec-accent: #22485c;
+      --sec-tint: rgba(34, 72, 92, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      font-size: calc(15.5px * var(--font-scale));
+      overflow-x: clip;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--desk-bg);
+      background-image:
+        radial-gradient(ellipse at 50% 0%, #3a352e 0%, #272420 55%, #1c1a17 100%);
+      color: var(--ink);
+      font-family: var(--serif);
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      overflow-x: clip;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--ink);
+      color: #fff;
+      padding: 0.5rem 0.9rem;
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      z-index: 300;
+    }
+    .skip-link:focus { left: 0.75rem; top: 0.75rem; }
+
+    a {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: rgba(122, 28, 28, 0.45);
+      text-underline-offset: 2px;
+    }
+    a:hover, a:focus-visible {
+      color: var(--crimson);
+      text-decoration-color: var(--crimson);
+      outline: none;
+    }
+
+    /* Controles elegantes na mesa escura (destaca o papel do jornal) */
+    .desk-controls {
+      position: sticky;
+      top: 0;
+      z-index: 120;
+      max-width: 1460px;
+      margin: 0 auto 0.35rem;
+      padding: 0.55rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      font-family: var(--sans);
+      font-size: 12.5px;
+      color: #e6dfd1;
+      background: rgba(29, 27, 24, 0.9);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(201, 162, 82, 0.32);
+    }
+
+    .desk-controls-group {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .desk-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: rgba(250, 246, 238, 0.08);
+      border: 1px solid rgba(201, 162, 82, 0.45);
+      border-radius: 2px;
+      color: #f4eee1;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      padding: 5px 11px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      cursor: pointer;
+      transition: background 140ms ease, color 140ms ease, border-color 140ms ease, transform 90ms ease;
+    }
+
+    .desk-btn:hover:not(:disabled),
+    .desk-btn:focus-visible:not(:disabled) {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #171614;
+      outline: none;
+    }
+
+    .desk-btn:active:not(:disabled) {
+      transform: translateY(1px);
+    }
+
+    .desk-btn:disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+
+    .desk-btn.is-muted {
+      opacity: 0.68;
+      border-style: dashed;
+    }
+
+    .desk-btn svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    .desk-status {
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0 0.35rem;
+      color: var(--gold);
+    }
+
+    .desk-hint {
+      color: #b7ae9c;
+      font-size: 0.73rem;
+      margin-right: 0.2rem;
+    }
+
+    .desk-brand-mobile {
+      display: none;
+      align-items: center;
+      gap: 0.45rem;
+      min-width: 0;
+    }
+
+    .desk-brand-mobile strong {
+      font-family: var(--display);
+      font-size: 14px;
+      letter-spacing: 0.07em;
+      color: #f8f2e4;
+      white-space: nowrap;
+    }
+
+    .font-size-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .desk-btn.btn-compact {
+      padding: 5px 8px;
+      min-width: 32px;
+      justify-content: center;
+    }
+
+    /* Barra fina de progresso de leitura acoplada ao topo */
+    .reading-progress {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 2.5px;
+      background: rgba(250, 246, 238, 0.08);
+      pointer-events: none;
+    }
+
+    .reading-progress-fill {
+      height: 100%;
+      width: 10%;
+      background: linear-gradient(90deg, var(--gold), #e4c174);
+      transition: width 220ms ease;
+    }
+
+    /* Barra de navegação fixa no rodapé (ativa em telas <= 1080px) */
+    .mobile-bottom-bar {
+      display: none;
+    }
+
+    /* Gaveta / Sumário de cadernos (mobile e desktop) */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(12, 11, 9, 0.62);
+      backdrop-filter: blur(3px);
+      -webkit-backdrop-filter: blur(3px);
+      z-index: 240;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 200ms ease;
+    }
+    .drawer-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .cadernos-drawer {
+      position: fixed;
+      left: 50%;
+      bottom: 0;
+      transform: translate(-50%, 104%);
+      width: min(520px, 100%);
+      max-height: 78vh;
+      background: var(--paper);
+      color: var(--ink);
+      border-top: 3px solid var(--navy);
+      border-radius: 14px 14px 0 0;
+      box-shadow: 0 -12px 36px rgba(0, 0, 0, 0.38);
+      z-index: 250;
+      display: flex;
+      flex-direction: column;
+      transition: transform 240ms cubic-bezier(0.2, 0.85, 0.25, 1);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+    .cadernos-drawer.is-open {
+      transform: translate(-50%, 0);
+    }
+
+    .drawer-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.85rem 1.1rem;
+      background: var(--paper-warm);
+      border-bottom: 1px solid var(--rule-thin);
+      border-radius: 12px 12px 0 0;
+    }
+    .drawer-header h2 {
+      margin: 0;
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--navy);
+    }
+    .drawer-close {
+      appearance: none;
+      border: 1px solid var(--rule-thin);
+      background: var(--paper);
+      color: var(--ink);
+      border-radius: 6px;
+      width: 36px;
+      height: 36px;
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .drawer-close:hover, .drawer-close:focus-visible {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+      outline: none;
+    }
+
+    .drawer-list {
+      list-style: none;
+      margin: 0;
+      padding: 0.45rem 0.75rem 0.9rem;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    .drawer-list li + li {
+      border-top: 1px solid var(--rule-thin);
+    }
+    .drawer-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.78rem 0.55rem;
+      min-height: 46px;
+      text-decoration: none;
+      font-family: var(--sans);
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ink);
+      border-radius: 6px;
+    }
+    .drawer-link:hover, .drawer-link:focus-visible {
+      background: var(--paper-warm);
+      color: var(--navy);
+      text-decoration: none;
+    }
+    .drawer-link.is-current {
+      background: rgba(27, 42, 65, 0.08);
+      color: var(--navy);
+    }
+    .drawer-link-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      min-width: 0;
+    }
+    .drawer-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      background: var(--navy);
+    }
+    .drawer-dot.cat-technology { background: #184e77; }
+    .drawer-dot.cat-science { background: #1b6352; }
+    .drawer-dot.cat-markets { background: #935a12; }
+    .drawer-dot.cat-energy { background: #a2431d; }
+    .drawer-dot.cat-health { background: #1f6f78; }
+    .drawer-dot.cat-sports_entertainment { background: #a6232b; }
+    .drawer-dot.cat-catholic { background: #5e2c6d; }
+    .drawer-dot.cat-radar { background: #22485c; }
+    .drawer-pg {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      background: var(--paper-warm);
+      border: 1px solid var(--rule-thin);
+      border-radius: 999px;
+      padding: 0.16rem 0.55rem;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Palco do jornal aberto em folha dupla */
+    .newspaper-desk {
+      max-width: 1460px;
+      margin: 0 auto 2rem;
+      padding: 0.25rem 1.25rem 1.5rem;
+    }
+
+    .book-stage {
+      position: relative;
+      perspective: 2800px;
+      perspective-origin: 50% 45%;
+      touch-action: pan-y;
+    }
+
+    /* Spread = folha dupla aberta (esquerda + direita) */
+    .spread {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--paper);
+      border: 1px solid #b5ac99;
+      box-shadow:
+        0 24px 52px rgba(20, 18, 14, 0.24),
+        0 4px 12px rgba(20, 18, 14, 0.12),
+        -5px 5px 0 -1px #efeae0,
+        -5px 5px 0 0 #b8af9c,
+        -9px 9px 0 -1px #e7e0d2,
+        -9px 9px 0 0 #b3aa96,
+        5px 5px 0 -1px #efeae0,
+        5px 5px 0 0 #b8af9c,
+        9px 9px 0 -1px #e7e0d2,
+        9px 9px 0 0 #b3aa96;
+      position: relative;
+      transform-style: preserve-3d;
+    }
+
+    /* Vinco central do jornal aberto */
+    .spread::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 56px;
+      transform: translateX(-50%);
+      pointer-events: none;
+      z-index: 8;
+      background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(20, 18, 14, 0.03) 30%,
+        rgba(20, 18, 14, 0.14) 49%,
+        rgba(255, 255, 255, 0.35) 51%,
+        rgba(20, 18, 14, 0.04) 68%,
+        transparent 100%
+      );
+    }
+
+    .newspaper-sheet {
+      position: relative;
+      min-width: 0;
+      max-width: 100%;
+      scroll-margin-top: 64px;
+      background-color: var(--paper);
+      background-image:
+        radial-gradient(circle at 20% 15%, rgba(255, 255, 255, 0.55) 0%, transparent 55%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.25) 0%, rgba(212, 202, 182, 0.16) 100%);
+      border-top: 4px solid var(--sec-accent);
+      padding: 1.55rem 2.05rem 2.2rem;
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      backface-visibility: hidden;
+    }
+
+    .section-lead-story,
+    .sub-story {
+      scroll-margin-top: 64px;
+    }
+
+    .newspaper-sheet#page-capa {
+      border-top: 5px solid var(--navy);
+    }
+
+    .newspaper-sheet.sheet-left {
+      padding-right: 2.5rem;
+      border-right: 1px solid rgba(26, 25, 23, 0.11);
+      box-shadow: inset -18px 0 26px -18px rgba(20, 18, 14, 0.12);
+    }
+
+    .newspaper-sheet.sheet-right {
+      padding-left: 2.5rem;
+      box-shadow: inset 18px 0 26px -18px rgba(20, 18, 14, 0.1);
+    }
+
+    .newspaper-sheet.sheet-blank {
+      justify-content: center;
+      align-items: center;
+      color: var(--ink-muted);
+      font-style: italic;
+      font-size: 0.9rem;
+    }
+
+    /* Modo Jornal (Folhear) */
+    body.book-mode .spread {
+      display: none;
+    }
+    body.book-mode .spread.is-active {
+      display: grid;
+      position: relative;
+      z-index: 2;
+    }
+    body.book-mode .spread.is-under {
+      display: grid;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Folha 3D animada virando sobre a dobra central */
+    .flip-leaf {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50%;
+      z-index: 30;
+      pointer-events: none;
+      overflow: hidden;
+      background: var(--paper);
+      border: 1px solid #bdb5a4;
+      backface-visibility: hidden;
+      will-change: transform, opacity;
+    }
+
+    .flip-leaf::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.14) 0%,
+        rgba(255, 255, 255, 0.24) 45%,
+        rgba(0, 0, 0, 0.05) 100%
+      );
+    }
+
+    .flip-leaf.turning-next {
+      right: 0;
+      transform-origin: left center;
+      animation: flipForward var(--flip-ms) cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    }
+
+    .flip-leaf.turning-prev {
+      left: 0;
+      transform-origin: right center;
+      animation: flipBackward var(--flip-ms) cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    }
+
+    @keyframes flipForward {
+      0% {
+        transform: rotateY(0deg);
+        box-shadow: -4px 0 14px rgba(0, 0, 0, 0.12);
+        opacity: 1;
+      }
+      50% {
+        transform: rotateY(-88deg);
+        box-shadow: -20px 10px 38px rgba(0, 0, 0, 0.3);
+        opacity: 0.96;
+      }
+      100% {
+        transform: rotateY(-176deg);
+        box-shadow: 4px 0 12px rgba(0, 0, 0, 0.1);
+        opacity: 0;
+      }
+    }
+
+    @keyframes flipBackward {
+      0% {
+        transform: rotateY(0deg);
+        box-shadow: 4px 0 14px rgba(0, 0, 0, 0.12);
+        opacity: 1;
+      }
+      50% {
+        transform: rotateY(88deg);
+        box-shadow: 20px 10px 38px rgba(0, 0, 0, 0.3);
+        opacity: 0.96;
+      }
+      100% {
+        transform: rotateY(176deg);
+        box-shadow: -4px 0 12px rgba(0, 0, 0, 0.1);
+        opacity: 0;
+      }
+    }
+
+    /* Orelha dobrada nos cantos inferiores para virar folha */
+    .corner-turn {
+      position: absolute;
+      bottom: 0;
+      width: 48px;
+      height: 48px;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      z-index: 20;
+      padding: 0;
+      transition: width 180ms cubic-bezier(0.2, 0.8, 0.2, 1), height 180ms cubic-bezier(0.2, 0.8, 0.2, 1), filter 180ms ease;
+    }
+    .corner-turn.next {
+      right: 0;
+      background: linear-gradient(315deg, #cfc6b2 0%, #e7dfd0 44%, #f4efe4 48%, rgba(20, 18, 14, 0.16) 50%, transparent 53%);
+    }
+    .corner-turn.prev {
+      left: 0;
+      background: linear-gradient(45deg, #cfc6b2 0%, #e7dfd0 44%, #f4efe4 48%, rgba(20, 18, 14, 0.16) 50%, transparent 53%);
+    }
+    .corner-turn:hover, .corner-turn:focus-visible {
+      width: 72px;
+      height: 72px;
+      filter: drop-shadow(-2px -2px 5px rgba(20, 18, 14, 0.14));
+      outline: none;
+    }
+
+    /* Modo contínuo */
+    body.scroll-mode .spread {
+      display: grid;
+      margin-bottom: 1.75rem;
+    }
+    body.scroll-mode .corner-turn { display: none; }
+
+    /* ================= ELEMENTOS DE JORNAL ================= */
+
+    .demo-banner {
+      background: var(--demo-bg);
+      border-top: 2px solid var(--demo-border);
+      border-bottom: 2px solid var(--demo-border);
+      color: #5c3104;
+      padding: 0.55rem 0.85rem;
+      margin-bottom: 0.9rem;
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      text-align: center;
+    }
+
+    /* Masthead (Cabeçalho da Capa) */
+    .masthead {
+      margin-bottom: 0.85rem;
+    }
+
+    .masthead-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 0.75rem;
+      padding-bottom: 0.65rem;
+    }
+
+    .masthead-ear {
+      font-family: var(--sans);
+      font-size: 0.69rem;
+      line-height: 1.38;
+      color: var(--ink-muted);
+      background: var(--paper-warm);
+      border: 1px solid var(--rule-thin);
+      border-top: 2px solid var(--crimson);
+      padding: 0.4rem 0.55rem;
+    }
+    .masthead-ear.right {
+      text-align: right;
+      border-top-color: var(--navy);
+    }
+    .masthead-ear strong {
+      display: block;
+      color: var(--navy);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-family: var(--display);
+      font-size: clamp(2.1rem, 3.4vw, 3.05rem);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      line-height: 1;
+      text-align: center;
+      color: var(--navy);
+      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.8);
+    }
+
+    .masthead-dateline {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      background: var(--navy);
+      color: #f4efe4;
+      border-top: 2px solid var(--gold);
+      border-bottom: 2px solid var(--crimson);
+      padding: 0.36rem 0.75rem;
+      font-family: var(--sans);
+      font-size: 0.71rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .section-index {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.35rem 0.85rem;
+      padding: 0.48rem 0.4rem;
+      background: var(--paper-warm);
+      border-bottom: 1px solid var(--rule-thin);
+      margin-bottom: 1.05rem;
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      color: var(--ink-soft);
+    }
+
+    .section-index a {
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.1rem 0.32rem;
+      border-bottom: 2px solid transparent;
+      transition: border-color 140ms ease, color 140ms ease;
+    }
+    .section-index a:hover {
+      color: var(--crimson);
+      border-bottom-color: var(--crimson);
+      text-decoration: none;
+    }
+    .section-index .pg-num {
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    /* Cabeçalho corrente de páginas internas com cor do caderno */
+    .running-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid var(--sec-accent);
+      padding-bottom: 0.38rem;
+      margin-bottom: 0.95rem;
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--ink-muted);
+    }
+
+    .running-head .section-name {
+      color: var(--sec-accent);
+      font-weight: 700;
+    }
+    .running-head .folio-num {
+      background: var(--sec-accent);
+      color: #faf6ee;
+      font-weight: 700;
+      padding: 0.14rem 0.45rem;
+      font-size: 0.68rem;
+      letter-spacing: 0.07em;
+    }
+
+    /* Grid assimétrico da Primeira Página */
+    .front-grid {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 1.35rem;
+      flex: 1;
+    }
+
+    .front-lead {
+      padding-right: 1.25rem;
+      border-right: 1px solid var(--rule-thin);
+    }
+
+    .kicker {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 0.67rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--sec-accent);
+      border-left: 3px solid var(--sec-accent);
+      padding-left: 0.4rem;
+      margin-bottom: 0.32rem;
+    }
+
+    .lead-headline {
+      margin: 0 0 0.45rem;
+      font-family: var(--display);
+      font-size: 1.78rem;
+      font-weight: 700;
+      line-height: 1.14;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .lead-deck {
+      margin: 0 0 0.75rem;
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 0.96rem;
+      line-height: 1.42;
+      color: var(--ink-soft);
+    }
+
+    .lead-columns {
+      column-count: 2;
+      column-gap: 1.2rem;
+      column-rule: 1px solid #ded8c9;
+      text-align: justify;
+      hyphens: auto;
+      font-size: 0.91rem;
+      line-height: 1.56;
+      orphans: 3;
+      widows: 3;
+    }
+
+    .lead-columns p {
+      margin: 0 0 0.65rem;
+    }
+
+    .lead-columns p:first-child::first-letter {
+      float: left;
+      font-family: var(--display);
+      font-size: 2.9rem;
+      line-height: 0.85;
+      padding: 0.22rem 0.42rem 0.18rem;
+      margin: 0.12rem 0.45rem 0.05rem 0;
+      font-weight: 700;
+      color: var(--crimson);
+      background: var(--paper-warm);
+      border: 1px solid var(--rule-thin);
+      border-top: 2px solid var(--crimson);
+    }
+
+    .why-inline {
+      margin-top: 0.72rem;
+      padding: 0.48rem 0.7rem;
+      border-left: 3px solid var(--sec-accent);
+      background: var(--sec-tint);
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      line-height: 1.46;
+      color: var(--ink-soft);
+    }
+    .why-inline strong {
+      color: var(--sec-accent);
+      text-transform: uppercase;
+      font-size: 0.7rem;
+      letter-spacing: 0.06em;
+      margin-right: 0.2rem;
+    }
+
+    .byline-foot {
+      margin-top: 0.55rem;
+      font-family: var(--sans);
+      font-size: 0.73rem;
+      color: var(--ink-muted);
+      line-height: 1.4;
+    }
+
+    .byline-foot .verify-subtle {
+      display: block;
+      font-style: italic;
+      color: #777064;
+      margin-top: 0.15rem;
+    }
+
+    /* Coluna lateral da Capa ("Nesta edição") com moldura editorial suave */
+    .front-rail {
+      background: var(--paper-warm);
+      border: 1px solid var(--rule-thin);
+      border-top: 3px solid var(--navy);
+      padding: 0.85rem 0.95rem;
+    }
+
+    .front-rail-title {
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: var(--navy);
+      border-bottom: 1px solid var(--rule-thin);
+      padding-bottom: 0.35rem;
+      margin: 0 0 0.75rem;
+    }
+
+    .rail-item {
+      padding-bottom: 0.75rem;
+      margin-bottom: 0.75rem;
+      border-bottom: 1px solid var(--rule-thin);
+    }
+    .rail-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .rail-item h3 {
+      margin: 0 0 0.25rem;
+      font-family: var(--display);
+      font-size: 1.02rem;
+      line-height: 1.24;
+    }
+    .rail-item h3 a {
+      text-decoration: none;
+    }
+    .rail-item h3 a:hover {
+      color: var(--crimson);
+      text-decoration: underline;
+    }
+
+    .rail-item p {
+      margin: 0;
+      font-size: 0.82rem;
+      line-height: 1.42;
+      color: var(--ink-soft);
+    }
+
+    .rail-jump {
+      display: inline-block;
+      margin-top: 0.25rem;
+      font-family: var(--sans);
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--crimson);
+      text-decoration: none;
+    }
+
+    /* Nota editorial na base da capa com moldura dupla clássica */
+    .editor-note {
+      margin-top: 1.05rem;
+      padding: 0.7rem 0.9rem;
+      background: var(--paper-warm);
+      border: 1px solid var(--rule-thin);
+      border-top: 2px solid var(--navy);
+      border-bottom: 2px solid var(--crimson);
+      font-size: 0.82rem;
+      line-height: 1.48;
+      color: var(--ink-soft);
+    }
+    .editor-note strong {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      background: var(--navy);
+      color: #faf6ee;
+      padding: 0.1rem 0.42rem;
+      margin-right: 0.45rem;
+    }
+
+    /* Páginas internas: 1 destaque no topo + até 2 matérias em colunas abaixo */
+    .section-lead-story {
+      padding-bottom: 1rem;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid var(--sec-accent);
+    }
+
+    .section-lead-story .story-title {
+      margin: 0 0 0.35rem;
+      font-family: var(--display);
+      font-size: 1.42rem;
+      line-height: 1.18;
+      color: var(--ink);
+    }
+
+    .section-lead-story .story-body-cols {
+      column-count: 2;
+      column-gap: 1.2rem;
+      column-rule: 1px solid #ded8c9;
+      text-align: justify;
+      hyphens: auto;
+      font-size: 0.9rem;
+      line-height: 1.54;
+      orphans: 3;
+      widows: 3;
+    }
+
+    .section-sub-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0 1.25rem;
+      flex: 1;
+    }
+
+    .section-sub-grid.single-sub {
+      grid-template-columns: 1fr;
+    }
+
+    .sub-story {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .section-sub-grid:not(.single-sub) .sub-story:first-child {
+      padding-right: 1.15rem;
+      border-right: 1px solid var(--rule-thin);
+    }
+
+    .sub-story .story-title {
+      margin: 0 0 0.3rem;
+      font-family: var(--display);
+      font-size: 1.1rem;
+      line-height: 1.24;
+      color: var(--ink);
+    }
+
+    .story-subtitle {
+      margin: 0 0 0.45rem;
+      font-style: italic;
+      font-size: 0.86rem;
+      line-height: 1.38;
+      color: var(--ink-soft);
+    }
+
+    .story-body {
+      margin: 0 0 0.5rem;
+      text-align: justify;
+      hyphens: auto;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      color: var(--ink);
+    }
+
+    .story-meta-line {
+      font-family: var(--sans);
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--sec-accent);
+      margin-bottom: 0.3rem;
+    }
+
+    /* Descobertas e Tendências */
+    .editorial-block-heading {
+      font-family: var(--sans);
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      background: var(--sec-tint);
+      border-top: 2px solid var(--sec-accent);
+      border-bottom: 1px solid var(--rule-thin);
+      padding: 0.36rem 0.6rem;
+      margin: 0 0 0.85rem;
+      color: var(--sec-accent);
+    }
+
+    .brief-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .brief-entry {
+      padding-bottom: 0.7rem;
+      border-bottom: 1px solid var(--rule-thin);
+    }
+    .brief-entry:last-child { border-bottom: none; }
+
+    .brief-entry h3 {
+      margin: 0 0 0.22rem;
+      font-family: var(--display);
+      font-size: 1rem;
+      line-height: 1.26;
+    }
+    .brief-entry p {
+      margin: 0.2rem 0;
+      font-size: 0.84rem;
+      line-height: 1.45;
+      color: var(--ink-soft);
+      text-align: justify;
+    }
+
+    /* Tabela minimalista de fontes consultadas */
+    table.audit-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--sans);
+      font-size: 0.74rem;
+      margin-top: 0.25rem;
+    }
+    table.audit-table th,
+    table.audit-table td {
+      border-bottom: 1px solid var(--rule-thin);
+      padding: 0.35rem 0.45rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    table.audit-table th {
+      border-top: 1px solid var(--rule-heavy);
+      border-bottom: 1px solid var(--rule-heavy);
+      text-transform: uppercase;
+      font-size: 0.68rem;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+    }
+    table.audit-table tbody tr:hover {
+      background: rgba(20, 18, 14, 0.03);
+    }
+    table.audit-table td:last-child,
+    table.audit-table th:last-child {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .colophon {
+      margin-top: auto;
+      padding-top: 0.8rem;
+      border-top: 2px solid var(--rule-heavy);
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .empty-state {
+      padding: 2rem 1rem;
+      text-align: center;
+      border-top: 1px solid var(--rule-thin);
+      border-bottom: 1px solid var(--rule-thin);
+      margin: 1rem 0;
+    }
+
+    /* Responsivo: abaixo de 1080px vira leitura mobile/tablet de página única */
+    @keyframes mobilePageInNext {
+      from { opacity: 0; transform: translateX(22px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes mobilePageInPrev {
+      from { opacity: 0; transform: translateX(-22px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    /* Se o visualizador bloquear JS (ex.: iOS Quick Look / WhatsApp / Drive App),
+       oculta os controles JS e mantém o desfolhar lateral nativo em CSS Scroll Snap. */
+    body.no-js .desk-controls,
+    body.no-js .mobile-bottom-bar {
+      display: none !important;
+    }
+
+    @media (max-width: 1080px) {
+      .desk-controls {
+        margin: 0;
+        padding: 8px 10px;
+        gap: 6px;
+        flex-wrap: nowrap;
+      }
+      .desk-nav-desktop,
+      .desk-hint {
+        display: none;
+      }
+      .desk-brand-mobile {
+        display: flex;
+        flex-shrink: 0;
+        gap: 6px;
+      }
+      .desk-controls-group {
+        gap: 5px;
+        flex-wrap: nowrap;
+        flex-shrink: 0;
+      }
+      .desk-btn {
+        min-height: 36px;
+        padding: 6px 9px;
+        font-size: 12px;
+        border-radius: 6px;
+      }
+      .desk-btn.btn-compact {
+        padding: 6px 8px;
+        min-width: 34px;
+      }
+      .desk-btn .btn-label-desktop {
+        display: none;
+      }
+
+      .newspaper-desk {
+        padding: 0;
+        margin: 0;
+        max-width: 100%;
+      }
+
+      /* DESFOLHAR LATERAL NATIVO (100% CSS Scroll Snap — funciona com e sem JavaScript!) */
+      body:not(.scroll-mode) .book-stage {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+        perspective: none;
+        scrollbar-width: none;
+      }
+      body:not(.scroll-mode) .book-stage::-webkit-scrollbar {
+        display: none;
+      }
+
+      body:not(.scroll-mode) .spread {
+        display: contents !important;
+      }
+      .spread::before { display: none; }
+
+      body:not(.scroll-mode) .newspaper-sheet {
+        display: flex !important;
+        flex: 0 0 100%;
+        width: 100%;
+        min-width: 100%;
+        max-width: 100%;
+        scroll-snap-align: start;
+        scroll-snap-stop: always;
+        height: calc(100dvh - 110px - env(safe-area-inset-bottom, 0px));
+        min-height: 0;
+        overflow-y: auto;
+        overflow-x: hidden;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior-x: contain;
+      }
+      body.no-js .newspaper-sheet {
+        height: 100dvh;
+      }
+
+      /* Modo contínuo vertical (quando o leitor alternar para "Contínuo") */
+      body.scroll-mode .newspaper-desk {
+        padding: 0.4rem 0.65rem calc(5.2rem + env(safe-area-inset-bottom, 0px));
+      }
+      body.scroll-mode .spread {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+        margin-bottom: 0.85rem;
+      }
+
+      .newspaper-sheet.sheet-left,
+      .newspaper-sheet.sheet-right {
+        padding: 1.25rem 1.15rem 2.2rem;
+        border-right: none;
+        box-shadow: none;
+      }
+      body.scroll-mode .newspaper-sheet.sheet-right {
+        border-top: 2px dashed var(--rule-thin);
+        height: auto;
+        min-height: auto;
+        overflow: visible;
+      }
+      body.scroll-mode .newspaper-sheet.sheet-left {
+        height: auto;
+        min-height: auto;
+        overflow: visible;
+      }
+      .newspaper-sheet.sheet-blank { display: none !important; }
+      .corner-turn { display: none !important; }
+      .flip-leaf { display: none !important; }
+
+      .front-grid { grid-template-columns: 1fr; }
+      .front-lead { padding-right: 0; border-right: none; border-bottom: 1px solid var(--rule-thin); padding-bottom: 1.15rem; }
+      .lead-columns, .section-lead-story .story-body-cols { column-count: 1; }
+      .section-sub-grid { grid-template-columns: 1fr; gap: 1.15rem; }
+      .section-sub-grid:not(.single-sub) .sub-story:first-child {
+        padding-right: 0;
+        border-right: none;
+        padding-bottom: 1.05rem;
+        border-bottom: 1px solid var(--rule-thin);
+      }
+      .masthead-row { grid-template-columns: 1fr; text-align: center; padding-bottom: 0.45rem; }
+      .masthead-ear { display: none; }
+
+      /* Barra inferior fixa otimizada para polegar */
+      .mobile-bottom-bar {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 150;
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+        gap: 0.45rem;
+        padding: 0.45rem 0.7rem calc(0.45rem + env(safe-area-inset-bottom, 0px));
+        background: rgba(25, 23, 20, 0.95);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-top: 1px solid rgba(201, 162, 82, 0.4);
+        box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.32);
+        font-family: var(--sans);
+      }
+      .mobile-nav-btn {
+        appearance: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.3rem;
+        min-height: 44px;
+        padding: 0.45rem 0.65rem;
+        border-radius: 8px;
+        border: 1px solid rgba(201, 162, 82, 0.42);
+        background: rgba(250, 246, 238, 0.08);
+        color: #f4eee1;
+        font-family: var(--sans);
+        font-size: 0.82rem;
+        font-weight: 600;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .mobile-nav-btn:active:not(:disabled) {
+        background: var(--gold);
+        border-color: var(--gold);
+        color: #171614;
+      }
+      .mobile-nav-btn:disabled {
+        opacity: 0.28;
+        cursor: not-allowed;
+      }
+      .mobile-page-pill {
+        appearance: none;
+        display: inline-flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        min-width: 112px;
+        padding: 0.25rem 0.75rem;
+        border-radius: 8px;
+        border: 1px solid rgba(201, 162, 82, 0.55);
+        background: rgba(201, 162, 82, 0.14);
+        color: #f6eedb;
+        font-family: var(--sans);
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .mobile-page-pill .pill-num {
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        color: var(--gold);
+        font-variant-numeric: tabular-nums;
+      }
+      .mobile-page-pill .pill-sec {
+        font-size: 0.66rem;
+        color: #d8cfc0;
+        max-width: 132px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+    }
+
+    /* Refinamento específico para smartphones (<= 768px) */
+    @media (max-width: 768px) {
+      html {
+        font-size: calc(16.5px * var(--font-scale));
+      }
+      .newspaper-desk {
+        padding: 0 0 calc(5.2rem + env(safe-area-inset-bottom, 0px));
+      }
+      .spread {
+        border-left: none;
+        border-right: none;
+        border-top: none;
+        box-shadow: none;
+      }
+      body.scroll-mode .spread {
+        margin-bottom: 0.75rem;
+      }
+      .newspaper-sheet.sheet-left,
+      .newspaper-sheet.sheet-right {
+        padding: 1.05rem 1.05rem 1.75rem;
+      }
+      .brand-title {
+        font-size: clamp(1.9rem, 8.8vw, 2.55rem);
+        letter-spacing: 0.09em;
+      }
+      .masthead-dateline {
+        justify-content: center;
+        text-align: center;
+        font-size: 0.68rem;
+        padding: 0.4rem 0.6rem;
+        gap: 0.2rem 0.65rem;
+      }
+
+      /* Índice de cadernos vira faixa horizontal rolável com toque */
+      .section-index {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        gap: 0.45rem;
+        padding: 0.5rem 0.55rem;
+        margin: 0 0 1rem;
+        border: 1px solid var(--rule-thin);
+        border-radius: 6px;
+      }
+      .section-index::-webkit-scrollbar { display: none; }
+      .section-index a {
+        flex-shrink: 0;
+        white-space: nowrap;
+        background: var(--paper);
+        border: 1px solid var(--rule-thin);
+        border-radius: 999px;
+        padding: 0.34rem 0.72rem;
+        font-size: 0.76rem;
+      }
+
+      .running-head {
+        gap: 0.5rem;
+        font-size: 0.72rem;
+      }
+      .running-head .running-head-brand {
+        display: none;
+      }
+
+      .lead-headline {
+        font-size: 1.52rem;
+        line-height: 1.2;
+      }
+      .lead-deck {
+        font-size: 0.98rem;
+        line-height: 1.48;
+      }
+      .section-lead-story .story-title {
+        font-size: 1.32rem;
+        line-height: 1.22;
+      }
+      .sub-story .story-title {
+        font-size: 1.15rem;
+        line-height: 1.26;
+      }
+      .story-subtitle {
+        font-size: 0.92rem;
+        line-height: 1.46;
+      }
+
+      /* Texto alinhado à esquerda evita "rios" de espaço em telas estreitas */
+      .lead-columns,
+      .section-lead-story .story-body-cols,
+      .story-body,
+      .brief-entry p {
+        text-align: left;
+        hyphens: none;
+        font-size: 1rem;
+        line-height: 1.66;
+      }
+      .lead-columns p:first-child::first-letter {
+        font-size: 2.35rem;
+        padding: 0.16rem 0.34rem 0.14rem;
+        margin: 0.1rem 0.38rem 0.04rem 0;
+      }
+      .why-inline {
+        font-size: 0.88rem;
+        line-height: 1.52;
+        padding: 0.62rem 0.78rem;
+      }
+      .byline-foot {
+        font-size: 0.78rem;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+      }
+      .rail-item h3 {
+        font-size: 1.05rem;
+      }
+      .rail-item p {
+        font-size: 0.9rem;
+        line-height: 1.48;
+      }
+      .rail-jump {
+        padding: 0.32rem 0;
+        font-size: 0.76rem;
+      }
+      .editor-note {
+        font-size: 0.88rem;
+        line-height: 1.56;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .desk-brand-mobile strong {
+        font-size: 12.5px;
+        letter-spacing: 0.04em;
+      }
+      .desk-btn {
+        padding: 5px 7px;
+        font-size: 11.5px;
+      }
+      .desk-btn.btn-compact {
+        padding: 5px 7px;
+        min-width: 32px;
+      }
+      .mobile-nav-btn {
+        font-size: 13px;
+        padding: 8px 8px;
+      }
+      .mobile-page-pill {
+        min-width: 100px;
+        padding: 4px 8px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .flip-leaf,
+      .newspaper-sheet,
+      .cadernos-drawer,
+      .drawer-backdrop,
+      .reading-progress-fill {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+
+    @media print {
+      body, body.book-mode, body.scroll-mode {
+        background: #ffffff;
+        color: #000000;
+      }
+      .desk-controls, .skip-link, .corner-turn, .section-index, .mobile-bottom-bar, .cadernos-drawer, .drawer-backdrop, .reading-progress { display: none !important; }
+      .newspaper-desk { max-width: 100%; padding: 0; margin: 0; }
+      body.book-mode .spread, .spread {
+        display: block !important;
+        border: none;
+        box-shadow: none;
+        background: #ffffff;
+      }
+      .spread::before { display: none; }
+      .newspaper-sheet,
+      body.book-mode .spread.is-active .newspaper-sheet {
+        display: flex !important;
+        padding: 0 0 1.25rem !important;
+        min-height: auto;
+        border: none !important;
+        page-break-after: always;
+        break-after: page;
+      }
+      .newspaper-sheet.sheet-blank { display: none; }
+    }
+  </style>
+</head>
+<body class="no-js">
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <div class="desk-controls" role="region" aria-label="Navegação das folhas do jornal">
+    <div class="desk-controls-group desk-nav-desktop">
+      <button type="button" id="btn-prev" class="desk-btn" aria-label="Folha anterior">&lsaquo; Folha anterior</button>
+      <span id="page-indicator" class="desk-status" aria-live="polite">Págs. 1–2 de {{ total_pages }}</span>
+      <button type="button" id="btn-next" class="desk-btn" aria-label="Próxima folha">Próxima folha &rsaquo;</button>
+    </div>
+    <div class="desk-brand-mobile">
+      <button type="button" id="btn-cadernos-top" class="desk-btn btn-compact" aria-expanded="false" aria-controls="cadernos-drawer" aria-label="Abrir sumário de cadernos" title="Abrir sumário de cadernos">&#9776;</button>
+      <strong>NOVO NEXO</strong>
+    </div>
+    <div class="desk-controls-group">
+      <span class="desk-hint">Setas &larr; &rarr; ou cantos da folha</span>
+      <div class="font-size-group" role="group" aria-label="Tamanho da letra">
+        <button type="button" id="btn-font-dec" class="desk-btn btn-compact" title="Diminuir tamanho da letra" aria-label="Diminuir tamanho da letra">A-</button>
+        <button type="button" id="btn-font-inc" class="desk-btn btn-compact" title="Aumentar tamanho da letra" aria-label="Aumentar tamanho da letra">A+</button>
+      </div>
+      <button type="button" id="btn-sound-toggle" class="desk-btn" aria-pressed="true" title="Ativar ou silenciar som de virada de página">
+        <svg id="icon-sound-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+        <svg id="icon-sound-off" viewBox="0 0 24 24" aria-hidden="true" style="display:none;"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>
+        <span id="sound-label" class="btn-label-desktop">Som: Ligado</span>
+      </button>
+      <button type="button" id="btn-mode-toggle" class="desk-btn" aria-pressed="true">Modo Contínuo</button>
+    </div>
+    <div class="reading-progress" aria-hidden="true">
+      <div id="reading-progress-fill" class="reading-progress-fill"></div>
+    </div>
+  </div>
+
+  <main id="conteudo-principal" class="newspaper-desk">
+    <div id="book-stage" class="book-stage">
+      {% for spread in spreads %}
+      <div class="spread {% if loop.first %}is-active{% endif %}" data-spread-index="{{ spread.index }}">
+
+        {# === FOLHA ESQUERDA === #}
+        {% set page = spread.left %}
+        <section class="newspaper-sheet sheet-left {% if loop.first %}is-active-page{% endif %}" id="{{ page.id }}" data-page-number="{{ page.number }}" data-page-title="{{ page.title }}">
+          {% if page.kind == 'front' %}
+            {% if edition.edition_type.value == 'demo' %}
+            <div class="demo-banner" role="alert">
+              <strong>EDIÇÃO DE DEMONSTRAÇÃO:</strong> exemplar ilustrativo com registros locais fictícios. Nenhuma busca externa foi executada.
+            </div>
+            {% endif %}
+
+            <header class="masthead">
+              <div class="masthead-row">
+                <div class="masthead-ear">
+                  <strong>{{ edition_long_date }}</strong>
+                  Apuração: {{ period_start_str }}<br>até {{ period_end_str }}
+                </div>
+                <h1 class="brand-title">NOVO NEXO</h1>
+                <div class="masthead-ear right">
+                  <strong>{% if edition.edition_type.value == 'demo' %}Exemplar Demo{% else %}Edição Factual{% endif %}</strong>
+                  Curadoria 100% local<br>Política excluída
+                </div>
+              </div>
+              <div class="masthead-dateline">
+                <span>{{ edition_long_date }}</span>
+                <span>{{ edition.stories | length }} matérias verificadas · {{ total_pages }} páginas</span>
+                <span>{% if edition.edition_type.value == 'demo' %}EDIÇÃO DE DEMONSTRAÇÃO{% else %}EDIÇÃO REAL{% endif %}</span>
+              </div>
+            </header>
+
+            <nav class="section-index" aria-label="Índice de cadernos">
+              {% for sec in sections %}
+              <a href="#sec-{{ sec.slug }}" data-jump-page="{{ section_page_map[sec.slug] }}">{{ sec.name }} <span class="pg-num">p. {{ section_page_map[sec.slug] }}</span></a>
+              {% endfor %}
+              {% if section_page_map.get('radar') %}
+              <a href="#page-radar" data-jump-page="{{ section_page_map['radar'] }}">Descobertas <span class="pg-num">p. {{ section_page_map['radar'] }}</span></a>
+              {% endif %}
+            </nav>
+
+            {% if not edition.stories %}
+            <div class="empty-state">
+              <h2>Nenhuma matéria aprovada no período</h2>
+              <p>Não houve conteúdo aprovado pelos critérios de confiabilidade, janela temporal e exclusão de política entre {{ period_start_str }} e {{ period_end_str }}.</p>
+            </div>
+            {% else %}
+            <div class="front-grid">
+              {% if page.lead_story %}
+              {% set lead = page.lead_story %}
+              <article class="front-lead">
+                <div class="kicker">{{ lead.category_name }}</div>
+                <h2 class="lead-headline">{{ lead.headline }}</h2>
+                {% if lead.subtitle %}
+                <p class="lead-deck">{{ lead.subtitle }}</p>
+                {% endif %}
+                <div class="lead-columns">
+                  <p>{{ lead.body }}</p>
+                </div>
+                {% if lead.why_it_matters %}
+                <div class="why-inline">
+                  <strong>Por que importa:</strong> {{ lead.why_it_matters }}
+                </div>
+                {% endif %}
+                <div class="byline-foot">
+                  Fontes:
+                  {% for src in lead.sources %}
+                  <a href="{{ src.url }}" target="_blank" rel="noopener noreferrer">{{ src.name }}</a>{% if not loop.last %}, {% endif %}
+                  {% endfor %}
+                  · {{ fmt_dt(lead.published_at) }}
+                  {% if lead.confirmation_limitation %}
+                  <span class="verify-subtle">{{ lead.confirmation_limitation }}</span>
+                  {% endif %}
+                </div>
+              </article>
+              {% endif %}
+
+              <aside class="front-rail" aria-label="Destaques da edição">
+                <h2 class="front-rail-title">Nesta edição</h2>
+                {% for st in page.secondary_headlines %}
+                <div class="rail-item">
+                  <div class="kicker">{{ st.category_name }}</div>
+                  <h3><a href="#story-{{ st.id }}" data-jump-page="{{ story_page_map.get(st.id, 2) }}">{{ st.headline }}</a></h3>
+                  {% if st.subtitle %}
+                  <p>{{ st.subtitle }}</p>
+                  {% else %}
+                  <p>{{ st.body[:140] }}{% if st.body | length > 140 %}...{% endif %}</p>
+                  {% endif %}
+                  <a class="rail-jump" href="#story-{{ st.id }}" data-jump-page="{{ story_page_map.get(st.id, 2) }}">Ler na pág. {{ story_page_map.get(st.id, 2) }} &rarr;</a>
+                </div>
+                {% endfor %}
+              </aside>
+            </div>
+            {% endif %}
+
+            <div class="editor-note">
+              <strong>Resumo executivo:</strong> {{ edition.editorial_summary }}
+            </div>
+
+          {% elif page.kind == 'section' %}
+            <div class="running-head">
+              <span class="folio-num">PÁG. {{ page.number }}</span>
+              <span class="section-name">{{ page.title }}{% if page.continued %} (cont.){% endif %}</span>
+              <span class="running-head-brand">NOVO NEXO · {{ edition_long_date }}</span>
+            </div>
+
+            {% set lead = page.lead %}
+            <article id="story-{{ lead.id }}" class="section-lead-story">
+              <div class="story-meta-line">{{ lead.category_name }} · {{ fmt_dt(lead.published_at) }}{% if lead.event_date %} · Fato em {{ fmt_date(lead.event_date) }}{% endif %}</div>
+              <h2 class="story-title">{{ lead.headline }}</h2>
+              {% if lead.subtitle %}<p class="story-subtitle">{{ lead.subtitle }}</p>{% endif %}
+              <div class="story-body-cols">
+                <p style="margin:0;">{{ lead.body }}</p>
+              </div>
+              {% if lead.why_it_matters %}
+              <div class="why-inline"><strong>Por que importa:</strong> {{ lead.why_it_matters }}</div>
+              {% endif %}
+              <div class="byline-foot">
+                Fontes:
+                {% for src in lead.sources %}
+                <a href="{{ src.url }}" target="_blank" rel="noopener noreferrer">{{ src.name }}</a> ({{ src.domain }}, Nível {{ src.quality.value }}){% if not loop.last %}; {% endif %}
+                {% endfor %}
+                {% if lead.confirmation_limitation %}<span class="verify-subtle">{{ lead.confirmation_limitation }}</span>{% endif %}
+              </div>
+            </article>
+
+            {% if page.others %}
+            <div class="section-sub-grid {% if page.others | length == 1 %}single-sub{% endif %}">
+              {% for st in page.others %}
+              <article id="story-{{ st.id }}" class="sub-story">
+                <div class="story-meta-line">{{ fmt_dt(st.published_at) }}</div>
+                <h3 class="story-title">{{ st.headline }}</h3>
+                {% if st.subtitle %}<p class="story-subtitle">{{ st.subtitle }}</p>{% endif %}
+                <p class="story-body">{{ st.body }}</p>
+                {% if st.why_it_matters %}
+                <div class="why-inline"><strong>Por que importa:</strong> {{ st.why_it_matters }}</div>
+                {% endif %}
+                <div class="byline-foot">
+                  Fonte:
+                  {% for src in st.sources %}
+                  <a href="{{ src.url }}" target="_blank" rel="noopener noreferrer">{{ src.name }}</a> (Nível {{ src.quality.value }}){% if not loop.last %}; {% endif %}
+                  {% endfor %}
+                  {% if st.confirmation_limitation %}<span class="verify-subtle">{{ st.confirmation_limitation }}</span>{% endif %}
+                </div>
+              </article>
+              {% endfor %}
+            </div>
+            {% endif %}
+
+          {% elif page.kind == 'radar' %}
+            <div class="running-head">
+              <span class="folio-num">PÁG. {{ page.number }}</span>
+              <span class="section-name">Inteligência Editorial</span>
+              <span class="running-head-brand">NOVO NEXO · {{ edition_long_date }}</span>
+            </div>
+
+            {% if edition.discoveries %}
+            <h2 class="editorial-block-heading">Radar de Descobertas</h2>
+            <div class="brief-list">
+              {% for item in edition.discoveries %}
+              <div class="brief-entry">
+                <div class="kicker">{{ item.category_name }}</div>
+                <h3>{{ item.title }}</h3>
+                <p>{{ item.summary }}</p>
+                <div class="byline-foot">Fonte: <a href="{{ item.source_url }}" target="_blank" rel="noopener noreferrer">{{ item.source_name }}</a></div>
+              </div>
+              {% endfor %}
+            </div>
+            {% endif %}
+
+            {% if edition.trends %}
+            <h2 class="editorial-block-heading">Tendências e Conexões</h2>
+            <div class="brief-list">
+              {% for trend in edition.trends %}
+              <div class="brief-entry">
+                <h3>{{ trend.title }}</h3>
+                <p>{{ trend.fact_basis }}</p>
+                <p>{{ trend.analysis }}</p>
+                <p>{{ trend.practical_implication }}</p>
+              </div>
+              {% endfor %}
+            </div>
+            {% endif %}
+          {% endif %}
+        </section>
+
+        {# === FOLHA DIREITA === #}
+        {% if spread.right %}
+        {% set page = spread.right %}
+        <section class="newspaper-sheet sheet-right" id="{{ page.id }}" data-page-number="{{ page.number }}" data-page-title="{{ page.title }}">
+          {% if page.kind == 'section' %}
+            <div class="running-head">
+              <span class="running-head-brand">NOVO NEXO · {{ edition_long_date }}</span>
+              <span class="section-name">{{ page.title }}{% if page.continued %} (cont.){% endif %}</span>
+              <span class="folio-num">PÁG. {{ page.number }}</span>
+            </div>
+
+            {% set lead = page.lead %}
+            <article id="story-{{ lead.id }}" class="section-lead-story">
+              <div class="story-meta-line">{{ lead.category_name }} · {{ fmt_dt(lead.published_at) }}{% if lead.event_date %} · Fato em {{ fmt_date(lead.event_date) }}{% endif %}</div>
+              <h2 class="story-title">{{ lead.headline }}</h2>
+              {% if lead.subtitle %}<p class="story-subtitle">{{ lead.subtitle }}</p>{% endif %}
+              <div class="story-body-cols">
+                <p style="margin:0;">{{ lead.body }}</p>
+              </div>
+              {% if lead.why_it_matters %}
+              <div class="why-inline"><strong>Por que importa:</strong> {{ lead.why_it_matters }}</div>
+              {% endif %}
+              <div class="byline-foot">
+                Fontes:
+                {% for src in lead.sources %}
+                <a href="{{ src.url }}" target="_blank" rel="noopener noreferrer">{{ src.name }}</a> ({{ src.domain }}, Nível {{ src.quality.value }}){% if not loop.last %}; {% endif %}
+                {% endfor %}
+                {% if lead.confirmation_limitation %}<span class="verify-subtle">{{ lead.confirmation_limitation }}</span>{% endif %}
+              </div>
+            </article>
+
+            {% if page.others %}
+            <div class="section-sub-grid {% if page.others | length == 1 %}single-sub{% endif %}">
+              {% for st in page.others %}
+              <article id="story-{{ st.id }}" class="sub-story">
+                <div class="story-meta-line">{{ fmt_dt(st.published_at) }}</div>
+                <h3 class="story-title">{{ st.headline }}</h3>
+                {% if st.subtitle %}<p class="story-subtitle">{{ st.subtitle }}</p>{% endif %}
+                <p class="story-body">{{ st.body }}</p>
+                {% if st.why_it_matters %}
+                <div class="why-inline"><strong>Por que importa:</strong> {{ st.why_it_matters }}</div>
+                {% endif %}
+                <div class="byline-foot">
+                  Fonte:
+                  {% for src in st.sources %}
+                  <a href="{{ src.url }}" target="_blank" rel="noopener noreferrer">{{ src.name }}</a> (Nível {{ src.quality.value }}){% if not loop.last %}; {% endif %}
+                  {% endfor %}
+                  {% if st.confirmation_limitation %}<span class="verify-subtle">{{ st.confirmation_limitation }}</span>{% endif %}
+                </div>
+              </article>
+              {% endfor %}
+            </div>
+            {% endif %}
+
+          {% elif page.kind == 'radar' %}
+            <div class="running-head">
+              <span class="running-head-brand">NOVO NEXO · {{ edition_long_date }}</span>
+              <span class="section-name">Inteligência Editorial</span>
+              <span class="folio-num">PÁG. {{ page.number }}</span>
+            </div>
+
+            {% if edition.discoveries %}
+            <h2 class="editorial-block-heading">Radar de Descobertas</h2>
+            <div class="brief-list">
+              {% for item in edition.discoveries %}
+              <div class="brief-entry">
+                <div class="kicker">{{ item.category_name }}</div>
+                <h3>{{ item.title }}</h3>
+                <p>{{ item.summary }}</p>
+                <div class="byline-foot">Fonte: <a href="{{ item.source_url }}" target="_blank" rel="noopener noreferrer">{{ item.source_name }}</a></div>
+              </div>
+              {% endfor %}
+            </div>
+            {% endif %}
+
+            {% if edition.trends %}
+            <h2 class="editorial-block-heading">Tendências e Conexões</h2>
+            <div class="brief-list">
+              {% for trend in edition.trends %}
+              <div class="brief-entry">
+                <h3>{{ trend.title }}</h3>
+                <p>{{ trend.fact_basis }}</p>
+                <p>{{ trend.analysis }}</p>
+                <p>{{ trend.practical_implication }}</p>
+              </div>
+              {% endfor %}
+            </div>
+            {% endif %}
+          {% endif %}
+        </section>
+        {% else %}
+        <section class="newspaper-sheet sheet-right sheet-blank" aria-hidden="true">
+          <span>Fim da edição · NOVO NEXO · {{ edition_long_date }}</span>
+        </section>
+        {% endif %}
+
+      </div>
+      {% endfor %}
+    </div>
+  </main>
+
+  <nav class="mobile-bottom-bar" aria-label="Navegação rápida de páginas no celular">
+    <button type="button" id="btn-mobile-prev" class="mobile-nav-btn" aria-label="Página anterior">&lsaquo; Anterior</button>
+    <button type="button" id="btn-mobile-drawer" class="mobile-page-pill" aria-expanded="false" aria-controls="cadernos-drawer" aria-label="Abrir sumário de cadernos">
+      <span id="mobile-page-num" class="pill-num">Pág. 1 / {{ total_pages }}</span>
+      <span id="mobile-page-sec" class="pill-sec">Primeira Página &#9662;</span>
+    </button>
+    <button type="button" id="btn-mobile-next" class="mobile-nav-btn" aria-label="Próxima página">Próxima &rsaquo;</button>
+  </nav>
+
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="cadernos-drawer" class="cadernos-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 id="drawer-title">Cadernos desta edição</h2>
+      <button type="button" id="btn-drawer-close" class="drawer-close" aria-label="Fechar sumário">&times;</button>
+    </div>
+    <ul class="drawer-list">
+      <li>
+        <a class="drawer-link" href="#page-capa" data-jump-page="1">
+          <span class="drawer-link-left"><span class="drawer-dot"></span><span>Primeira Página (Capa)</span></span>
+          <span class="drawer-pg">Pág. 1</span>
+        </a>
+      </li>
+      {% for sec in sections %}
+      <li>
+        <a class="drawer-link" href="#sec-{{ sec.slug }}" data-jump-page="{{ section_page_map[sec.slug] }}">
+          <span class="drawer-link-left"><span class="drawer-dot cat-{{ sec.slug }}"></span><span>{{ sec.name }}</span></span>
+          <span class="drawer-pg">Pág. {{ section_page_map[sec.slug] }}</span>
+        </a>
+      </li>
+      {% endfor %}
+      {% if section_page_map.get('radar') %}
+      <li>
+        <a class="drawer-link" href="#page-radar" data-jump-page="{{ section_page_map['radar'] }}">
+          <span class="drawer-link-left"><span class="drawer-dot cat-radar"></span><span>Descobertas e Tendências</span></span>
+          <span class="drawer-pg">Pág. {{ section_page_map['radar'] }}</span>
+        </a>
+      </li>
+      {% endif %}
+    </ul>
+  </aside>
+
+  <script>
+    (function () {
+      const spreads = Array.from(document.querySelectorAll(".spread"));
+      const pages = Array.from(document.querySelectorAll(".newspaper-sheet[data-page-number]"));
+      if (!spreads.length || !pages.length) return;
+
+      // Ativação progressiva: com JS ativo liga controles e book-mode;
+      // sem JS (ex.: iOS Quick Look / WhatsApp / Drive), o desfolhar lateral CSS Scroll Snap já funciona!
+      document.body.classList.remove("no-js", "scroll-mode");
+      document.body.classList.add("js-ready", "book-mode");
+
+      const stage = document.getElementById("book-stage");
+      const btnPrev = document.getElementById("btn-prev");
+      const btnNext = document.getElementById("btn-next");
+      const btnMode = document.getElementById("btn-mode-toggle");
+      const btnSound = document.getElementById("btn-sound-toggle");
+      const btnFontDec = document.getElementById("btn-font-dec");
+      const btnFontInc = document.getElementById("btn-font-inc");
+      const iconSoundOn = document.getElementById("icon-sound-on");
+      const iconSoundOff = document.getElementById("icon-sound-off");
+      const soundLabel = document.getElementById("sound-label");
+      const indicator = document.getElementById("page-indicator");
+      const progressFill = document.getElementById("reading-progress-fill");
+
+      const btnMobilePrev = document.getElementById("btn-mobile-prev");
+      const btnMobileNext = document.getElementById("btn-mobile-next");
+      const btnMobileDrawer = document.getElementById("btn-mobile-drawer");
+      const btnCadernosTop = document.getElementById("btn-cadernos-top");
+      const mobilePageNum = document.getElementById("mobile-page-num");
+      const mobilePageSec = document.getElementById("mobile-page-sec");
+      const drawer = document.getElementById("cadernos-drawer");
+      const drawerBackdrop = document.getElementById("drawer-backdrop");
+      const btnDrawerClose = document.getElementById("btn-drawer-close");
+
+      const totalPages = pages.length;
+      const mobileMedia = window.matchMedia("(max-width: 1080px)");
+
+      let currentSpread = 0;
+      let currentPageIdx = 0;
+      let isAnimating = false;
+      let bookMode = true;
+      let soundEnabled = true;
+      let fontScale = 1;
+      let audioCtx = null;
+      const FLIP_MS = 620;
+
+      function isMobileLayout() {
+        return mobileMedia.matches;
+      }
+
+      // Preferências persistidas localmente (som e tamanho da fonte)
+      try {
+        const savedSound = window.localStorage.getItem("novo_nexo_sound");
+        if (savedSound === "off") soundEnabled = false;
+        const savedScale = parseFloat(window.localStorage.getItem("novo_nexo_font_scale") || "1");
+        if (!Number.isNaN(savedScale) && savedScale >= 0.9 && savedScale <= 1.3) {
+          fontScale = savedScale;
+        }
+      } catch (e) { /* modo offline/restrito sem localStorage */ }
+
+      function applyFontScale() {
+        document.documentElement.style.setProperty("--font-scale", String(fontScale));
+        if (btnFontDec) btnFontDec.disabled = fontScale <= 0.9;
+        if (btnFontInc) btnFontInc.disabled = fontScale >= 1.3;
+      }
+
+      function stepFontScale(delta) {
+        fontScale = Math.round(Math.min(1.3, Math.max(0.9, fontScale + delta)) * 10) / 10;
+        try {
+          window.localStorage.setItem("novo_nexo_font_scale", String(fontScale));
+        } catch (e) {}
+        applyFontScale();
+      }
+
+      if (btnFontDec) btnFontDec.addEventListener("click", () => stepFontScale(-0.1));
+      if (btnFontInc) btnFontInc.addEventListener("click", () => stepFontScale(0.1));
+      applyFontScale();
+
+      function syncSoundUI() {
+        if (!btnSound) return;
+        btnSound.setAttribute("aria-pressed", String(soundEnabled));
+        btnSound.classList.toggle("is-muted", !soundEnabled);
+        if (iconSoundOn) iconSoundOn.style.display = soundEnabled ? "" : "none";
+        if (iconSoundOff) iconSoundOff.style.display = soundEnabled ? "none" : "";
+        if (soundLabel) soundLabel.textContent = soundEnabled ? "Som: Ligado" : "Som: Mudo";
+      }
+
+      // Síntese procedural 100% offline de som orgânico de folha de jornal virando (Web Audio API)
+      function playPageTurnSound(forward) {
+        if (!soundEnabled) return;
+        const AudioCtor = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtor) return;
+        try {
+          if (!audioCtx) audioCtx = new AudioCtor();
+          if (audioCtx.state === "suspended") audioCtx.resume();
+
+          const now = audioCtx.currentTime;
+          const duration = 0.44;
+          const sampleRate = audioCtx.sampleRate;
+          const frameCount = Math.floor(sampleRate * duration);
+          const buffer = audioCtx.createBuffer(1, frameCount, sampleRate);
+          const data = buffer.getChannelData(0);
+
+          let lastOut = 0;
+          for (let i = 0; i < frameCount; i++) {
+            const t = i / frameCount;
+            const white = Math.random() * 2 - 1;
+            lastOut = (lastOut + 0.32 * white) / 1.32;
+            const dragEnv = Math.sin(Math.min(1, t / 0.68) * Math.PI) * 0.9;
+            const settleEnv = t > 0.52 ? Math.sin(((t - 0.52) / 0.48) * Math.PI) * 0.42 : 0;
+            const crinkle = 0.85 + 0.15 * Math.sin(t * 78 + (forward ? 0 : 1.7));
+            data[i] = lastOut * (dragEnv + settleEnv) * crinkle;
+          }
+
+          const src = audioCtx.createBufferSource();
+          src.buffer = buffer;
+
+          const bandpass = audioCtx.createBiquadFilter();
+          bandpass.type = "bandpass";
+          bandpass.Q.setValueAtTime(1.35, now);
+          if (forward) {
+            bandpass.frequency.setValueAtTime(950, now);
+            bandpass.frequency.exponentialRampToValueAtTime(2350, now + 0.16);
+            bandpass.frequency.exponentialRampToValueAtTime(720, now + duration);
+          } else {
+            bandpass.frequency.setValueAtTime(1150, now);
+            bandpass.frequency.exponentialRampToValueAtTime(1950, now + 0.14);
+            bandpass.frequency.exponentialRampToValueAtTime(640, now + duration);
+          }
+
+          const highpass = audioCtx.createBiquadFilter();
+          highpass.type = "highpass";
+          highpass.frequency.setValueAtTime(320, now);
+
+          const gain = audioCtx.createGain();
+          gain.gain.setValueAtTime(0.001, now);
+          gain.gain.linearRampToValueAtTime(0.24, now + 0.05);
+          gain.gain.exponentialRampToValueAtTime(0.14, now + 0.24);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+
+          src.connect(highpass);
+          highpass.connect(bandpass);
+          bandpass.connect(gain);
+          gain.connect(audioCtx.destination);
+
+          src.start(now);
+          src.stop(now + duration + 0.02);
+        } catch (e) {
+          /* ignora silenciosamente se o navegador bloquear áudio */
+        }
+      }
+
+      if (btnSound) {
+        btnSound.addEventListener("click", () => {
+          soundEnabled = !soundEnabled;
+          try {
+            window.localStorage.setItem("novo_nexo_sound", soundEnabled ? "on" : "off");
+          } catch (e) {}
+          syncSoundUI();
+          if (soundEnabled) playPageTurnSound(true);
+        });
+      }
+      syncSoundUI();
+
+      // Gaveta de cadernos
+      function setDrawerOpen(open) {
+        if (!drawer || !drawerBackdrop) return;
+        drawer.classList.toggle("is-open", open);
+        drawerBackdrop.classList.toggle("is-open", open);
+        drawer.setAttribute("aria-hidden", String(!open));
+        drawerBackdrop.setAttribute("aria-hidden", String(!open));
+        if (btnMobileDrawer) btnMobileDrawer.setAttribute("aria-expanded", String(open));
+        if (btnCadernosTop) btnCadernosTop.setAttribute("aria-expanded", String(open));
+      }
+
+      if (btnMobileDrawer) btnMobileDrawer.addEventListener("click", () => setDrawerOpen(!drawer.classList.contains("is-open")));
+      if (btnCadernosTop) btnCadernosTop.addEventListener("click", () => setDrawerOpen(!drawer.classList.contains("is-open")));
+      if (btnDrawerClose) btnDrawerClose.addEventListener("click", () => setDrawerOpen(false));
+      if (drawerBackdrop) drawerBackdrop.addEventListener("click", () => setDrawerOpen(false));
+
+      // Adiciona cantos dobráveis clicáveis em cada folha dupla (usados no desktop)
+      spreads.forEach((sp, idx) => {
+        if (idx > 0) {
+          const prevCorner = document.createElement("button");
+          prevCorner.type = "button";
+          prevCorner.className = "corner-turn prev";
+          prevCorner.title = "Virar para a folha anterior";
+          prevCorner.setAttribute("aria-label", "Virar para a folha anterior");
+          prevCorner.addEventListener("click", () => goToSpread(currentSpread - 1));
+          sp.appendChild(prevCorner);
+        }
+        if (idx < spreads.length - 1) {
+          const nextCorner = document.createElement("button");
+          nextCorner.type = "button";
+          nextCorner.className = "corner-turn next";
+          nextCorner.title = "Virar para a próxima folha";
+          nextCorner.setAttribute("aria-label", "Virar para a próxima folha");
+          nextCorner.addEventListener("click", () => goToSpread(currentSpread + 1));
+          sp.appendChild(nextCorner);
+        }
+      });
+
+      function updateProgressBar() {
+        if (!progressFill) return;
+        if (!bookMode) {
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const pct = docHeight > 0 ? Math.min(100, Math.max(4, (window.scrollY / docHeight) * 100)) : 100;
+          progressFill.style.width = pct.toFixed(1) + "%";
+          return;
+        }
+        if (isMobileLayout()) {
+          const pct = ((currentPageIdx + 1) / totalPages) * 100;
+          progressFill.style.width = pct.toFixed(1) + "%";
+        } else {
+          const sp = spreads[currentSpread];
+          const sheets = sp.querySelectorAll(".newspaper-sheet[data-page-number]");
+          const maxNum = sheets.length ? Number(sheets[sheets.length - 1].dataset.pageNumber) : 1;
+          const pct = (maxNum / totalPages) * 100;
+          progressFill.style.width = pct.toFixed(1) + "%";
+        }
+      }
+
+      function syncActiveDom() {
+        spreads.forEach((sp, idx) => sp.classList.toggle("is-active", idx === currentSpread));
+        pages.forEach((pg, idx) => pg.classList.toggle("is-active-page", idx === currentPageIdx));
+      }
+
+      function syncUI() {
+        const sp = spreads[currentSpread];
+        const sheets = sp.querySelectorAll(".newspaper-sheet[data-page-number]");
+        const nums = Array.from(sheets).map((s) => Number(s.dataset.pageNumber));
+        if (nums.length === 2) {
+          indicator.textContent = "Págs. " + nums[0] + "–" + nums[1] + " de " + totalPages;
+        } else if (nums.length === 1) {
+          indicator.textContent = "Pág. " + nums[0] + " de " + totalPages;
+        }
+        btnPrev.disabled = !bookMode || currentSpread === 0;
+        btnNext.disabled = !bookMode || currentSpread >= spreads.length - 1;
+
+        const activePage = pages[currentPageIdx] || pages[0];
+        const activeNum = Number(activePage.dataset.pageNumber || (currentPageIdx + 1));
+        const activeTitle = activePage.dataset.pageTitle || "Edição";
+
+        if (mobilePageNum) {
+          mobilePageNum.textContent = bookMode ? ("Pág. " + activeNum + " / " + totalPages) : "Modo Contínuo";
+        }
+        if (mobilePageSec) {
+          mobilePageSec.textContent = (bookMode ? activeTitle : "Ir para caderno") + " ▾";
+        }
+        if (btnMobilePrev && btnMobileNext) {
+          if (bookMode) {
+            btnMobilePrev.textContent = "‹ Anterior";
+            btnMobilePrev.disabled = currentPageIdx === 0;
+            btnMobileNext.textContent = "Próxima ›";
+            btnMobileNext.disabled = currentPageIdx >= totalPages - 1;
+          } else {
+            btnMobilePrev.textContent = "↑ Topo";
+            btnMobilePrev.disabled = false;
+            btnMobileNext.textContent = "Modo Páginas";
+            btnMobileNext.disabled = false;
+          }
+        }
+
+        if (btnMode) {
+          btnMode.textContent = bookMode
+            ? (isMobileLayout() ? "Contínuo" : "Modo Contínuo")
+            : (isMobileLayout() ? "Páginas" : "Modo Jornal");
+        }
+
+        // Destaca o item atual no sumário
+        if (drawer) {
+          const drawerLinks = drawer.querySelectorAll(".drawer-link[data-jump-page]");
+          let currentLink = null;
+          drawerLinks.forEach((lnk) => {
+            const p = Number(lnk.getAttribute("data-jump-page"));
+            if (p <= activeNum) currentLink = lnk;
+            lnk.classList.remove("is-current");
+          });
+          if (currentLink) currentLink.classList.add("is-current");
+        }
+
+        updateProgressBar();
+      }
+
+      function goToPage(targetPageIdx, hashTarget) {
+        if (targetPageIdx < 0 || targetPageIdx >= totalPages) return;
+        const targetSpread = Math.floor(targetPageIdx / 2);
+
+        if (!bookMode) {
+          const targetEl = (hashTarget && document.querySelector(hashTarget)) || pages[targetPageIdx];
+          if (targetEl) targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+          return;
+        }
+
+        if (!isMobileLayout()) {
+          currentPageIdx = targetPageIdx;
+          if (targetSpread !== currentSpread) {
+            goToSpread(targetSpread, hashTarget);
+          } else {
+            syncActiveDom();
+            syncUI();
+            if (hashTarget) {
+              const anchor = document.querySelector(hashTarget);
+              if (anchor) anchor.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+          }
+          return;
+        }
+
+        if (targetPageIdx === currentPageIdx) {
+          if (hashTarget) {
+            const anchor = document.querySelector(hashTarget);
+            if (anchor) anchor.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+          return;
+        }
+
+        const forward = targetPageIdx > currentPageIdx;
+        playPageTurnSound(forward);
+
+        currentPageIdx = targetPageIdx;
+        currentSpread = targetSpread;
+        syncActiveDom();
+
+        const nextSheet = pages[currentPageIdx];
+        const targetLeft = targetPageIdx * stage.clientWidth;
+        if (stage.scrollTo) {
+          stage.scrollTo({ left: targetLeft, behavior: "smooth" });
+        } else {
+          stage.scrollLeft = targetLeft;
+        }
+
+        syncUI();
+        if (hashTarget) {
+          const anchor = nextSheet.querySelector(hashTarget);
+          if (anchor) {
+            anchor.scrollIntoView({ behavior: "smooth", block: "start" });
+            return;
+          }
+        }
+        nextSheet.scrollTop = 0;
+      }
+
+      function goToSpread(targetIdx, hashTarget) {
+        if (!bookMode) {
+          const el = (hashTarget && document.querySelector(hashTarget)) || spreads[targetIdx];
+          if (el) el.scrollIntoView({ behavior: "smooth" });
+          return;
+        }
+        if (isMobileLayout()) {
+          goToPage(Math.min(totalPages - 1, targetIdx * 2), hashTarget);
+          return;
+        }
+        if (isAnimating) return;
+        if (targetIdx < 0 || targetIdx >= spreads.length || targetIdx === currentSpread) return;
+
+        const forward = targetIdx > currentSpread;
+        const fromSpread = spreads[currentSpread];
+        const toSpread = spreads[targetIdx];
+
+        isAnimating = true;
+        playPageTurnSound(forward);
+
+        const leaf = document.createElement("div");
+        leaf.className = "flip-leaf " + (forward ? "turning-next" : "turning-prev");
+        const sourceHalf = forward
+          ? fromSpread.querySelector(".sheet-right")
+          : fromSpread.querySelector(".sheet-left");
+        if (sourceHalf) {
+          leaf.innerHTML = sourceHalf.innerHTML;
+          leaf.style.padding = window.getComputedStyle(sourceHalf).padding;
+        }
+
+        fromSpread.classList.remove("is-active");
+        toSpread.classList.add("is-active");
+        stage.appendChild(leaf);
+
+        currentSpread = targetIdx;
+        currentPageIdx = Math.min(totalPages - 1, targetIdx * 2);
+        syncActiveDom();
+        syncUI();
+        if (hashTarget) {
+          const anchor = document.querySelector(hashTarget);
+          if (anchor) anchor.scrollIntoView({ behavior: "smooth", block: "start" });
+        } else {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        window.setTimeout(() => {
+          leaf.remove();
+          isAnimating = false;
+        }, FLIP_MS);
+      }
+
+      function toggleReadingMode() {
+        bookMode = !bookMode;
+        document.body.classList.toggle("book-mode", bookMode);
+        document.body.classList.toggle("scroll-mode", !bookMode);
+        btnMode.setAttribute("aria-pressed", String(bookMode));
+        syncActiveDom();
+        syncUI();
+      }
+
+      btnPrev.addEventListener("click", () => goToSpread(currentSpread - 1));
+      btnNext.addEventListener("click", () => goToSpread(currentSpread + 1));
+      btnMode.addEventListener("click", toggleReadingMode);
+
+      if (btnMobilePrev) {
+        btnMobilePrev.addEventListener("click", () => {
+          if (bookMode) goToPage(currentPageIdx - 1);
+          else window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+      if (btnMobileNext) {
+        btnMobileNext.addEventListener("click", () => {
+          if (bookMode) goToPage(currentPageIdx + 1);
+          else toggleReadingMode();
+        });
+      }
+
+      // Saltos do índice da capa, coluna lateral e gaveta de cadernos direto para a página/matéria exata
+      document.querySelectorAll("[data-jump-page]").forEach((link) => {
+        link.addEventListener("click", (ev) => {
+          const pageNum = Number(link.getAttribute("data-jump-page"));
+          const targetPageIdx = pageNum - 1;
+          const href = link.getAttribute("href");
+          const hashTarget = href && href.startsWith("#") ? href : null;
+          setDrawerOpen(false);
+          if (targetPageIdx >= 0 && targetPageIdx < totalPages) {
+            ev.preventDefault();
+            goToPage(targetPageIdx, hashTarget);
+          }
+        });
+      });
+
+      document.addEventListener("keydown", (ev) => {
+        if (ev.key === "Escape" && drawer && drawer.classList.contains("is-open")) {
+          setDrawerOpen(false);
+          return;
+        }
+        if (!bookMode) return;
+        if (ev.target && ["INPUT", "TEXTAREA", "SELECT"].includes(ev.target.tagName)) return;
+        if (ev.key === "ArrowRight" || ev.key === "PageDown") {
+          ev.preventDefault();
+          if (isMobileLayout()) goToPage(currentPageIdx + 1);
+          else goToSpread(currentSpread + 1);
+        } else if (ev.key === "ArrowLeft" || ev.key === "PageUp") {
+          ev.preventDefault();
+          if (isMobileLayout()) goToPage(currentPageIdx - 1);
+          else goToSpread(currentSpread - 1);
+        } else if (ev.key === "Home") {
+          ev.preventDefault();
+          goToPage(0);
+        } else if (ev.key === "End") {
+          ev.preventDefault();
+          goToPage(totalPages - 1);
+        }
+      });
+
+      // Sincroniza página atual ao desfolhar lateralmente com o dedo no mobile (CSS Scroll Snap)
+      let mobileScrollTimer = null;
+      stage.addEventListener("scroll", () => {
+        if (!bookMode || !isMobileLayout()) return;
+        window.clearTimeout(mobileScrollTimer);
+        mobileScrollTimer = window.setTimeout(() => {
+          const pageWidth = stage.clientWidth || window.innerWidth;
+          if (!pageWidth) return;
+          const idx = Math.max(0, Math.min(totalPages - 1, Math.round(stage.scrollLeft / pageWidth)));
+          if (idx !== currentPageIdx) {
+            const forward = idx > currentPageIdx;
+            currentPageIdx = idx;
+            currentSpread = Math.floor(idx / 2);
+            syncActiveDom();
+            syncUI();
+            playPageTurnSound(forward);
+          }
+        }, 70);
+      }, { passive: true });
+
+      let startX = null;
+      let startY = null;
+      stage.addEventListener("touchstart", (ev) => {
+        if (isMobileLayout()) return; // No mobile o scroll-snap lateral nativo faz o desfolhar fluido
+        if (ev.target && ev.target.closest && ev.target.closest(".section-index")) {
+          startX = null;
+          startY = null;
+          return;
+        }
+        if (ev.touches.length === 1) {
+          startX = ev.touches[0].clientX;
+          startY = ev.touches[0].clientY;
+        }
+      }, { passive: true });
+      stage.addEventListener("touchend", (ev) => {
+        if (isMobileLayout() || !bookMode || startX === null || startY === null) return;
+        const dx = ev.changedTouches[0].clientX - startX;
+        const dy = ev.changedTouches[0].clientY - startY;
+        startX = null;
+        startY = null;
+        if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.35) {
+          if (dx < 0) goToSpread(currentSpread + 1);
+          else goToSpread(currentSpread - 1);
+        }
+      }, { passive: true });
+
+      window.addEventListener("scroll", () => {
+        if (!bookMode) updateProgressBar();
+      }, { passive: true });
+
+      const onViewportChange = () => {
+        currentSpread = Math.floor(currentPageIdx / 2);
+        syncActiveDom();
+        syncUI();
+      };
+      if (mobileMedia.addEventListener) {
+        mobileMedia.addEventListener("change", onViewportChange);
+      } else if (mobileMedia.addListener) {
+        mobileMedia.addListener(onViewportChange);
+      }
+
+      syncActiveDom();
+      syncUI();
+    })();
+  </script>
+</body>
+</html>

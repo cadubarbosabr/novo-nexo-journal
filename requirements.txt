@@ -1,0 +1,15 @@
+# Dependências fixadas e testadas no ambiente Python 3.12 (Windows 11)
+pydantic==2.14.4
+PyYAML==6.0.5
+Jinja2==3.1.6
+httpx==0.29.0
+feedparser==6.0.14
+python-dotenv==1.2.4
+openai==3.72.0
+beautifulsoup4==4.15.0
+pytest==9.2.0
+tzdata==2026.6
+
+# Exportação PDF opcional (instalar separadamente se desejar gerar PDF):
+# playwright
+# Após instalar: playwright install chromium

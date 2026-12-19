@@ -1,0 +1,835 @@
+{
+  "id": "ed_20261218_142844",
+  "created_at": "2026-12-18T14:32:34.636424Z",
+  "period_start": "2026-12-17T14:28:44.939015Z",
+  "period_end": "2026-12-18T14:28:44.939015Z",
+  "timezone": "America/Sao_Paulo",
+  "stories": [
+    {
+      "id": "ffc60f667c4dd90a",
+      "headline": "Supercondutividade próxima de 0 °C é observada em experimentos de ultra-alta pressão",
+      "subtitle": "Três estudos independentes relatam recorde de temperatura de transição em compostos ricos em hidrogênio submetidos a pressões extremas.",
+      "body": "Três artigos científicos independentes registraram supercondutividade em torno de 0 °C em compostos ricos em hidrogênio sob condições de ultra-alta pressão. Em materiais supercondutores, a corrente elétrica circula sem resistência, propriedade usada em ímãs de ressonância magnética, aceleradores de partículas e protótipos de cabos de energia com perdas reduzidas. Até hoje, a maioria desses materiais exige resfriamento criogênico muito abaixo da temperatura ambiente.",
+      "why_it_matters": "Aproximar a temperatura de transição de 0 °C indica avanços na física de materiais, embora a dependência de pressões extremas ainda restrinja aplicações comerciais imediatas.",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03861-y",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 79.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2183932f041e7fc5",
+      "headline": "Anthropic libera centenas de conjecturas biológicas geradas por IA e oferece US$ 100 milhões para validação",
+      "subtitle": "Agentes do modelo Claude analisaram bancos genômicos e de estruturas de proteínas públicos em busca de padrões incomuns.",
+      "body": "A Anthropic divulgou centenas de conjecturas biológicas produzidas por agentes de inteligência artificial baseados no modelo Claude, programados para examinar bases públicas de genômica e estrutura de proteínas. Segundo a empresa e relato da revista Nature e do portal The Verge, as hipóteses contam com indícios computacionais, mas ainda precisam de validação experimental em laboratório. Para estimular esses testes, a companhia anunciou até US$ 100 milhões em bolsas para pesquisadores.",
+      "why_it_matters": "O modelo inaugura uma divisão prática de trabalho na ciência: agentes de IA varrem grandes bases de dados para propor hipóteses, enquanto laboratórios humanos assumem a verificação empírica.",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04156-y",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-18T13:00:03Z"
+        }
+      ],
+      "confidence_level": "alta",
+      "confirmation_limitation": null,
+      "editorial_score": 79.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "dd84cc4399faa76a",
+      "headline": "Telescópio James Webb reúne novos indícios sobre as primeiras estrelas do universo",
+      "subtitle": "Observações apontam sinais compatíveis com estrelas primordiais formadas apenas por hidrogênio e hélio.",
+      "body": "O Telescópio Espacial James Webb, operado pela NASA, coletou novos dados que podem oferecer o primeiro olhar detalhado sobre algumas das estrelas mais antigas formadas no universo. Conhecidas como estrelas de População III, elas teriam surgido sem elementos mais pesados do que hidrogênio e hélio. Pesquisadores aguardavam evidências observacionais diretas para testar modelos teóricos sobre essa fase inicial da evolução cósmica.",
+      "why_it_matters": "Identificar assinaturas das primeiras estrelas ajuda a reconstruir como o universo passou de nuvens simples de gás para sistemas capazes de formar elementos pesados e planetas.",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-18T13:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-18T13:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2c5b9ffad244c864",
+      "headline": "Cinco descobertas sobre IA destacam desafios de confiabilidade na conferência NeurIPS",
+      "subtitle": "Evento reuniu mais de 9.000 estudos em aprendizado de máquina e mostrou sensibilidade de modelos a marcas d'água e ruídos.",
+      "body": "Mais de 9.000 estudos foram apresentados na conferência NeurIPS, realizada em Sydney com encontros satélites em Atlanta e Paris. Entre cinco trabalhos selecionados pela Nature, pesquisadores avaliaram como modelos de linguagem tomam decisões em cenários morais e demonstraram que a inclusão de marcas d'água ou caracteres aleatórios pode alterar a precisão das respostas. Outro levantamento apontou que cientistas, antes cautelosos, aceleraram a adoção de inteligência artificial em suas rotinas de pesquisa.",
+      "why_it_matters": "Os achados reforçam que pequenas perturbações de entrada ainda afetam a acurácia de modelos de linguagem, ponto sensível para uso científico e corporativo.",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04106-8",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 79.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "03e10298bec38766",
+      "headline": "Partículas de desgaste de pneus escurecem gelo e neve em regiões remotas",
+      "subtitle": "Atrito entre pneus e asfalto gera quase 5 milhões de toneladas de partículas por ano e reduz refletividade nos Alpes e no Himalaia.",
+      "body": "O contato contínuo entre pneus de veículos e superfícies rodoviárias gera cerca de 5 milhões de toneladas de partículas de borracha e resíduos por ano em escala global. Segundo estudo destacado pela Nature, parte desse material viaja pela atmosfera e se deposita sobre áreas cobertas de gelo e neve nos Alpes, no Himalaia e em outras regiões distantes. Assim como a fuligem, essas partículas reduzem a refletividade da superfície gelada e ampliam a absorção de calor.",
+      "why_it_matters": "O resultado amplia o foco das emissões do transporte rodoviário para além do escapamento, incluindo o desgaste físico de pneus na equação climática.",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04076-x",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 80.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c605ed70c1fd3389",
+      "headline": "Rover Perseverance amplia análise de rochas expostas no interior de cratera em Marte",
+      "subtitle": "Ferramenta de abrasão e broca de coleta permitem examinar superfícies internas de rochas marcianas preservadas.",
+      "body": "Em atualização publicada pela equipe da missão na NASA, o rover Perseverance segue utilizando sua ferramenta de abrasão para remover camadas superficiais de poeira e expor faces internas de rochas no interior da cratera marciana. Desde o pouso em 2021, o equipamento combina essa inspeção direta com a perfuração de testemunhos rochosos armazenados para eventual retorno futuro à Terra.",
+      "why_it_matters": "A análise de superfícies internas sem intemperismo aumenta a precisão na leitura da história geológica de Marte e na seleção das amostras mais relevantes.",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-18T06:12:30Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-18T06:12:30Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9c8f66ec284d7a12",
+      "headline": "Mistral apresenta dois novos modelos compactos de pesos abertos focados em eficiência",
+      "subtitle": "Startup francesa amplia linha de modelos abertos buscando alto desempenho com menor exigência computacional.",
+      "body": "A empresa francesa de inteligência artificial Mistral lançou dois novos modelos compactos de pesos abertos, projetados para combinar desempenho elevado e eficiência operacional. Segundo o TechCrunch, a iniciativa amplia a oferta de modelos abertos voltados a equipes que precisam equilibrar qualidade de resposta e custo de infraestrutura.",
+      "why_it_matters": "Modelos compactos de pesos abertos reduzem barreiras de custo e latência para empresas e desenvolvedores que operam IA em infraestrutura própria ou local.",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-17T18:29:37Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+          "domain": "techcrunch.com",
+          "quality": "B",
+          "published_at": "2026-12-17T18:29:37Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "7cdeb92c1970a2ba",
+      "headline": "Pocket alcança 600 mil dispositivos vendidos e prepara agente de automação de trabalho",
+      "subtitle": "Empresa relata receita anualizada de US$ 200 milhões, com software respondendo por 30% a 40% do faturamento.",
+      "body": "A Pocket informou ter atingido a marca de 600 mil dispositivos vendidos enquanto prepara o lançamento de um agente dedicado à automação de rotinas de trabalho. De acordo com o TechCrunch, a companhia opera atualmente com receita anualizada de US$ 200 milhões, o dobro dos US$ 100 milhões registrados no início do ano, sendo que software já representa entre 30% e 40% da receita total.",
+      "why_it_matters": "O crescimento da fatia de software sinaliza que dispositivos dedicados de IA buscam receita recorrente em fluxos profissionais, além da venda única de hardware.",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-17T17:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
+          "domain": "techcrunch.com",
+          "quality": "B",
+          "published_at": "2026-12-17T17:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "6de0f33f0896932e",
+      "headline": "Vazamento em varejista aponta processador atualizado e mais bateria no Google Pixel 11a",
+      "subtitle": "Material de exposição em loja australiana detalhou melhorias do próximo smartphone intermediário antes do anúncio oficial.",
+      "body": "Especificações atribuídas ao próximo smartphone intermediário Google Pixel 11a apareceram em um material de exposição de uma loja da rede australiana JB Hi-Fi antes do anúncio oficial da fabricante. Segundo relato repercutido pelo The Verge e pelo Android Authority, os principais avanços listados envolvem atualização do processador e aumento na autonomia de bateria.",
+      "why_it_matters": "Para o segmento intermediário, ganhos combinados de eficiência de chip e bateria costumam ser os fatores mais decisivos na vida útil do aparelho.",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-18T14:18:28Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-18T14:18:28Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "de39474b695c3c9d",
+      "headline": "WhatsApp testa nova barra de mensagens no iPhone para ampliar área de digitação",
+      "subtitle": "Mudança reorganiza botões da tela de conversa no iOS para oferecer interface mais limpa ao usuário.",
+      "body": "O WhatsApp iniciou testes de uma nova barra de composição de mensagens na versão para iPhone. Conforme apurado pelo Tecnoblog, a alteração reorganiza os botões de ação dentro da janela de conversa para liberar mais espaço horizontal para a digitação de texto.",
+      "why_it_matters": "Pequenos ajustes ergonômicos na área de digitação melhoram o conforto diário em telas móveis e reduzem toques acidentais.",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-18T14:05:36Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/whatsapp-testa-nova-barra-de-mensagens-no-iphone",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-18T14:05:36Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e3c43b476b4b3011",
+      "headline": "Mercado americano enfrenta vencimento recorde de US$ 7,6 trilhões em opções",
+      "subtitle": "Volume histórico de negociações ao longo do ano ampliou as posições em aberto no evento de Triple Witching.",
+      "body": "O mercado financeiro dos Estados Unidos registra o maior vencimento simultâneo de contratos derivativos da história, conhecido como Triple Witching, somando US$ 7,6 trilhões em opções. De acordo com o InfoMoney, o volume recorde de negociação de opções ao longo do ano elevou substancialmente o estoque de posições em aberto que precisam ser encerradas ou roladas.",
+      "why_it_matters": "Vencimentos dessa magnitude costumam aumentar o volume negociado e gerar oscilações técnicas de curto prazo nos índices acionários globais.",
+      "category": "markets",
+      "category_name": "Mercados e economia",
+      "published_at": "2026-12-18T14:27:40Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/triple-witching-de-us-76-tri-eua-terao-maior-vencimento-de-opcoes-da-historia",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-18T14:27:40Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f1a3c9b50b20b214",
+      "headline": "CDI lidera retorno dos investimentos no Brasil em 2026 e especialistas reforçam diversificação para 2027",
+      "subtitle": "Analistas de renda fixa apontam títulos pós-fixados como base da carteira, mas alertam contra concentração total.",
+      "body": "O CDI superou os demais investimentos no Brasil ao longo de 2026, segundo levantamento debatido no evento Onde Investir InfoMoney 2027. Especialistas de renda fixa ouvidos na cobertura avaliam que ativos pós-fixados continuam formando a base defensiva da carteira, mas recomendam evitar alocação exclusiva nessa classe pensando na composição de risco e retorno para 2027.",
+      "why_it_matters": "Concentrar toda a carteira no ativo vencedor do ano anterior aumenta a vulnerabilidade caso o ciclo de juros ou de prêmios de risco mude nos próximos trimestres.",
+      "category": "markets",
+      "category_name": "Mercados e economia",
+      "published_at": "2026-12-18T14:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/cdi-bateu-todos-os-investimentos-do-brasil-em-2026-vale-deixar-tudo-nele-em-2027",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-18T14:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "24a64d7eb4c2d99a",
+      "headline": "Planejamento de fim de ano destaca uso do 13º salário e de milhas para despesas de janeiro",
+      "subtitle": "Recomendação inclui reservar parte da renda extra para compromissos sazonais e priorizar uso de pontos antes de dinheiro.",
+      "body": "Planejadores da Guelt Investimentos, escritório credenciado à XP, destacaram ao InfoMoney medidas práticas para evitar aperto financeiro na virada do ano. Entre as orientações estão destinar parte do 13º salário para despesas concentradas em janeiro, revisar a cobertura de seguro-viagem antes de deslocamentos e utilizar pontos e milhas acumulados antes de recorrer a gastos diretos em dinheiro.",
+      "why_it_matters": "Antecipar despesas previsíveis de início de ano reduz a necessidade de crédito caro e preserva liquidez no orçamento familiar.",
+      "category": "markets",
+      "category_name": "Mercados e economia",
+      "published_at": "2026-12-18T14:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/advisor/guelt-dicas-organizar-contas-janeiro",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-18T14:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "16134e31aa884e7f",
+      "headline": "Oscilação no Oceano Pacífico provoca mortandade de manguezais na orla costeira",
+      "subtitle": "Estudo associa perda dessas florestas tropicais a níveis do mar anormalmente baixos durante fases quentes da Oscilação Decadal do Pacífico.",
+      "body": "Florestas de mangue ao longo da orla do Oceano Pacífico funcionam como barreira natural contra ondas de tempestade, erosão costeira e inundações por maré. Um novo estudo publicado no periódico Global and Planetary Change e divulgado pelo Phys.org vinculou episódios de mortandade desses manguezais a reduções anômalas do nível do mar durante fases quentes da Oscilação Decadal do Pacífico.",
+      "why_it_matters": "A degradação de manguezais enfraquece a proteção natural de regiões costeiras e exige monitoramento de ciclos oceânicos no planejamento ambiental.",
+      "category": "energy",
+      "category_name": "Energia e meio ambiente",
+      "published_at": "2026-12-18T13:00:06Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-pacific-ocean-oscillation-mangrove-forest.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-18T13:00:06Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "10c624cb6d6ed364",
+      "headline": "Aplicação de rocha moída em lavouras busca remover carbono da atmosfera e elevar produtividade",
+      "subtitle": "Produtores rurais testam versão atualizada do espalhamento de pó de rocha para melhorar o solo e capturar CO2.",
+      "body": "Produtores agrícolas nos Estados Unidos, como Adam Wilbourne em Clarksville, na Virgínia, estão testando uma adaptação moderna da prática de espalhar rocha britada sobre áreas de cultivo. Segundo reportagem publicada pelo Phys.org, a técnica busca aprimorar a fertilidade do solo, impulsionar a produtividade agrícola e, simultaneamente, acelerar a remoção de dióxido de carbono da atmosfera por intemperismo mineral.",
+      "why_it_matters": "Soluções que combinam ganho agronômico direto e captura de carbono tendem a ter adoção mais rápida no campo do que iniciativas puramente compensatórias.",
+      "category": "energy",
+      "category_name": "Energia e meio ambiente",
+      "published_at": "2026-12-18T10:00:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-farming-solution-carbon-dioxide-atmosphere.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-18T10:00:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "7fd528366eb2912b",
+      "headline": "Papa Leão XIV destaca Igrejas orientais católicas em catequese no Vaticano",
+      "subtitle": "Reflexão comentou o decreto conciliar Orientalium Ecclesiarum; no Brasil, ritos orientais reúnem mais de 1 milhão de fiéis.",
+      "body": "Em sua catequese, o Papa Leão XIV abordou o papel e a tradição das Igrejas orientais católicas, comentando o decreto conciliar Orientalium Ecclesiarum. Segundo o Vatican News, no Brasil comunidades maronitas, melquitas e ucranianas celebram em seus próprios ritos litúrgicos, organizadas em eparquias e em um ordinariato que reúnem mais de 1 milhão de fiéis.",
+      "why_it_matters": "A catequese evidencia a diversidade litúrgica em plena comunhão dentro da Igreja Católica, incluindo presença histórica consolidada no Brasil.",
+      "category": "catholic",
+      "category_name": "Religião Católica",
+      "published_at": "2026-12-18T09:52:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/catequese.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-18T09:52:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "cef34bb881ffec53",
+      "headline": "Em encontro com a Ação Católica Juvenil, Papa afirma que cada vida é obra única",
+      "subtitle": "Leão XIV recebeu integrantes da Azione Cattolica dei Ragazzi, movimento juvenil oficializado na Itália em 1969.",
+      "body": "Ao receber membros da Ação Católica Juvenil (Azione Cattolica dei Ragazzi), o Papa Leão XIV incentivou os jovens a reconhecer o valor único de cada vida e a manter a capacidade de se surpreender com a fé. Conforme o Vatican News, a instituição foi oficializada em 1969 no âmbito da Ação Católica Italiana, com raízes em programas educativos voltados a crianças e jovens iniciados no século XX.",
+      "why_it_matters": "O encontro reforça a continuidade de movimentos formativos juvenis na pastoral contemporânea da Igreja.",
+      "category": "catholic",
+      "category_name": "Religião Católica",
+      "published_at": "2026-12-18T12:03:37Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-saudacao-jovens-acao-catolica-italiana.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-18T12:03:37Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "7dd2726d2c1511bd",
+      "headline": "História da Igreja: origem da Ordem dos Cavaleiros Templários após a Primeira Cruzada",
+      "subtitle": "Fundada por Hugo de Payens e nove cavaleiros franceses, ordem combinou vida monástica e proteção de peregrinos.",
+      "body": "Reportagem histórica do Vatican News relembrou a fundação da Ordem dos Cavaleiros Templários, criada por Hugo de Payens e nove cavaleiros franceses após a Primeira Cruzada, realizada em 1099. O grupo estruturou uma ordem militar com regras e características monásticas, tornando-se um dos capítulos mais estudados da história medieval ligada à Igreja Católica.",
+      "why_it_matters": "O resgate documental ajuda a distinguir fatos históricos da fundação templária de lendas populares construídas séculos depois.",
+      "category": "catholic",
+      "category_name": "Religião Católica",
+      "published_at": "2026-12-18T09:18:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/curiosidades-igreja-catolica-ordem-cavaleiros-templarios.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-18T09:18:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "267cc54f51353c7e",
+      "headline": "Expansão gratuita Sea of Sorrow amplia Hollow Knight: Silksong com tema pirata",
+      "subtitle": "Conteúdo adicional desenvolvido pela Team Cherry acrescenta novas áreas e desafios de exploração ao jogo.",
+      "body": "A primeira expansão gratuita de Hollow Knight: Silksong, intitulada Sea of Sorrow, ampliou o universo do jogo desenvolvido pela Team Cherry com uma aventura de ambientação pirata. Segundo avaliação do The Verge, o novo pacote mantém a combinação de cor, trilha sonora, plataforma e combate que caracteriza os diferentes biomas do título.",
+      "why_it_matters": "Lançamentos gratuitos de expansão prolongam o ciclo de vida de jogos independentes e sustentam o engajamento da comunidade sem custos adicionais.",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-18T14:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-18T14:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "12001d8480d468fb",
+      "headline": "Palmeiras atinge limite financeiro e descarta elevar proposta por Danilo, do Botafogo",
+      "subtitle": "Oferta apresentada envolve pouco mais de 15 milhões de euros mais a transferência do meia Rômulo.",
+      "body": "O Palmeiras comunicou que não pretende elevar a proposta enviada ao Botafogo pela contratação do volante Danilo. Segundo o ge, a oferta inclui pouco mais de 15 milhões de euros (cerca de R$ 93 milhões) além da transferência do meia Rômulo, avaliado pelo clube paulista em cerca de 6 milhões de euros (R$ 36,4 milhões). O Botafogo, porém, pede maior valor em dinheiro e outra composição financeira.",
+      "why_it_matters": "O impasse ilustra a disciplina de teto financeiro adotada pelos clubes brasileiros nas negociações de alto valor da janela.",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-18T13:29:20Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/palmeiras-chega-ao-limite-e-descarta-subir-proposta-por-danilo-do-botafogo-veja-valores.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-18T13:29:20Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4bf6876321fd254e",
+      "headline": "Ex-meia Diego Ribas relata transição para treinamentos de liderança após deixar os gramados",
+      "subtitle": "Multicampeão pelo Flamengo e revelado pelo Santos detalhou nova rotina voltada a autonomia e tempo com a família.",
+      "body": "Após encerrar a carreira como jogador profissional, o ex-meia Diego Ribas passou a atuar na condução de treinamentos sobre liderança voltados a executivos e profissionais de diferentes setores. Em entrevista ao quadro Abre Aspas, do ge, o atleta revelado pelo Santos e multicampeão pelo Flamengo explicou a escolha pela nova rotina, destacando a busca por autonomia profissional e tempo com a família.",
+      "why_it_matters": "A trajetória mostra como ex-atletas têm estruturado carreiras pós-esporte em educação executiva e mentoria de equipes.",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-18T14:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/abre-aspas/noticia/2026/12/18/diego-explica-nao-ao-real-madrid-e-revela-o-dia-que-mudou-seu-destino-no-flamengo.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-18T14:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 85.2,
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "headlines": [
+    {
+      "id": "ffc60f667c4dd90a",
+      "headline": "Supercondutividade próxima de 0 °C é observada em experimentos de ultra-alta pressão",
+      "subtitle": "Três estudos independentes relatam recorde de temperatura de transição em compostos ricos em hidrogênio submetidos a pressões extremas.",
+      "body": "Três artigos científicos independentes registraram supercondutividade em torno de 0 °C em compostos ricos em hidrogênio sob condições de ultra-alta pressão. Em materiais supercondutores, a corrente elétrica circula sem resistência, propriedade usada em ímãs de ressonância magnética, aceleradores de partículas e protótipos de cabos de energia com perdas reduzidas. Até hoje, a maioria desses materiais exige resfriamento criogênico muito abaixo da temperatura ambiente.",
+      "why_it_matters": "Aproximar a temperatura de transição de 0 °C indica avanços na física de materiais, embora a dependência de pressões extremas ainda restrinja aplicações comerciais imediatas.",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03861-y",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 79.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2183932f041e7fc5",
+      "headline": "Anthropic libera centenas de conjecturas biológicas geradas por IA e oferece US$ 100 milhões para validação",
+      "subtitle": "Agentes do modelo Claude analisaram bancos genômicos e de estruturas de proteínas públicos em busca de padrões incomuns.",
+      "body": "A Anthropic divulgou centenas de conjecturas biológicas produzidas por agentes de inteligência artificial baseados no modelo Claude, programados para examinar bases públicas de genômica e estrutura de proteínas. Segundo a empresa e relato da revista Nature e do portal The Verge, as hipóteses contam com indícios computacionais, mas ainda precisam de validação experimental em laboratório. Para estimular esses testes, a companhia anunciou até US$ 100 milhões em bolsas para pesquisadores.",
+      "why_it_matters": "O modelo inaugura uma divisão prática de trabalho na ciência: agentes de IA varrem grandes bases de dados para propor hipóteses, enquanto laboratórios humanos assumem a verificação empírica.",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04156-y",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-18T13:00:03Z"
+        }
+      ],
+      "confidence_level": "alta",
+      "confirmation_limitation": null,
+      "editorial_score": 79.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "dd84cc4399faa76a",
+      "headline": "Telescópio James Webb reúne novos indícios sobre as primeiras estrelas do universo",
+      "subtitle": "Observações apontam sinais compatíveis com estrelas primordiais formadas apenas por hidrogênio e hélio.",
+      "body": "O Telescópio Espacial James Webb, operado pela NASA, coletou novos dados que podem oferecer o primeiro olhar detalhado sobre algumas das estrelas mais antigas formadas no universo. Conhecidas como estrelas de População III, elas teriam surgido sem elementos mais pesados do que hidrogênio e hélio. Pesquisadores aguardavam evidências observacionais diretas para testar modelos teóricos sobre essa fase inicial da evolução cósmica.",
+      "why_it_matters": "Identificar assinaturas das primeiras estrelas ajuda a reconstruir como o universo passou de nuvens simples de gás para sistemas capazes de formar elementos pesados e planetas.",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-18T13:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-18T13:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2c5b9ffad244c864",
+      "headline": "Cinco descobertas sobre IA destacam desafios de confiabilidade na conferência NeurIPS",
+      "subtitle": "Evento reuniu mais de 9.000 estudos em aprendizado de máquina e mostrou sensibilidade de modelos a marcas d'água e ruídos.",
+      "body": "Mais de 9.000 estudos foram apresentados na conferência NeurIPS, realizada em Sydney com encontros satélites em Atlanta e Paris. Entre cinco trabalhos selecionados pela Nature, pesquisadores avaliaram como modelos de linguagem tomam decisões em cenários morais e demonstraram que a inclusão de marcas d'água ou caracteres aleatórios pode alterar a precisão das respostas. Outro levantamento apontou que cientistas, antes cautelosos, aceleraram a adoção de inteligência artificial em suas rotinas de pesquisa.",
+      "why_it_matters": "Os achados reforçam que pequenas perturbações de entrada ainda afetam a acurácia de modelos de linguagem, ponto sensível para uso científico e corporativo.",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04106-8",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 79.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "03e10298bec38766",
+      "headline": "Partículas de desgaste de pneus escurecem gelo e neve em regiões remotas",
+      "subtitle": "Atrito entre pneus e asfalto gera quase 5 milhões de toneladas de partículas por ano e reduz refletividade nos Alpes e no Himalaia.",
+      "body": "O contato contínuo entre pneus de veículos e superfícies rodoviárias gera cerca de 5 milhões de toneladas de partículas de borracha e resíduos por ano em escala global. Segundo estudo destacado pela Nature, parte desse material viaja pela atmosfera e se deposita sobre áreas cobertas de gelo e neve nos Alpes, no Himalaia e em outras regiões distantes. Assim como a fuligem, essas partículas reduzem a refletividade da superfície gelada e ampliam a absorção de calor.",
+      "why_it_matters": "O resultado amplia o foco das emissões do transporte rodoviário para além do escapamento, incluindo o desgaste físico de pneus na equação climática.",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04076-x",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 80.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "editorial_summary": "Edição de 18/12/2026 com 21 matérias verificadas e livres de política. Na ciência, destacam-se experimentos de supercondutividade perto de 0 °C sob ultra-alta pressão, a oferta de US$ 100 milhões da Anthropic para testar conjecturas biológicas geradas por IA e novos indícios do telescópio James Webb sobre as primeiras estrelas do universo. Em tecnologia, Mistral lança modelos compactos de pesos abertos e Pocket alcança 600 mil dispositivos. Nos mercados, o vencimento recorde de US$ 7,6 trilhões em opções nos EUA divide espaço com o balanço do CDI em 2026.",
+  "trends": [
+    {
+      "title": "IA avança para pesquisa científica e modelos compactos abertos",
+      "fact_basis": "Fato: Anthropic divulgou centenas de conjecturas biológicas para validação laboratorial, a conferência NeurIPS reuniu mais de 9.000 estudos e a Mistral lançou dois modelos compactos de pesos abertos.",
+      "analysis": "Análise: o ecossistema amadurece em duas frentes complementares, combinando geração assistida de hipóteses científicas com modelos menores e mais eficientes para operação cotidiana.",
+      "practical_implication": "Implicação prática: equipes técnicas ganham opções locais mais baratas, enquanto a validação humana e experimental segue indispensável para garantir confiabilidade."
+    },
+    {
+      "title": "Instrumentação de precisão redefine limites na física e na astronomia",
+      "fact_basis": "Fato: três estudos relataram supercondutividade perto de 0 °C sob ultra-alta pressão, o telescópio James Webb detalhou sinais das primeiras estrelas e o rover Perseverance ampliou análises de rochas em Marte.",
+      "analysis": "Análise: avanços em sensores, espectroscopia e experimentos extremos permitem observar fenômenos antes restritos a modelos teóricos.",
+      "practical_implication": "Implicação prática: mesmo quando o uso comercial ainda está distante, esses marcos orientam a próxima década de pesquisa em materiais e exploração espacial."
+    }
+  ],
+  "discoveries": [
+    {
+      "title": "Conjecturas biológicas geradas por IA com fundo de US$ 100 milhões para validação",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "summary": "Agentes Claude analisaram bancos públicos de genômica e proteínas para propor hipóteses que agora aguardam comprovação experimental em laboratórios.",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-04156-y"
+    },
+    {
+      "title": "Partículas de desgaste de pneus alteram a refletividade de geleiras remotas",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "summary": "Cerca de 5 milhões de toneladas anuais de partículas geradas no atrito de pneus chegam a regiões como Alpes e Himalaia, escurecendo gelo e neve.",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-04076-x"
+    },
+    {
+      "title": "Pó de rocha em lavouras une fertilidade do solo e captura de carbono",
+      "category": "energy",
+      "category_name": "Energia e meio ambiente",
+      "summary": "Fazendas na Virgínia testam versão atualizada do espalhamento de rocha moída para aumentar rendimento agrícola enquanto removem CO2 atmosférico.",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-farming-solution-carbon-dioxide-atmosphere.html"
+    }
+  ],
+  "source_audit": [
+    {
+      "source_name": "Nature",
+      "source_type": "rss",
+      "url_or_query": "https://www.nature.com/nature.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ScienceDaily",
+      "source_type": "rss",
+      "url_or_query": "https://www.sciencedaily.com/rss/all.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "source_type": "rss",
+      "url_or_query": "https://www.technologyreview.com/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Ars Technica",
+      "source_type": "rss",
+      "url_or_query": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "The Verge",
+      "source_type": "rss",
+      "url_or_query": "https://www.theverge.com/rss/index.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Wired",
+      "source_type": "rss",
+      "url_or_query": "https://www.wired.com/feed/rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "TechCrunch",
+      "source_type": "rss",
+      "url_or_query": "https://techcrunch.com/feed/",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "NASA Breaking News",
+      "source_type": "rss",
+      "url_or_query": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Phys.org",
+      "source_type": "rss",
+      "url_or_query": "https://phys.org/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Pesquisa FAPESP",
+      "source_type": "rss",
+      "url_or_query": "https://revistapesquisa.fapesp.br/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Tecnoblog",
+      "source_type": "rss",
+      "url_or_query": "https://tecnoblog.net/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "InfoMoney",
+      "source_type": "rss",
+      "url_or_query": "https://www.infomoney.com.br/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Vatican News (Português)",
+      "source_type": "rss",
+      "url_or_query": "https://www.vaticannews.va/pt.rss.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ge (Esportes)",
+      "source_type": "rss",
+      "url_or_query": "https://ge.globo.com/rss/ge/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    }
+  ],
+  "html_path": "G:\\Meu Drive\\AI-Projects-Repos\\Novo-Nexo-Journal\\output\\NOVO_NEXO_2026-12-18.html",
+  "pdf_path": null,
+  "edition_type": "real",
+  "ai_enabled": false,
+  "metadata": {}
+}

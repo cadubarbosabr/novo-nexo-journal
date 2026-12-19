@@ -1,0 +1,53 @@
+app:
+  name: "NOVO NEXO"
+  mode: "local"
+  use_external_apis: false
+  language: "pt-BR"
+  timezone: "America/Sao_Paulo"
+  default_period: "24h"
+  user_agent: "NovoNexoBot/1.0 (+local-editorial-curator)"
+
+network:
+  request_timeout_seconds: 15
+  max_retries: 2
+  backoff_seconds: 1.5
+  max_redirects: 5
+  max_response_bytes: 2097152
+  validate_links_http: true
+  extract_article_content: true
+  respect_robots_txt: true
+
+collection:
+  max_items_per_feed: 25
+  tavily_max_results_per_query: 5
+  tavily_search_depth: "basic"
+
+curation:
+  min_publish_score: 65
+  high_priority_score: 80
+  review_min_score: 50
+  max_stories_per_category: 8
+  max_headlines: 5
+  title_similarity_threshold: 0.78
+  content_similarity_threshold: 0.72
+  exclude_undated_items: false
+
+scoring_weights:
+  practical_relevance: 0.25
+  impact: 0.25
+  originality: 0.20
+  reliability: 0.20
+  recency: 0.10
+
+openai:
+  timeout_seconds: 30
+  max_retries: 2
+  temperature: 0.2
+  max_articles_for_semantic_filter: 40
+  max_stories_for_synthesis: 25
+
+publication:
+  output_dir: "output"
+  file_prefix: "NOVO_NEXO"
+  layout: "atlas"
+  pdf_format: "A4"
