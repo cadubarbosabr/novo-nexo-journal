@@ -130,16 +130,9 @@ export default function AtlasBroadsheet({
           <div className="flex items-center gap-3">
             <span className="font-semibold text-[#1b2a41]">{longDate}</span>
             <span className="text-[#a89f8e]">|</span>
-            <span>Edição digital · 100% offline</span>
+            <span>Edição digital</span>
           </div>
           <div className="flex items-center gap-3">
-            <span className="inline-flex items-center gap-1.5 text-[#1b6352] font-semibold">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              Sem política
-            </span>
-            <span className="text-[#a89f8e]">|</span>
-            <span>{allStories.length} matérias verificadas</span>
-            <span className="text-[#a89f8e]">|</span>
             <div className="flex items-center gap-1">
               <button
                 type="button"
@@ -772,10 +765,18 @@ export default function AtlasBroadsheet({
         {/* Rodapé limpo (sem página de expediente) */}
         <footer className="mt-8 pt-5 border-t border-[#cbc2af] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-[11px] font-editorial-sans text-[#666055]">
           <span className="font-semibold tracking-[0.12em] uppercase text-[#141413]">
-            Novo Nexo · Edição Digital Atlas Broadsheet
+            Novo Nexo · {formatDateBR(edition.created_at, tz)}
           </span>
           <span>
-            {formatDateBR(edition.created_at, tz)} · Fontes clicáveis em cada matéria
+            Feito por{' '}
+            <a
+              href="https://x.com/CaduBarbosaBR"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-[#1b2a41] hover:underline"
+            >
+              @CaduBarbosaBR
+            </a>
           </span>
         </footer>
       </main>
