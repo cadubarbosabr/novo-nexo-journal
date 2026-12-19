@@ -1,0 +1,1244 @@
+{
+  "id": "ed_20261219_164646",
+  "created_at": "2026-12-19T16:47:03.749010Z",
+  "period_start": "2026-12-18T16:46:46.842586Z",
+  "period_end": "2026-12-19T16:46:46.842586Z",
+  "timezone": "America/Sao_Paulo",
+  "stories": [
+    {
+      "id": "afa543284eb0c9db",
+      "headline": "Fábio Matias chega com ideias e a oportunidade de construir um novo Sport",
+      "subtitle": "Cria do Sport, volante Zé Lucas reúne amigos em pelada beneficente no Recife Considero a contratação de Fábio Matias um acerto da nova diretoria do Sport.",
+      "body": "Não significa dizer que o clube encontrou um treinador sem questionamentos ou que sua trajetória no futebol profissional ofereça garantias de sucesso. Existem trabalhos que não corresponderam às expectativas, e o próprio treinador ainda precisa consolidar uma carreira que, até aqui, apresentou oscilações.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-19T15:27:35Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pe/blogs/cabral-neto/post/2026/12/19/fabio-matias-chega-com-ideias-e-a-oportunidade-de-construir-um-novo-sport.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-19T15:27:35Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 83.2,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c30e1b9b15ec09af",
+      "headline": "2027: a nova (des)ordem mundial e os velhos desafios",
+      "subtitle": "O mundo chega a 2027 com instrumentos extraordinários para enfrentar seus problemas e uma inquietante incapacidade política de fazê-lo.",
+      "body": "Nunca dispusemos de tantos conhecimentos científicos, recursos tecnológicos e possibilidades de comunicação. Tampouco parece faltar dinheiro quando se trata de financiar guerras, disputar mercados ou produzir novas gerações de máquinas inteligentes. Para outras finalidades, contudo, os recursos parecem sempre escassos. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-19T07:37:13Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/2027-nova-des-ordem-mundial-velhos-desafios.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-19T07:37:13Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.2,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "96cd6b5e0353149e",
+      "headline": "Com festa para a torcida, Itabaiana apresenta elenco da temporada 2027",
+      "subtitle": "Com André Penalva anunciado, Itabaiana segue compondo elenco para 2027 Uma noite de festa para a torcida do Itabaiana.",
+      "body": "Na última sexta-feira (18), o clube apresentou à sua torcida na cidade o elenco que irá representar o clube na temporada 2027. Ao todo, 28 jogadores - em uma renovação praticamente completa - irão compôr o time do ano que vem. + Leia mais notícias do Itabaiana no ge Elenco do Itabaiana sendo apresentado para a temporada 2027 Mateus Mendonça/AOI Além dos atletas, foi apresentada a nova comissão técnica, que será comandada por Gabriel Teixeira.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-19T14:38:42Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/se/futebol/times/itabaiana/noticia/2026/12/19/com-festa-para-a-torcida-itabaiana-apresenta-elenco-da-temporada-2027.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-19T14:38:42Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "77edc706f74a814b",
+      "headline": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "subtitle": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.",
+      "body": "Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA,",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-18T20:21:49Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-18T20:21:49Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0b332a701892a2f4",
+      "headline": "A visibilidade de Deus pela Encarnação do Verbo",
+      "subtitle": "",
+      "body": "Nós somos chamados a viver de uma forma intensa o mistério da encarnação do Verbo de Deus na história, assumindo-a como de fato Ele a assumiu, dando-lhe vida nova para que todos tenham a vida em seu nome (cfr. Jo 10,10). Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-19T07:46:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/visibilidade-deus-encarnacao-verbo.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-19T07:46:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f70fc6462db39ddb",
+      "headline": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "subtitle": "",
+      "body": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-18T16:56:28Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-18T16:56:28Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "5c234b2431f922e2",
+      "headline": "Corinthians encaminha empréstimo de Pedro Raul ao Internacional",
+      "subtitle": "Central do Mercado: Corinthians e Internacional podem trocar Gui Negão por Alan Patrick O Corinthians encaminhou o empréstimo de Pedro Raul ao Internacional até o fim de 2027.",
+      "body": "+ Siga o canal ge Corinthians no WhatsApp A negociação avançou na manhã deste sábado, e os clubes agora discutem a divisão do pagamento dos salários do jogador de 30 anos para fechar o acordo. Corinthians x Vitória Pedro Raul Anderson Romao / Anderson Romão/AGIF Mais notícias do Corinthians: + Corinthians fecha patrocínio de R$ 24 milhões + Corinthians dispensa 93% dos jogadores de base contratados por Augusto Melo Pedro Raul foi pouco aproveitado pelo técnico Clarence Seedorf na reta final do.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-19T15:50:33Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/19/corinthians-encaminha-emprestimo-de-pedro-raul-ao-internacional.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-19T15:50:33Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "022b4eb1bd95d933",
+      "headline": "Villalba diz não ter conversado com Botafogo sobre futuro e lamenta queda: \"É difícil explicar\"",
+      "subtitle": "Central do Mercado: entenda as exigências do Botafogo para vender Danilo ao Palmeiras De férias no Uruguai, o atacante Lucas Villalba deixou em aberto seu futuro no Botafogo.",
+      "body": "Em entrevista concedida por telefone à rádio El Espectador Deportes, o camisa 77 afirmou que ainda não teve conversas sobre sua permanência para a próxima temporada, mas que está treinando focado na reapresentação da equipe profissional, marcada para o dia 3 de janeiro. + Diretor de futebol do Botafogo, Léo Coelho negocia com o Fortaleza : Sinceramente, ainda não falei (com o clube). Esse lado fica com meu representante, de entender quais são os planos que o Botafogo tem para mim.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-19T16:25:08Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/19/villalba-diz-nao-ter-conversado-com-botafogo-sobre-futuro-e-lamenta-queda-e-dificil-explicar.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-19T16:25:08Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "508d3a3c4b8956d1",
+      "headline": "Marcão poderá voltar ao posto de auxiliar em caso de insucesso como técnico do Fluminense; entenda",
+      "subtitle": "",
+      "body": "Presidente do Fluminense comenta decisão de manter Marcão: \"Confiança no trabalho\" Marcão seguirá no comando do Fluminense para 2027, mas a pergunta que fica é: em caso de insucesso, ele será demitido? Antes de assumir o comando do time, ele exercia a função de auxiliar técnico permanente. Era homem de confiança da diretoria e ficou no clube durante a passagem de diferentes treinadores. Desde 2019, Marcão atuava como interino em caso de demissões de técnicos, o que se repetiu após a saída de Zubeldía, em agosto.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-19T15:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/19/marcao-podera-voltar-ao-posto-de-auxiliar-em-caso-de-insucesso-como-tecnico-do-fluminense-veja-detalhes.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-19T15:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2183932f041e7fc5",
+      "headline": "Anthropic releases hundreds of AI biology ‘conjectures’ : and offers $100 million for testing them",
+      "subtitle": "",
+      "body": "Conjectures are AI-generated insights supported by computational evidence that have not yet been confirmed experimentally.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04156-y",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 78.0,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ac6e45477040ce02",
+      "headline": "APOD: 2026 December 19 - Pinhole Panorama Solargraph",
+      "subtitle": "",
+      "body": "APOD Science APOD APOD: 2026 December 19 -… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-19T05:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-19T05:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e0de4a5c9ce5d83e",
+      "headline": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "subtitle": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
+      "body": "One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-19T03:21:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-19T03:21:02Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "bef52bdcc7b0cf7e",
+      "headline": "NASA Takes Quantum Communications to Skies",
+      "subtitle": "",
+      "body": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-18T19:22:10Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/aeronautics/quantum-communications-first",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-18T19:22:10Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4fb31d86cfa3dc0e",
+      "headline": "Space Station Festivities",
+      "subtitle": "",
+      "body": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-18T17:10:13Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/image-article/space-station-festivities",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-18T17:10:13Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9214fb9a0c4f372d",
+      "headline": "Cavadini: saber que somos amados, é assim que a humanidade se cura",
+      "subtitle": "O teólogo estadunidense, agraciado com o Prêmio Ratzinger 2026, reflete sobre as raízes agostinianas do pensamento de Bento XVI e Leão XIV.",
+      "body": "Em entrevista à mídia vaticana, ele explica por que a teologia deve estar atenta às questões mais profundas do ser humano, quais desafios a inteligência artificial impõe à dignidade humana e o que a fé cristã pode oferecer a uma geração que enfrenta a ansiedade e a pressão pelo sucesso. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-19T14:33:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cavadini-somos-amados-humanidade-teologia-bento-leao.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-19T14:33:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a8576c1fff9a30db",
+      "headline": "São Belarmino, a paróquia que aguarda o Papa Leão",
+      "subtitle": "Última visita pastoral de Leão XIV às paróquias de sua diocese.",
+      "body": "No quarto domingo do Advento, o Pontífice é aguardado neste domingo, 20 de dezembro, no bairro de Parioli e na igreja do santo cujo onomástico se celebra e cujo título o cardeal Bergoglio possuía. Uma paróquia que é ponto de encontro de muitas almas e que, como destaca o pároco, monsenhor Andrea Lonardo, foi pega de surpresa pelo anúncio da visita do Papa. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-19T12:50:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/sao-belarmino-paroquia-aguarda-papa-leao.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-19T12:50:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f4533e94c7e45276",
+      "headline": "Papa Leão destaca missão da teologia e legado de Bento XVI",
+      "subtitle": "",
+      "body": "Em audiência neste sábado (19), na entrega do Prêmio Ratzinger 2026, o Pontífice homenageou o teólogo John Cavadini e afirmou que a ciência da fé não deve se limitar a exercícios acadêmicos, mas apontar para Cristo e ensinar a olhar o mundo à luz do Evangelho. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-19T11:39:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-destaca-missao-teologia-legado-bento-xvi.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-19T11:39:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "37b5307c076c48b4",
+      "headline": "Em breve beatificados três mártires, testemunhas da fé",
+      "subtitle": "",
+      "body": "Serão elevados às honras dos altares como mártires o padre Rodolfo Lunkenbein, salesiano, e Simão Cristino Koge Kudugodu, conhecido como Simão Bororo, assassinados por ódio à fé e por seu empenho na defesa dos direitos e das terras do povo Bororo, no Mato Grosso, no Brasil, e também o padre Alfonsas Lipniūnas, que foi prisioneiro no campo de concentração de Stutthof durante o regime nazista. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-19T11:10:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/beatificados-tres-martires-testemunhas-fe.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-19T11:10:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "1431b95e0e11cc9f",
+      "headline": "Rodolfo Lunkenbein e Simão Bororo rumo à beatificação: Papa reconhece o martírio",
+      "subtitle": "",
+      "body": "A notícia chega no ano em que a comunidade de Meruri comemorou o quinquagésimo aniversário da morte de Rodolfo e Simão, preservando sua memória nos locais onde viveram e testemunharam o Evangelho. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-19T11:06:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/rodolfo-lunkenbein-simao-bororo-beatificacao-papa.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-19T11:06:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f1a3d4c4e1f5d8e3",
+      "headline": "Natal: O que os anjos estão tentando nos mostrar?",
+      "subtitle": "",
+      "body": "Se o nosso coração for embalado pelo bebê na mansidão da manjedoura, já não nos perturbam os espinhos nem nos intimidam os perigos da jornada. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-19T10:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-que-anjos-estao-tentando-mostrar.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-19T10:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b68d138920609eaa",
+      "headline": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "subtitle": "",
+      "body": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-19T14:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-19T14:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.2,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "7c617761b1cec4a7",
+      "headline": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
+      "subtitle": "",
+      "body": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-19T11:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/best-sonos-deals-december-2026",
+          "domain": "wired.com",
+          "quality": "B",
+          "published_at": "2026-12-19T11:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e25f8d1662f2d190",
+      "headline": "PS5 vai bem e Sony não tem pressa para lançar o PS6, diz CEO",
+      "subtitle": "Hiroki Totoki afirmou que o PlayStation 5 chegou a 100 milhões de unidades vendidas.",
+      "body": "Sucessor segue sem previsão. PS5 vai bem e Sony não tem pressa para lançar o PS6, diz CEO",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-18T20:02:49Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/ps5-vai-bem-e-sony-nao-tem-pressa-para-lancar-o-ps6-diz-ceo",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-18T20:02:49Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "7a04ca30041edc6e",
+      "headline": "Bahia anuncia renovação com o zagueiro Fredi",
+      "subtitle": "",
+      "body": "Rodrigo Nestor comenta mudança de status no Bahia: \"Me preparei bastante\" O Bahia anunciou, na manhã deste sábado, a renovação de contrato com zagueiro Fredi, de 20 anos, até dezembro de 2028. O atleta tinha vínculo com o Tricolor até o fim do ano que vem. Siga o ge Bahia nos Canais do WhatsApp Veja quem chega e quem sai do Bahia em 2026 Fredi atuou apenas cinco vezes pelo time principal do Bahia nesta temporada, todos os jogos pelo Campeonato Baiano.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-19T16:04:41Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/19/bahia-anuncia-renovacao-com-o-zagueiro-fredi.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-19T16:04:41Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4f7a2fe8db1a7f63",
+      "headline": "Da Série B à Sul-Americana: Josué consolida protagonismo no Coritiba e traça meta para 2027",
+      "subtitle": "Coritiba anuncia renovação de Josué Camisa 10 do Coritiba, Josué passou por diferentes fases desde que chegou ao clube há pouco mais de dois anos.",
+      "body": "Ele disputou a Série B em 2024, conquistou o título da competição em 2025 e debutou na elite do Brasileirão como o garçom da temporada. Renovado com o clube para 2027, ele vai disputar a Sul-Americana, na volta do Coxa ao calendário internacional em 10 anos.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-19T15:30:10Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/19/da-serie-b-a-sul-americana-josue-consolida-protagonismo-no-coritiba-e-traca-meta-para-2027.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-19T15:30:10Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "82e957d6b161f51b",
+      "headline": "Gene-editing animal study retracted following death of child",
+      "subtitle": "",
+      "body": "The researchers failed to mention that they had given the therapy to a girl in China, who subsequently died.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04134-4",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 76.0,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2fba9890b7583b48",
+      "headline": "Of course AI can’t make GTA VI",
+      "subtitle": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people.",
+      "body": "Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-19T14:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-19T14:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "953b6fc6d5c82a29",
+      "headline": "Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos",
+      "subtitle": "",
+      "body": "A empresa bloqueará pesquisas relacionadas ao pré-treinamento de modelos de linguagem The post Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-19T16:18:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/anthropic-restringe-uso-do-claude-para-pesquisa-de-modelos-de-ia-para-evitar-riscos",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-19T16:18:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3b6b6d486988d301",
+      "headline": "As pessoas querem muito tirar este bonequinho do WhatsApp, mas a Meta não deixa",
+      "subtitle": "Ícone do agente de IA Muse aparece até para quem nunca ativou o recurso.",
+      "body": "Busca pelo assunto disparou mais de 5.000%. As pessoas querem muito tirar este bonequinho do WhatsApp, mas a Meta não deixa",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-18T19:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-18T19:30:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.9,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "42843d764a89cb5d",
+      "headline": "Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
+      "subtitle": "Sucessor do Hydrogen consome menos tokens, com avanços em programação, raciocínio e execução de tarefas por agentes.",
+      "body": "Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-18T18:59:33Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/gemini-helium-google-troca-modelo-de-ia-padrao-apos-apenas-cinco-semanas",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-18T18:59:33Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.9,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3de19e8d52c0102e",
+      "headline": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "subtitle": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome.",
+      "body": "When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-18T23:47:42Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-18T23:47:42Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "eec2d9c865380b12",
+      "headline": "ChatGPT’s Skydive voice control is now on Windows",
+      "subtitle": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
+      "body": "The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-18T23:04:08Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-18T23:04:08Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ae11067cb57f2ce9",
+      "headline": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "subtitle": "",
+      "body": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-18T19:29:10Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt",
+          "domain": "techcrunch.com",
+          "quality": "B",
+          "published_at": "2026-12-18T19:29:10Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ae2c82236e249316",
+      "headline": "Número de mortos sobe para 50 na explosão em uma mina na Índia",
+      "subtitle": "",
+      "body": "Chances de encontrar sobreviventes são mínimas, afirmaram as autoridades The post Número de mortos sobe para 50 na explosão em uma mina na Índia appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-19T16:26:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/numero-de-mortos-sobe-para-50-na-explosao-em-uma-mina-na-india",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-19T16:26:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "1e2139a35cc96f0c",
+      "headline": "Órgão regulador da Índia propõe restringir redes sociais para crianças",
+      "subtitle": "",
+      "body": "Se ⁠as propostas forem adotadas, a Índia se juntará a um número crescente de países que tentam restringir o acesso de crianças às redes sociais, como a Austrália e o Reino Unido The post Órgão regulador da Índia propõe restringir redes sociais para crianças appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-19T16:11:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/orgao-regulador-da-india-propoe-restringir-redes-sociais-para-criancas",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-19T16:11:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e1b9b9056fd66786",
+      "headline": "Tesouro dos EUA retira sanções contra seis empresas e nove petroleiras ligadas ao Irã",
+      "subtitle": "",
+      "body": "Babylon Navigation DMCC, Tryfo Navigation, Odiar Management, Topsail Shipholding, Keely Shiptrade Limited e Panarea Marine estão entre as empresas excluídas das sanções The post Tesouro dos EUA retira sanções contra seis empresas e nove petroleiras ligadas ao Irã appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-19T16:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/tesouro-dos-eua-retira-sancoes-contra-seis-empresas-e-nove-petroleiras-ligadas-ao-ira",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-19T16:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c08afd069ee36d83",
+      "headline": "Avião de propaganda aérea cai próximo ao Forte de Copacabana",
+      "subtitle": "",
+      "body": "Uma equipe do Corpo de Bombeiros informou que o piloto estava sozinho na aeronave e conseguiu nadar até a Terceira Praia, área reservada utilizada pelos militares The post Avião de propaganda aérea cai próximo ao Forte de Copacabana appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-19T15:50:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/aviao-de-propaganda-aerea-cai-proximo-ao-forte-de-copacabana",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-19T15:50:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9a3b07494b8835b7",
+      "headline": "Cidades francesas reforçam segurança ante risco de tumultos durante compras de Natal",
+      "subtitle": "",
+      "body": "Mais cedo neste sábado, lojas e bancos estavam protegendo suas vitrines com tábuas The post Cidades francesas reforçam segurança ante risco de tumultos durante compras de Natal appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-19T15:40:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/cidades-francesas-reforcam-seguranca-ante-risco-de-tumultos-durante-compras-de-natal",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-19T15:40:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "headlines": [
+    {
+      "id": "afa543284eb0c9db",
+      "headline": "Fábio Matias chega com ideias e a oportunidade de construir um novo Sport",
+      "subtitle": "Cria do Sport, volante Zé Lucas reúne amigos em pelada beneficente no Recife Considero a contratação de Fábio Matias um acerto da nova diretoria do Sport.",
+      "body": "Não significa dizer que o clube encontrou um treinador sem questionamentos ou que sua trajetória no futebol profissional ofereça garantias de sucesso. Existem trabalhos que não corresponderam às expectativas, e o próprio treinador ainda precisa consolidar uma carreira que, até aqui, apresentou oscilações.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-19T15:27:35Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pe/blogs/cabral-neto/post/2026/12/19/fabio-matias-chega-com-ideias-e-a-oportunidade-de-construir-um-novo-sport.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-19T15:27:35Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 83.2,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c30e1b9b15ec09af",
+      "headline": "2027: a nova (des)ordem mundial e os velhos desafios",
+      "subtitle": "O mundo chega a 2027 com instrumentos extraordinários para enfrentar seus problemas e uma inquietante incapacidade política de fazê-lo.",
+      "body": "Nunca dispusemos de tantos conhecimentos científicos, recursos tecnológicos e possibilidades de comunicação. Tampouco parece faltar dinheiro quando se trata de financiar guerras, disputar mercados ou produzir novas gerações de máquinas inteligentes. Para outras finalidades, contudo, os recursos parecem sempre escassos. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-19T07:37:13Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/2027-nova-des-ordem-mundial-velhos-desafios.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-19T07:37:13Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.2,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "96cd6b5e0353149e",
+      "headline": "Com festa para a torcida, Itabaiana apresenta elenco da temporada 2027",
+      "subtitle": "Com André Penalva anunciado, Itabaiana segue compondo elenco para 2027 Uma noite de festa para a torcida do Itabaiana.",
+      "body": "Na última sexta-feira (18), o clube apresentou à sua torcida na cidade o elenco que irá representar o clube na temporada 2027. Ao todo, 28 jogadores - em uma renovação praticamente completa - irão compôr o time do ano que vem. + Leia mais notícias do Itabaiana no ge Elenco do Itabaiana sendo apresentado para a temporada 2027 Mateus Mendonça/AOI Além dos atletas, foi apresentada a nova comissão técnica, que será comandada por Gabriel Teixeira.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-19T14:38:42Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/se/futebol/times/itabaiana/noticia/2026/12/19/com-festa-para-a-torcida-itabaiana-apresenta-elenco-da-temporada-2027.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-19T14:38:42Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.7,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "77edc706f74a814b",
+      "headline": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "subtitle": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.",
+      "body": "Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA,",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-18T20:21:49Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-18T20:21:49Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0b332a701892a2f4",
+      "headline": "A visibilidade de Deus pela Encarnação do Verbo",
+      "subtitle": "",
+      "body": "Nós somos chamados a viver de uma forma intensa o mistério da encarnação do Verbo de Deus na história, assumindo-a como de fato Ele a assumiu, dando-lhe vida nova para que todos tenham a vida em seu nome (cfr. Jo 10,10). Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-19T07:46:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/visibilidade-deus-encarnacao-verbo.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-19T07:46:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "editorial_summary": "Esta edição reúne 38 matérias aprovadas em processamento 100% local após coleta direta de fontes públicas, verificação de qualidade, deduplicação e filtro absoluto contra conteúdo político. Os principais destaques concentram-se em: Esportes e entretenimento (8), Religião católica (8), Ciência e pesquisa (8), Tecnologia e inteligência artificial (8).",
+  "trends": [],
+  "discoveries": [
+    {
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "summary": "Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA,",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies"
+    },
+    {
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonf",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element"
+    },
+    {
+      "title": "Anthropic releases hundreds of AI biology ‘conjectures’ : and offers $100 million for testing them",
+      "summary": "Conjectures are AI-generated insights supported by computational evidence that have not yet been confirmed experimentally.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-04156-y"
+    },
+    {
+      "title": "APOD: 2026 December 19 - Pinhole Panorama Solargraph",
+      "summary": "APOD Science APOD APOD: 2026 December 19 -… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph"
+    },
+    {
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "summary": "One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data"
+    }
+  ],
+  "source_audit": [
+    {
+      "source_name": "Nature",
+      "source_type": "rss",
+      "url_or_query": "https://www.nature.com/nature.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ScienceDaily",
+      "source_type": "rss",
+      "url_or_query": "https://www.sciencedaily.com/rss/all.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "source_type": "rss",
+      "url_or_query": "https://www.technologyreview.com/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Ars Technica",
+      "source_type": "rss",
+      "url_or_query": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "The Verge",
+      "source_type": "rss",
+      "url_or_query": "https://www.theverge.com/rss/index.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Wired",
+      "source_type": "rss",
+      "url_or_query": "https://www.wired.com/feed/rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "TechCrunch",
+      "source_type": "rss",
+      "url_or_query": "https://techcrunch.com/feed/",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "NASA Breaking News",
+      "source_type": "rss",
+      "url_or_query": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Phys.org",
+      "source_type": "rss",
+      "url_or_query": "https://phys.org/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Pesquisa FAPESP",
+      "source_type": "rss",
+      "url_or_query": "https://revistapesquisa.fapesp.br/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Tecnoblog",
+      "source_type": "rss",
+      "url_or_query": "https://tecnoblog.net/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "InfoMoney",
+      "source_type": "rss",
+      "url_or_query": "https://www.infomoney.com.br/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Vatican News (Português)",
+      "source_type": "rss",
+      "url_or_query": "https://www.vaticannews.va/pt.rss.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ge (Esportes)",
+      "source_type": "rss",
+      "url_or_query": "https://ge.globo.com/rss/ge/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    }
+  ],
+  "html_path": "/home/runner/work/novo-nexo-journal/novo-nexo-journal/output/NOVO_NEXO_2026-12-19.html",
+  "pdf_path": null,
+  "edition_type": "real",
+  "ai_enabled": false,
+  "metadata": {}
+}
