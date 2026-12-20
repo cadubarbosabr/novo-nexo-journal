@@ -263,27 +263,27 @@ export default function AtlasBroadsheet({
         )}
       </div>
 
-      {/* Masthead clássico: título à esquerda + cards de cotação à direita */}
+      {/* Masthead clássico centralizado + faixa de cotações abaixo do título */}
       <header className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 md:pt-8 pb-4">
-        <div className="border-b-[2px] md:border-b-[3px] border-[#141413] pb-4 md:pb-5 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 lg:gap-8">
-          <div className="text-center lg:text-left shrink-0">
-            <div className="flex items-center justify-center lg:justify-start gap-2 sm:gap-3 mb-1.5 md:mb-2">
-              <span className="h-px w-6 sm:w-10 bg-[#9c9280]" />
-              <span className="text-[10px] sm:text-[11px] font-editorial-sans uppercase tracking-[0.2em] sm:tracking-[0.24em] text-[#666055] font-semibold">
+        <div className="border-b-[2px] md:border-b-[3px] border-[#141413] pb-4 md:pb-5">
+          <div className="text-center">
+            <div className="flex items-center justify-center gap-2 sm:gap-3 mb-1.5 md:mb-2">
+              <span className="h-px w-6 sm:w-16 bg-[#9c9280]" />
+              <span className="text-[10px] sm:text-[11px] font-editorial-sans uppercase tracking-[0.2em] sm:tracking-[0.26em] text-[#666055] font-semibold">
                 Curadoria Factual Sem Política
               </span>
-              <span className="h-px w-6 sm:w-10 bg-[#9c9280] lg:hidden" />
+              <span className="h-px w-6 sm:w-16 bg-[#9c9280]" />
             </div>
             <h1
               onClick={() => handleSelectCategory('all')}
-              className="hidden md:block font-editorial-display text-5xl xl:text-6xl font-bold tracking-[0.05em] leading-none text-[#141413] cursor-pointer"
+              className="hidden md:block font-editorial-display text-6xl lg:text-7xl font-bold tracking-[0.06em] leading-none text-[#141413] cursor-pointer"
             >
               NOVO NEXO
             </h1>
             <div className="md:hidden text-[11px] font-editorial-sans font-semibold uppercase tracking-[0.1em] text-[#1b2a41] mb-1">
               {longDate} · {allStories.length} matérias
             </div>
-            <p className="mt-1.5 md:mt-2 text-xs sm:text-sm font-editorial-serif italic text-[#4d4840] max-w-md mx-auto lg:mx-0">
+            <p className="mt-1.5 md:mt-2.5 text-xs sm:text-sm font-editorial-serif italic text-[#4d4840] max-w-xl mx-auto">
               Ciência, tecnologia, mercados, energia e cultura com fontes primárias e zero ruído partidário.
             </p>
           </div>
@@ -299,7 +299,7 @@ export default function AtlasBroadsheet({
             return (
               <div
                 aria-label="Portfólio financeiro (Yahoo Finance)"
-                className="w-full lg:flex-1 lg:max-w-[780px] grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-1.5"
+                className="mt-4 pt-4 border-t border-[#d6cfc2] grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-1.5"
               >
                 {headerQuotes.map((q) => {
                   const up = q.change_pct > 0;
@@ -312,18 +312,18 @@ export default function AtlasBroadsheet({
                       href={q.url || 'https://finance.yahoo.com/'}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group px-2 py-1.5 bg-[#faf6ee] border border-[#cbc2af] border-t-2 hover:border-[#935a12] transition-colors flex flex-col justify-between gap-1 min-w-0"
+                      className="group px-2.5 py-2 bg-[#faf6ee] border border-[#cbc2af] border-t-2 hover:border-[#935a12] transition-colors flex flex-col justify-between gap-1 min-w-0"
                       style={{
                         borderTopColor: up ? '#1b6352' : down ? '#a6232b' : '#935a12',
                       }}
                     >
                       <div className="flex items-center justify-between gap-1 min-w-0">
-                        <span className="text-[9px] font-editorial-sans font-bold uppercase tracking-[0.06em] text-[#141413] truncate group-hover:text-[#935a12]">
+                        <span className="text-[9.5px] font-editorial-sans font-bold uppercase tracking-[0.06em] text-[#141413] truncate group-hover:text-[#935a12]">
                           {q.label.replace(/\s*\([^)]*\)/, '')}
                         </span>
                         <span
                           className={[
-                            'text-[8.5px] font-editorial-mono font-semibold tabular-nums shrink-0',
+                            'text-[9px] font-editorial-mono font-semibold tabular-nums shrink-0',
                             up ? 'text-[#1b6352]' : down ? 'text-[#a6232b]' : 'text-[#666055]',
                           ].join(' ')}
                         >
@@ -335,7 +335,7 @@ export default function AtlasBroadsheet({
                           <Sparkline points={q.sparkline} positive={q.change_pct >= 0} slug={q.slug} />
                         </div>
                       )}
-                      <div className="text-[11px] font-editorial-mono font-bold text-[#141413] tabular-nums truncate leading-none">
+                      <div className="text-[11.5px] font-editorial-mono font-bold text-[#141413] tabular-nums truncate leading-none">
                         {q.value}
                       </div>
                     </a>
