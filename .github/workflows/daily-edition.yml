@@ -2,8 +2,8 @@ name: Edição Diária Novo Nexo (Hostinger)
 
 on:
   schedule:
-    # Roda todo dia às 07:17 BRT (10:17 UTC) para evitar fila de minuto cheio
-    - cron: "17 10 * * *"
+    # Roda todo dia às 05:45 BRT (08:45 UTC)
+    - cron: "45 8 * * *"
   workflow_dispatch:
     inputs:
       period:
