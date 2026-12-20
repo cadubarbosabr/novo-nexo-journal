@@ -14,6 +14,7 @@ import {
   Printer,
   AlertTriangle,
 } from 'lucide-react';
+import StoryMedia from '../components/StoryMedia';
 import {
   getCategoryPalette,
   getConfidenceMeta,
@@ -545,22 +546,12 @@ export default function AtlasBroadsheet({
                             </p>
                           )}
 
-                          {leadStory.image_url && (
-                            <figure className="mb-5 overflow-hidden border border-[#cbc2af] bg-[#ebe4d5]">
-                              <img
-                                src={leadStory.image_url}
-                                alt={leadStory.headline}
-                                loading="lazy"
-                                decoding="async"
-                                referrerPolicy="no-referrer"
-                                onError={(e) => {
-                                  e.currentTarget.parentElement.style.display = 'none';
-                                }}
-                                onClick={() => onOpenStory(leadStory)}
-                                className="retro-photo w-full aspect-[16/9] object-cover cursor-pointer block"
-                              />
-                            </figure>
-                          )}
+                          <StoryMedia
+                            story={leadStory}
+                            aspect="aspect-[16/9]"
+                            onClick={() => onOpenStory(leadStory)}
+                            className="mb-5"
+                          />
 
                           <p className="dropcap font-editorial-serif text-[0.99rem] sm:text-[1rem] leading-[1.74] text-[#262420] mb-5 sm:mb-6">
                             {leadStory.body}
@@ -750,22 +741,12 @@ export default function AtlasBroadsheet({
                               </span>
                             </div>
 
-                            {story.image_url && (
-                              <figure className="mb-3 overflow-hidden border border-[#cbc2af] bg-[#ebe4d5]">
-                                <img
-                                  src={story.image_url}
-                                  alt={story.headline}
-                                  loading="lazy"
-                                  decoding="async"
-                                  referrerPolicy="no-referrer"
-                                  onError={(e) => {
-                                    e.currentTarget.parentElement.style.display = 'none';
-                                  }}
-                                  onClick={() => onOpenStory(story)}
-                                  className="retro-photo w-full aspect-[16/10] object-cover cursor-pointer block"
-                                />
-                              </figure>
-                            )}
+                            <StoryMedia
+                              story={story}
+                              aspect="aspect-[16/10]"
+                              onClick={() => onOpenStory(story)}
+                              className="mb-3"
+                            />
 
                             <h3
                               onClick={() => onOpenStory(story)}

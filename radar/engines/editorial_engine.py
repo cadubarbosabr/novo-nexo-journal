@@ -9,6 +9,7 @@ from typing import Optional
 from radar.config import AppConfig
 from radar.engines.intelligence_engine import IntelligenceEngine
 from radar.translator import PortugueseTranslator, is_portuguese
+from radar.url_utils import is_safe_public_url
 from radar.models import (
     Article,
     ConfidenceLevel,
@@ -134,6 +135,7 @@ class EditorialEngine:
             per_cat_counter[cat_slug] = per_cat_counter.get(cat_slug, 0) + 1
 
         stories.sort(key=lambda s: s.editorial_score, reverse=True)
+        self._backfill_missing_images(stories)
         headlines = stories[:max_headlines]
 
         editorial_summary, trends, discoveries = self.intelligence.build_edition_intelligence(
@@ -156,6 +158,48 @@ class EditorialEngine:
             edition_type=edition_type,
             ai_enabled=self.intelligence.ai_available and edition_type == EditionType.REAL,
         )
+
+    def _backfill_missing_images(self, stories: list[PublishedStory]) -> None:
+        """Busca og:image / twitter:image apenas para matérias aprovadas ainda sem imagem."""
+        missing = [s for s in stories if not s.image_url and not s.is_demo and s.sources]
+        if not missing:
+            return
+        try:
+            import httpx
+            from bs4 import BeautifulSoup
+        except Exception:
+            return
+
+        headers = {
+            "User-Agent": "Mozilla/5.0 (compatible; NovoNexoBot/1.0)",
+            "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.1",
+        }
+        with httpx.Client(timeout=8.0, follow_redirects=True, max_redirects=4, headers=headers) as client:
+            for story in missing:
+                url = story.sources[0].url
+                safe, _ = is_safe_public_url(url, resolve_dns=False)
+                if not safe:
+                    continue
+                try:
+                    resp = client.get(url)
+                    if resp.status_code >= 400 or "html" not in resp.headers.get("content-type", "").lower():
+                        continue
+                    soup = BeautifulSoup(resp.text[:180_000], "html.parser")
+                    for attrs in (
+                        {"property": "og:image"},
+                        {"property": "og:image:secure_url"},
+                        {"name": "twitter:image"},
+                        {"name": "twitter:image:src"},
+                    ):
+                        tag = soup.find("meta", attrs=attrs)
+                        if tag and tag.get("content"):
+                            candidate = str(tag["content"]).strip()
+                            ok, _ = is_safe_public_url(candidate, resolve_dns=False)
+                            if ok:
+                                story.image_url = candidate
+                                break
+                except Exception as exc:
+                    self.logger.debug("Fallback og:image falhou para '%s': %s", story.headline[:50], exc)
 
     @staticmethod
     def _collect_unique_sources(group_articles: list[Article]) -> list[StorySource]:

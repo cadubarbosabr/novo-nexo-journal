@@ -80,12 +80,16 @@ def _extract_entry_image(entry: object) -> Optional[str]:
                 enc_type = str(enc.get("type") or "").lower()
                 if enc_type.startswith("image/"):
                     candidates.append(str(enc["href"]))
-        raw_html = str(entry.get("summary") or entry.get("description") or "")
-        if "<img" in raw_html.lower():
-            soup = BeautifulSoup(raw_html, "html.parser")
-            img = soup.find("img", src=True)
-            if img and img.get("src"):
-                candidates.append(str(img["src"]))
+        html_blobs = [str(entry.get("summary") or ""), str(entry.get("description") or "")]
+        for content_item in entry.get("content") or []:
+            if isinstance(content_item, dict) and content_item.get("value"):
+                html_blobs.append(str(content_item["value"]))
+        for raw_html in html_blobs:
+            if "<img" in raw_html.lower():
+                soup = BeautifulSoup(raw_html, "html.parser")
+                img = soup.find("img", src=True)
+                if img and img.get("src"):
+                    candidates.append(str(img["src"]))
 
     for url in candidates:
         cleaned = url.strip()
