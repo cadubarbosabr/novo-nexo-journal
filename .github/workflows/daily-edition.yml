@@ -91,6 +91,62 @@ jobs:
             git push origin main
           fi
 
+      - name: Limpar arquivos do deploy anterior na raiz / e default.php em public_html
+        env:
+          FTP_SERVER: ${{ secrets.HOSTINGER_FTP_SERVER }}
+          FTP_USER: ${{ secrets.HOSTINGER_FTP_USERNAME }}
+          FTP_PASS: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
+        run: |
+          python - <<'PY'
+          import ftplib, os
+
+          def rm_tree(ftp, path):
+              try:
+                  items = ftp.nlst(path)
+              except Exception:
+                  return
+              for item in items:
+                  name = item.rstrip("/").split("/")[-1]
+                  if name in (".", ".."):
+                      continue
+                  full = item if item.startswith(path) else f"{path.rstrip('/')}/{name}"
+                  try:
+                      ftp.delete(full)
+                  except Exception:
+                      rm_tree(ftp, full)
+                      try:
+                          ftp.rmd(full)
+                      except Exception:
+                          pass
+              try:
+                  ftp.rmd(path)
+              except Exception:
+                  pass
+
+          with ftplib.FTP() as ftp:
+              ftp.connect(os.environ["FTP_SERVER"], 21, timeout=15)
+              ftp.login(os.environ["FTP_USER"], os.environ["FTP_PASS"])
+              for f in ("/index.html", "/.nojekyll", "/.ftp-deploy-sync-state.json"):
+                  try:
+                      ftp.delete(f)
+                      print(f"Removido lixo da raiz: {f}")
+                  except Exception:
+                      pass
+              for d in ("/data", "/editions"):
+                  try:
+                      ftp.cwd(d)
+                      ftp.cwd("/")
+                      rm_tree(ftp, d)
+                      print(f"Pasta removida da raiz: {d}")
+                  except Exception:
+                      pass
+              try:
+                  ftp.delete("/public_html/default.php")
+                  print("Removido /public_html/default.php")
+              except Exception:
+                  pass
+          PY
+
       - name: Publicar na Hostinger via FTP (novonexo.cadubarbosa.com.br)
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
@@ -100,5 +156,5 @@ jobs:
           protocol: ftp
           port: 21
           local-dir: ./site/
-          server-dir: /
+          server-dir: /public_html/
           dangerous-clean-slate: false
