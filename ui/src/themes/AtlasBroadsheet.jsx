@@ -218,6 +218,17 @@ export default function AtlasBroadsheet({
               >
                 <Printer className="w-3 h-3" />
               </button>
+              <button
+                type="button"
+                id="btn-theme-toggle"
+                onClick={() => setDarkMode((prev) => !prev)}
+                aria-label={darkMode ? 'Ativar modo claro' : 'Ativar modo escuro'}
+                title={darkMode ? 'Modo claro' : 'Modo escuro'}
+                className="inline-flex items-center gap-1 h-6 px-2 hover:bg-black/8 rounded cursor-pointer ml-1 text-[10px] font-editorial-sans font-semibold"
+              >
+                {darkMode ? <Sun className="w-3 h-3" /> : <Moon className="w-3 h-3" />}
+                <span>{darkMode ? 'Claro' : 'Escuro'}</span>
+              </button>
             </div>
           </div>
         </div>
@@ -240,20 +251,37 @@ export default function AtlasBroadsheet({
 
           <button
             type="button"
-            onClick={() => handleSelectCategory('all')}
+            onClick={() => {
+              if (window.location.pathname.includes('/editions/')) {
+                window.location.href = '../index.html';
+              } else {
+                handleSelectCategory('all');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }
+            }}
             className="font-editorial-display text-lg font-bold tracking-[0.08em] text-[#141413] cursor-pointer"
           >
             NOVO NEXO
           </button>
 
-          <button
-            type="button"
-            onClick={() => setMobileSearchOpen((v) => !v)}
-            aria-label="Buscar na edição"
-            className="w-10 h-10 -mr-2 inline-flex items-center justify-center rounded-full active:bg-black/10 text-[#141413] cursor-pointer"
-          >
-            {mobileSearchOpen ? <X className="w-5 h-5" /> : <Search className="w-5 h-5" />}
-          </button>
+          <div className="flex items-center gap-0.5 -mr-2">
+            <button
+              type="button"
+              onClick={() => setDarkMode((prev) => !prev)}
+              aria-label={darkMode ? 'Ativar modo claro' : 'Ativar modo escuro'}
+              className="w-10 h-10 inline-flex items-center justify-center rounded-full active:bg-black/10 text-[#141413] cursor-pointer"
+            >
+              {darkMode ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+            </button>
+            <button
+              type="button"
+              onClick={() => setMobileSearchOpen((v) => !v)}
+              aria-label="Buscar na edição"
+              className="w-10 h-10 inline-flex items-center justify-center rounded-full active:bg-black/10 text-[#141413] cursor-pointer"
+            >
+              {mobileSearchOpen ? <X className="w-5 h-5" /> : <Search className="w-5 h-5" />}
+            </button>
+          </div>
         </div>
 
         {/* Campo de busca retrátil no mobile */}
@@ -285,7 +313,7 @@ export default function AtlasBroadsheet({
         )}
       </div>
 
-      {/* Masthead clássico centralizado + faixa de cotações abaixo do título */}
+      {/* Masthead clássico centralizado */}
       <header className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 md:pt-8 pb-4">
         <div className="border-b-[2px] md:border-b-[3px] border-[#141413] pb-4 md:pb-5">
           <div className="text-center">
@@ -297,8 +325,16 @@ export default function AtlasBroadsheet({
               <span className="h-px w-6 sm:w-16 bg-[#9c9280]" />
             </div>
             <h1
-              onClick={() => handleSelectCategory('all')}
-              className="hidden md:block font-editorial-display text-6xl lg:text-7xl font-bold tracking-[0.06em] leading-none text-[#141413] cursor-pointer"
+              onClick={() => {
+                if (window.location.pathname.includes('/editions/')) {
+                  window.location.href = '../index.html';
+                } else {
+                  handleSelectCategory('all');
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }
+              }}
+              title="Ir para a edição atual"
+              className="hidden md:block font-editorial-display text-6xl lg:text-7xl font-bold tracking-[0.06em] leading-none text-[#141413] cursor-pointer hover:opacity-80 transition-opacity"
             >
               NOVO NEXO
             </h1>
@@ -309,63 +345,6 @@ export default function AtlasBroadsheet({
               Ciência, tecnologia, mercados, energia e cultura com fontes primárias e zero ruído partidário.
             </p>
           </div>
-
-          {(() => {
-            const headerQuotes =
-              Array.isArray(edition.metadata?.portfolio_quotes) && edition.metadata.portfolio_quotes.length > 0
-                ? edition.metadata.portfolio_quotes
-                : Array.isArray(edition.market_quotes)
-                  ? edition.market_quotes
-                  : [];
-            if (headerQuotes.length === 0) return null;
-            return (
-              <div
-                aria-label="Portfólio financeiro (Yahoo Finance)"
-                className="mt-4 pt-4 border-t border-[#d6cfc2] grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-1.5"
-              >
-                {headerQuotes.map((q) => {
-                  const up = q.change_pct > 0;
-                  const down = q.change_pct < 0;
-                  const sign = up ? '+' : '';
-                  const pctStr = `${sign}${Number(q.change_pct || 0).toFixed(2).replace('.', ',')}%`;
-                  return (
-                    <a
-                      key={q.slug}
-                      href={q.url || 'https://finance.yahoo.com/'}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group px-2.5 py-2 bg-[#faf6ee] border border-[#cbc2af] border-t-2 hover:border-[#935a12] transition-colors flex flex-col justify-between gap-1 min-w-0"
-                      style={{
-                        borderTopColor: up ? '#1b6352' : down ? '#a6232b' : '#935a12',
-                      }}
-                    >
-                      <div className="flex items-center justify-between gap-1 min-w-0">
-                        <span className="text-[9.5px] font-editorial-sans font-bold uppercase tracking-[0.06em] text-[#141413] truncate group-hover:text-[#935a12]">
-                          {q.label.replace(/\s*\([^)]*\)/, '')}
-                        </span>
-                        <span
-                          className={[
-                            'text-[9px] font-editorial-mono font-semibold tabular-nums shrink-0',
-                            up ? 'text-[#1b6352]' : down ? 'text-[#a6232b]' : 'text-[#666055]',
-                          ].join(' ')}
-                        >
-                          {up ? '▲' : down ? '▼' : '•'} {pctStr}
-                        </span>
-                      </div>
-                      {Array.isArray(q.sparkline) && q.sparkline.length >= 2 && (
-                        <div className="h-5 overflow-hidden">
-                          <Sparkline points={q.sparkline} positive={q.change_pct >= 0} slug={q.slug} />
-                        </div>
-                      )}
-                      <div className="text-[11.5px] font-editorial-mono font-bold text-[#141413] tabular-nums truncate leading-none">
-                        {q.value}
-                      </div>
-                    </a>
-                  );
-                })}
-              </div>
-            );
-          })()}
         </div>
 
         {/* Barra de cadernos horizontal (scroll fluido no mobile) + busca desktop */}
@@ -427,19 +406,8 @@ export default function AtlasBroadsheet({
             })()}
           </nav>
 
-          {/* Seletor de edições anteriores + Modo escuro + Busca inline */}
+          {/* Seletor de edições anteriores + Busca inline */}
           <div className="flex items-center gap-2 shrink-0 w-full lg:w-auto">
-            <button
-              type="button"
-              onClick={() => setDarkMode((prev) => !prev)}
-              aria-label={darkMode ? 'Ativar modo claro' : 'Ativar modo escuro'}
-              title={darkMode ? 'Modo claro' : 'Modo escuro'}
-              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 min-h-[36px] bg-[#faf6ee] border border-[#c8bfad] text-[11px] font-editorial-sans font-semibold text-[#141413] hover:border-[#141413] cursor-pointer shrink-0 transition-colors"
-            >
-              {darkMode ? <Sun className="w-3.5 h-3.5" /> : <Moon className="w-3.5 h-3.5" />}
-              <span className="hidden sm:inline">{darkMode ? 'Claro' : 'Escuro'}</span>
-            </button>
-
             {Array.isArray(edition.metadata?.archive) && edition.metadata.archive.length > 0 && (
               <label className="relative inline-flex items-center shrink-0">
                 <span className="sr-only">Edições anteriores</span>
@@ -489,6 +457,66 @@ export default function AtlasBroadsheet({
           </div>
         </div>
       </header>
+
+      {/* Portfólio financeiro (Yahoo Finance) abaixo do menu de cadernos */}
+      {(() => {
+        const headerQuotes =
+          Array.isArray(edition.metadata?.portfolio_quotes) && edition.metadata.portfolio_quotes.length > 0
+            ? edition.metadata.portfolio_quotes
+            : Array.isArray(edition.market_quotes)
+              ? edition.market_quotes
+              : [];
+        if (headerQuotes.length === 0) return null;
+        return (
+          <section
+            aria-label="Portfólio financeiro (Yahoo Finance)"
+            className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-4"
+          >
+            <div className="border-b border-[#cbc2af] pb-3.5 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-1.5">
+              {headerQuotes.map((q) => {
+                const up = q.change_pct > 0;
+                const down = q.change_pct < 0;
+                const sign = up ? '+' : '';
+                const pctStr = `${sign}${Number(q.change_pct || 0).toFixed(2).replace('.', ',')}%`;
+                return (
+                  <a
+                    key={q.slug}
+                    href={q.url || 'https://finance.yahoo.com/'}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group px-2.5 py-2 bg-[#faf6ee] border border-[#cbc2af] border-t-2 hover:border-[#935a12] transition-colors flex flex-col justify-between gap-1 min-w-0"
+                    style={{
+                      borderTopColor: up ? '#1b6352' : down ? '#a6232b' : '#935a12',
+                    }}
+                  >
+                    <div className="flex items-center justify-between gap-1 min-w-0">
+                      <span className="text-[9.5px] font-editorial-sans font-bold uppercase tracking-[0.06em] text-[#141413] truncate group-hover:text-[#935a12]">
+                        {q.label.replace(/\s*\([^)]*\)/, '')}
+                      </span>
+                      <span
+                        className={[
+                          'text-[9px] font-editorial-mono font-semibold tabular-nums shrink-0',
+                          up ? 'text-[#1b6352]' : down ? 'text-[#a6232b]' : 'text-[#666055]',
+                        ].join(' ')}
+                      >
+                        {up ? '▲' : down ? '▼' : '•'} {pctStr}
+                      </span>
+                    </div>
+                    {Array.isArray(q.sparkline) && q.sparkline.length >= 2 && (
+                      <div className="h-5 overflow-hidden">
+                        <Sparkline points={q.sparkline} positive={q.change_pct >= 0} slug={q.slug} />
+                      </div>
+                    )}
+                    <div className="text-[11.5px] font-editorial-mono font-bold text-[#141413] tabular-nums truncate leading-none">
+                      {q.value}
+                    </div>
+                  </a>
+                );
+              })}
+            </div>
+          </section>
+        );
+      })()}
 
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-24 md:pb-14">
         {/* Estado vazio quando não há matérias aprovadas na edição */}
