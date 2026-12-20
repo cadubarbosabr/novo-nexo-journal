@@ -63,13 +63,14 @@ body {
   background-position: 0 0, 13px 13px;
 }
 
-/* Padrão global retrô P&B / escala de cinza para todas as imagens de matérias */
+/* Padrão global retrô P&B / escala de cinza para todas as imagens de matérias (revela cor no hover) */
 .retro-photo {
   filter: grayscale(100%) contrast(1.08) brightness(0.98) sepia(0.08);
-  transition: filter 0.25s ease;
+  transition: filter 0.3s ease;
 }
-.retro-photo:hover {
-  filter: grayscale(100%) contrast(1.14) brightness(1) sepia(0.04);
+.retro-photo:hover,
+.group:hover .retro-photo {
+  filter: grayscale(0%) contrast(1.02) brightness(1) sepia(0);
 }
 
 @keyframes drawerIn {

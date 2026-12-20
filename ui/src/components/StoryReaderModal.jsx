@@ -253,17 +253,32 @@ export default function StoryReaderModal({
                   href={src.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-center justify-between gap-4 px-4 py-3 border bg-white/75 border-[#d9d2c5] hover:border-[#141413]/40 hover:bg-white transition-all"
+                  className={[
+                    'group flex items-center justify-between gap-4 px-4 py-3.5 min-h-[48px] border transition-all',
+                    idx === 0
+                      ? 'bg-[#1b2a41] border-[#1b2a41] text-[#faf6ee] hover:bg-[#141413]'
+                      : 'bg-white/75 border-[#d9d2c5] text-[#171614] hover:border-[#141413]/40 hover:bg-white',
+                  ].join(' ')}
                 >
                   <div className="min-w-0">
-                    <div className="text-sm font-editorial-sans font-semibold truncate text-[#171614]">
-                      {src.name}
+                    <div className="text-sm font-editorial-sans font-bold truncate">
+                      {idx === 0 ? `Acessar matéria original em ${src.name}` : src.name}
                     </div>
-                    <div className="text-xs font-editorial-sans mt-0.5 text-[#666055] truncate">
+                    <div
+                      className={[
+                        'text-xs font-editorial-sans mt-0.5 truncate',
+                        idx === 0 ? 'text-[#d8d0bf]' : 'text-[#666055]',
+                      ].join(' ')}
+                    >
                       {src.domain} · {getSourceQualityLabel(src.quality)}
                     </div>
                   </div>
-                  <ArrowUpRight className="w-4 h-4 shrink-0 text-[#666055] group-hover:text-[#141413] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  <ArrowUpRight
+                    className={[
+                      'w-4 h-4 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5',
+                      idx === 0 ? 'text-[#faf6ee]' : 'text-[#666055] group-hover:text-[#141413]',
+                    ].join(' ')}
+                  />
                 </a>
               ))}
             </div>

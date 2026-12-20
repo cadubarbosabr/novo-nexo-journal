@@ -16,8 +16,10 @@ Estas regras são **obrigatórias** para qualquer alteração visual, novo cader
 
 ## 2. Imagens em Estilo Jornal Retrô (Preto e Branco / Escala de Cinza)
 - **Toda imagem de matéria deve ser exibida em preto e branco / escala de cinza**, usando a classe global `.retro-photo` definida em `ui/src/index.css`:
-  - `filter: grayscale(100%) contrast(1.08) brightness(0.98) sepia(0.08);`
+  - Estado padrão: `filter: grayscale(100%) contrast(1.08) brightness(0.98) sepia(0.08);`
+  - Ao passar o mouse (`:hover` / `.group:hover .retro-photo`): revela a imagem **colorida** (`filter: grayscale(0%) contrast(1.02) brightness(1) sepia(0);`) com transição suave (`0.3s ease`).
   - Moldura fina (`border border-[#cbc2af] bg-[#ebe4d5]`).
+- **Link para o site principal da fonte:** sempre em alto destaque (botão/pílula em `#1b2a41` com texto `#faf6ee` e ícone `ArrowUpRight`) na manchete, nos cards de caderno e no modal de leitura (`idx === 0`).
 - **Robustez obrigatória:**
   - Usar `loading="lazy"`, `decoding="async"`, `referrerPolicy="no-referrer"`.
   - Tratar falha de carregamento com `onError` para ocultar a imagem sem deixar ícone quebrado.

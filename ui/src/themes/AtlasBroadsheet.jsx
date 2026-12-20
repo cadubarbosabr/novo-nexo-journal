@@ -468,20 +468,30 @@ export default function AtlasBroadsheet({
                           )}
 
                           <div className="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-[#d6cfc2] text-xs font-editorial-sans">
-                            <div className="flex flex-wrap items-center gap-3">
+                            <div className="flex flex-wrap items-center gap-2.5">
                               {(leadStory.sources || []).map((src, i) => (
                                 <a
                                   key={i}
                                   href={src.url}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="inline-flex items-center gap-1 font-semibold text-[#1b2a41] hover:underline py-1"
+                                  className={[
+                                    'inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[38px] font-bold uppercase tracking-[0.08em] text-[11px] transition-colors',
+                                    i === 0
+                                      ? 'bg-[#1b2a41] text-[#faf6ee] hover:bg-[#141413]'
+                                      : 'border border-[#1b2a41]/35 bg-[#faf6ee] text-[#1b2a41] hover:bg-[#1b2a41] hover:text-[#faf6ee]',
+                                  ].join(' ')}
                                 >
-                                  {src.name}
-                                  <span className="text-[10px] font-editorial-mono text-[#6e675a]">
+                                  <span>{i === 0 ? `Ler na fonte: ${src.name}` : src.name}</span>
+                                  <span
+                                    className={[
+                                      'text-[10px] font-editorial-mono',
+                                      i === 0 ? 'text-[#d8d0bf]' : 'text-[#6e675a]',
+                                    ].join(' ')}
+                                  >
                                     ({src.quality})
                                   </span>
-                                  <ArrowUpRight className="w-3 h-3" />
+                                  <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
                                 </a>
                               ))}
                             </div>
@@ -667,17 +677,22 @@ export default function AtlasBroadsheet({
                               </div>
                             )}
 
-                            <div className="mt-auto pt-3 border-t border-[#ddd6c8] flex items-center justify-between gap-3 text-[11px] font-editorial-sans">
-                              <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 min-w-0">
+                            <div className="mt-auto pt-3 border-t border-[#ddd6c8] flex items-center justify-between gap-2.5 text-[11px] font-editorial-sans">
+                              <div className="flex flex-wrap items-center gap-1.5 min-w-0">
                                 {(story.sources || []).slice(0, 2).map((src, sIdx) => (
                                   <a
                                     key={sIdx}
                                     href={src.url}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="inline-flex items-center gap-0.5 font-semibold text-[#1b2a41] hover:underline truncate py-1"
+                                    className={[
+                                      'inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[32px] font-bold truncate transition-colors',
+                                      sIdx === 0
+                                        ? 'bg-[#1b2a41] text-[#faf6ee] hover:bg-[#141413]'
+                                        : 'border border-[#1b2a41]/35 bg-[#faf6ee] text-[#1b2a41] hover:bg-[#1b2a41] hover:text-[#faf6ee]',
+                                    ].join(' ')}
                                   >
-                                    {src.name}
+                                    <span className="truncate">{src.name}</span>
                                     <ArrowUpRight className="w-3 h-3 shrink-0" />
                                   </a>
                                 ))}
@@ -685,9 +700,9 @@ export default function AtlasBroadsheet({
                               <button
                                 type="button"
                                 onClick={() => onOpenStory(story)}
-                                className="shrink-0 font-bold uppercase tracking-[0.1em] text-[10px] text-[#141413] hover:opacity-65 cursor-pointer py-1 px-1"
+                                className="shrink-0 font-bold uppercase tracking-[0.1em] text-[10px] text-[#141413] hover:opacity-65 cursor-pointer py-1.5 px-1"
                               >
-                                Ler →
+                                Resumo →
                               </button>
                             </div>
                           </article>
