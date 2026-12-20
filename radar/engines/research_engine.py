@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import logging
 import math
+import re
 from datetime import datetime
 from typing import Optional
 
@@ -107,6 +108,17 @@ class ResearchEngine:
             for src in sources:
                 source_cats_by_name[src.name] = list(src.categories)
 
+        # Pré-compila padrões com limite de palavra para evitar falsos positivos
+        # por substring (ex.: "ces" em "devices" ou "expo" em "exposures").
+        cat_patterns = {
+            cat.slug: [
+                re.compile(rf"(?<!\w){re.escape(kw.strip().lower())}(?!\w)")
+                for kw in cat.keywords
+                if kw and kw.strip()
+            ]
+            for cat in categories
+        }
+
         for article in articles:
             allowed_for_source = source_cats_by_name.get(article.source_name, [])
             # Se a fonte é dedicada a uma única editoria (ex.: ge Esportes, Vatican News),
@@ -131,7 +143,7 @@ class ResearchEngine:
             best_slug = article.category if article.category in valid_slugs else "other"
             best_hits = 0
             for cat in candidate_cats:
-                hits = sum(1 for kw in cat.keywords if kw.lower() in haystack)
+                hits = sum(1 for pat in cat_patterns.get(cat.slug, ()) if pat.search(haystack))
                 if hits > best_hits:
                     best_hits = hits
                     best_slug = cat.slug
