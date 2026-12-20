@@ -17,6 +17,7 @@ import {
   Moon,
 } from 'lucide-react';
 import StoryMedia from '../components/StoryMedia';
+import FolhinhaCatolica from '../components/FolhinhaCatolica';
 import {
   getCategoryPalette,
   getConfidenceMeta,
@@ -754,6 +755,7 @@ export default function AtlasBroadsheet({
             <div className="divide-y-[2px] divide-[#141413]">
               {filteredSections.map((sec) => {
                 const pal = getCategoryPalette(sec.slug);
+                const hasFolhinha = sec.slug === 'catholic' && Boolean(edition.metadata?.folhinha_catolica);
                 return (
                   <section key={sec.slug} id={`sec-${sec.slug}`} className="py-8 sm:py-10">
                     <div className="flex items-end justify-between gap-4 pb-3 mb-6 sm:mb-7 border-b border-[#cbc2af]">
@@ -774,10 +776,18 @@ export default function AtlasBroadsheet({
                       </span>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-8">
+                    <div className={hasFolhinha ? 'flex flex-col lg:flex-row gap-8 items-start' : ''}>
+                      {hasFolhinha && <FolhinhaCatolica data={edition.metadata.folhinha_catolica} />}
+                      <div
+                        className={
+                          hasFolhinha
+                            ? 'flex-1 min-w-0 grid grid-cols-1 md:grid-cols-2 gap-x-7 gap-y-8'
+                            : 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-8'
+                        }
+                      >
                       {sec.stories.map((story, idx) => {
                         const conf = getConfidenceMeta(story.confidence_level);
-                        const isBorderLeftLg = idx % 3 !== 0;
+                        const isBorderLeftLg = hasFolhinha ? idx % 2 !== 0 : idx % 3 !== 0;
                         return (
                           <article
                             key={story.id}
@@ -862,6 +872,7 @@ export default function AtlasBroadsheet({
                           </article>
                         );
                       })}
+                      </div>
                     </div>
                   </section>
                 );

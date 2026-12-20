@@ -12,6 +12,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from radar.config import load_config  # noqa: E402
+from radar.folhinha_catolica import fetch_folhinha_catolica  # noqa: E402
 from radar.market_quotes import fetch_market_and_portfolio_quotes  # noqa: E402
 from radar.models import Edition  # noqa: E402
 from radar.publishers.html_generator import HTMLGenerator  # noqa: E402
@@ -92,6 +93,10 @@ def build_pages(
             meta["portfolio_quotes"] = [q.model_dump() for q in portfolio_quotes]
         meta["archive"] = archive_meta
         meta["archive_current"] = date_slug
+        folhinha = fetch_folhinha_catolica(date_slug, timezone_name=edition.timezone)
+        if folhinha:
+            meta["folhinha_catolica"] = folhinha
+            print(f"Folhinha Católica carregada para {date_slug}: {folhinha.get('celebration') or folhinha.get('saint_title')}")
         edition.metadata = meta
         html = html_gen.render_html(edition, config.categories)
 
