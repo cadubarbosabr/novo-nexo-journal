@@ -31,6 +31,9 @@ def build_pages(
     (site_dir / "editions").mkdir(parents=True, exist_ok=True)
     (site_dir / "data").mkdir(parents=True, exist_ok=True)
     (site_dir / ".nojekyll").write_text("", encoding="utf-8")
+    og_src = PROJECT_ROOT / "assets" / "og-image.png"
+    if og_src.exists():
+        shutil.copyfile(og_src, site_dir / "og-image.png")
 
     json_files = sorted(
         [
