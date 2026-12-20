@@ -249,14 +249,11 @@ class IntelligenceEngine:
             if ai_summary:
                 return ai_summary, ai_trends, discoveries
 
-        # Modo factual 100% local: resumo objetivo baseado apenas nos dados coletados, sem inventar tendências.
-        cat_counts = Counter(s.category_name for s in stories)
-        top_cats = ", ".join(f"{name} ({count})" for name, count in cat_counts.most_common(4))
-        summary = (
-            f"Esta edição reúne {len(stories)} matérias aprovadas em processamento 100% local "
-            f"após coleta direta de fontes públicas, verificação de qualidade, deduplicação e "
-            f"filtro absoluto contra conteúdo político. Os principais destaques concentram-se em: {top_cats}."
-        )
+        # Modo factual 100% local: destaca a matéria de maior relevância da edição.
+        top = max(stories, key=lambda s: s.editorial_score)
+        score_str = f"{top.editorial_score:.1f}".replace(".", ",")
+        excerpt = _strip_em_dashes(top.subtitle or top.why_it_matters or _truncate_at_sentence(top.body, 180))
+        summary = f"{top.headline} ({top.category_name}, score {score_str}). {excerpt}".strip()
         return summary, [], discoveries
 
     def _generate_ai_edition_intel(

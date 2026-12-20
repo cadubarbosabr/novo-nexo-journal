@@ -349,14 +349,34 @@ export default function AtlasBroadsheet({
             {/* PRIMEIRA PÁGINA (7 / 5 no desktop, empilhamento editorial limpo no mobile) */}
             {showFrontPage && leadStory && (
               <section aria-label="Primeira página" className="pb-8 md:pb-10 border-b-[2px] md:border-b-[3px] border-[#141413]">
-                {edition.editorial_summary && (
+                {(leadStory || edition.editorial_summary) && (
                   <div className="mb-6 md:mb-7 py-3.5 px-4 sm:px-5 bg-[#faf6ee] border-y border-[#cbc2af] flex flex-col md:flex-row md:items-baseline gap-1.5 md:gap-5">
                     <span className="text-[10px] font-editorial-sans font-bold uppercase tracking-[0.2em] text-[#8b1e24] shrink-0">
-                      Síntese da edição
+                      Destaque dessa edição
                     </span>
-                    <p className="font-editorial-serif text-[0.93rem] sm:text-[0.95rem] leading-relaxed text-[#2c2a26]">
-                      {edition.editorial_summary}
-                    </p>
+                    {leadStory ? (
+                      <button
+                        type="button"
+                        onClick={() => onOpenStory(leadStory)}
+                        className="text-left font-editorial-serif text-[0.93rem] sm:text-[0.95rem] leading-relaxed text-[#2c2a26] hover:text-[#1b2a41] transition-colors cursor-pointer"
+                      >
+                        <strong className="font-semibold text-[#141413]">
+                          {fixHeadlineBreaks(leadStory.headline)}
+                        </strong>
+                        <span className="ml-2 font-editorial-sans text-[10px] uppercase tracking-[0.12em] text-[#6e675b]">
+                          {leadStory.category_name || getCategoryPalette(leadStory.category).label} · Score {formatScore(leadStory.editorial_score)}
+                        </span>
+                        {(leadStory.subtitle || leadStory.why_it_matters) && (
+                          <span className="block text-[0.88rem] text-[#4d4840] mt-0.5">
+                            {leadStory.subtitle || leadStory.why_it_matters}
+                          </span>
+                        )}
+                      </button>
+                    ) : (
+                      <p className="font-editorial-serif text-[0.93rem] sm:text-[0.95rem] leading-relaxed text-[#2c2a26]">
+                        {edition.editorial_summary}
+                      </p>
+                    )}
                   </div>
                 )}
 

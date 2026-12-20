@@ -8,6 +8,7 @@ from typing import Optional
 
 from radar.config import AppConfig
 from radar.engines.intelligence_engine import IntelligenceEngine
+from radar.translator import PortugueseTranslator, is_portuguese
 from radar.models import (
     Article,
     ConfidenceLevel,
@@ -32,6 +33,7 @@ class EditorialEngine:
         self.config = config
         self.intelligence = intelligence_engine
         self.logger = logger or logging.getLogger("radar_util.editorial")
+        self.translator = PortugueseTranslator(logger=self.logger)
 
     def assemble_edition(
         self,
@@ -101,6 +103,14 @@ class EditorialEngine:
                         category_name=cat_name,
                     )
                 )
+                if not is_portuguese(article.language):
+                    headline = self.translator.translate(headline, source_lang=article.language)
+                    if subtitle:
+                        subtitle = self.translator.translate(subtitle, source_lang=article.language)
+                    if body:
+                        body = self.translator.translate(body, source_lang=article.language)
+                    if why_it_matters:
+                        why_it_matters = self.translator.translate(why_it_matters, source_lang=article.language)
 
             story = PublishedStory(
                 id=article.id,
