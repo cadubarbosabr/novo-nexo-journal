@@ -113,6 +113,7 @@ class Article(BaseModel):
     source_quality: SourceQuality = SourceQuality.LEVEL_C
     editorial_score: Optional[float] = Field(default=None, ge=0.0, le=100.0)
     score_breakdown: Optional[ScoreBreakdown] = None
+    image_url: Optional[str] = None
     duplicate_group: Optional[str] = None
     verification_notes: list[str] = Field(default_factory=list)
     origin_query: Optional[str] = None
@@ -164,6 +165,7 @@ class PublishedStory(BaseModel):
     confidence_level: ConfidenceLevel = ConfidenceLevel.MEDIUM
     confirmation_limitation: Optional[str] = None
     editorial_score: float = Field(ge=0.0, le=100.0)
+    image_url: Optional[str] = None
     ai_synthesized: bool = False
     is_demo: bool = False
 

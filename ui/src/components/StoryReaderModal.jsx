@@ -177,6 +177,22 @@ export default function StoryReaderModal({
             </p>
           )}
 
+          {story.image_url && (
+            <figure className="mb-6 overflow-hidden border border-[#cbc2af] bg-[#ebe4d5]">
+              <img
+                src={story.image_url}
+                alt={story.headline}
+                loading="lazy"
+                decoding="async"
+                referrerPolicy="no-referrer"
+                onError={(e) => {
+                  e.currentTarget.parentElement.style.display = 'none';
+                }}
+                className="retro-photo w-full aspect-[16/9] object-cover block"
+              />
+            </figure>
+          )}
+
           {/* Bloco Fato */}
           <div className="mb-6 sm:mb-7">
             <div

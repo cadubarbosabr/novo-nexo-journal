@@ -297,15 +297,23 @@ export default function AtlasBroadsheet({
                 </button>
               );
             })}
-            {hasRadar && (
-              <a
-                href="#atlas-radar"
-                onClick={() => setActiveCategory('all')}
-                className="px-3 py-1.5 min-h-[36px] inline-flex items-center text-[11px] font-editorial-sans font-semibold uppercase tracking-[0.1em] text-[#22485c] hover:underline whitespace-nowrap"
-              >
-                Radar
-              </a>
-            )}
+            {hasRadar && (() => {
+              const radarPal = getCategoryPalette('radar');
+              return (
+                <a
+                  href="#atlas-radar"
+                  onClick={() => setActiveCategory('all')}
+                  className="px-3 py-1.5 min-h-[36px] inline-flex items-center gap-1.5 text-[11px] font-editorial-sans font-semibold uppercase tracking-[0.1em] hover:underline whitespace-nowrap border-b-2 border-transparent"
+                  style={{ color: radarPal.accent }}
+                >
+                  <span
+                    className="w-1.5 h-1.5 rounded-full shrink-0"
+                    style={{ backgroundColor: radarPal.accent }}
+                  />
+                  Radar
+                </a>
+              );
+            })()}
           </nav>
 
           {/* Busca inline (apenas desktop) */}
@@ -419,6 +427,23 @@ export default function AtlasBroadsheet({
                             <p className="font-editorial-serif text-[1.04rem] sm:text-[1.16rem] leading-[1.54] text-[#3a3731] mb-4 sm:mb-5">
                               {leadStory.subtitle}
                             </p>
+                          )}
+
+                          {leadStory.image_url && (
+                            <figure className="mb-5 overflow-hidden border border-[#cbc2af] bg-[#ebe4d5]">
+                              <img
+                                src={leadStory.image_url}
+                                alt={leadStory.headline}
+                                loading="lazy"
+                                decoding="async"
+                                referrerPolicy="no-referrer"
+                                onError={(e) => {
+                                  e.currentTarget.parentElement.style.display = 'none';
+                                }}
+                                onClick={() => onOpenStory(leadStory)}
+                                className="retro-photo w-full aspect-[16/9] object-cover cursor-pointer block"
+                              />
+                            </figure>
                           )}
 
                           <p className="dropcap font-editorial-serif text-[0.99rem] sm:text-[1rem] leading-[1.74] text-[#262420] mb-5 sm:mb-6">
@@ -598,6 +623,23 @@ export default function AtlasBroadsheet({
                                 {story.published_at ? formatDateBR(story.published_at, tz) : 'S/ data'}
                               </span>
                             </div>
+
+                            {story.image_url && (
+                              <figure className="mb-3 overflow-hidden border border-[#cbc2af] bg-[#ebe4d5]">
+                                <img
+                                  src={story.image_url}
+                                  alt={story.headline}
+                                  loading="lazy"
+                                  decoding="async"
+                                  referrerPolicy="no-referrer"
+                                  onError={(e) => {
+                                    e.currentTarget.parentElement.style.display = 'none';
+                                  }}
+                                  onClick={() => onOpenStory(story)}
+                                  className="retro-photo w-full aspect-[16/10] object-cover cursor-pointer block"
+                                />
+                              </figure>
+                            )}
 
                             <h3
                               onClick={() => onOpenStory(story)}

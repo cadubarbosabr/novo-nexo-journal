@@ -117,6 +117,11 @@ class ArticleExtractor:
             if "html" not in content_type:
                 return
 
+            if not article.image_url:
+                og_image = self._extract_og_image(resp.text)
+                if og_image:
+                    article.image_url = og_image
+
             extracted = self._parse_main_text(resp.text)
             if extracted and len(extracted) >= 120:
                 article.content_text = extracted[:4000]
@@ -126,6 +131,22 @@ class ArticleExtractor:
                 )
         except Exception as exc:
             article.verification_notes.append(f"Extração indisponível: {exc}")
+
+    @staticmethod
+    def _extract_og_image(html: str) -> Optional[str]:
+        soup = BeautifulSoup(html, "html.parser")
+        for attrs in (
+            {"property": "og:image"},
+            {"name": "twitter:image"},
+            {"property": "og:image:secure_url"},
+        ):
+            tag = soup.find("meta", attrs=attrs)
+            if tag and tag.get("content"):
+                candidate = str(tag["content"]).strip()
+                safe, _ = is_safe_public_url(candidate, resolve_dns=False)
+                if safe:
+                    return candidate
+        return None
 
     @staticmethod
     def _parse_main_text(html: str) -> str:

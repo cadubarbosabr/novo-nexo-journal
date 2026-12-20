@@ -62,6 +62,40 @@ def _make_article_id(url: str, external_id: Optional[str]) -> str:
     return hashlib.sha256(seed.encode("utf-8")).hexdigest()[:16]
 
 
+def _extract_entry_image(entry: object) -> Optional[str]:
+    """Extrai a primeira URL de imagem válida (media_content, thumbnail, enclosure ou <img>)."""
+    candidates: list[str] = []
+    if hasattr(entry, "get"):
+        for item in entry.get("media_content") or []:
+            if isinstance(item, dict) and item.get("url"):
+                media_type = str(item.get("type") or "").lower()
+                if not media_type or media_type.startswith("image/"):
+                    candidates.append(str(item["url"]))
+        for item in entry.get("media_thumbnail") or []:
+            if isinstance(item, dict) and item.get("url"):
+                candidates.append(str(item["url"]))
+        for enc in entry.get("enclosures") or []:
+            if isinstance(enc, dict) and enc.get("href"):
+                enc_type = str(enc.get("type") or "").lower()
+                if enc_type.startswith("image/"):
+                    candidates.append(str(enc["href"]))
+        raw_html = str(entry.get("summary") or entry.get("description") or "")
+        if "<img" in raw_html.lower():
+            soup = BeautifulSoup(raw_html, "html.parser")
+            img = soup.find("img", src=True)
+            if img and img.get("src"):
+                candidates.append(str(img["src"]))
+
+    for url in candidates:
+        cleaned = url.strip()
+        if not cleaned or cleaned.lower().startswith("data:"):
+            continue
+        safe, _ = is_safe_public_url(cleaned, resolve_dns=False)
+        if safe:
+            return cleaned
+    return None
+
+
 class RSSCollector:
     """Coleta entradas de múltiplos feeds RSS/Atom sem interromper em falhas isoladas."""
 
@@ -189,6 +223,7 @@ class RSSCollector:
                 entry.get("summary") or entry.get("description")
             )
             author = _clean_html_snippet(entry.get("author"))
+            image_url = _extract_entry_image(entry)
             external_id = (entry.get("id") or entry.get("guid") or "").strip() or None
 
             try:
@@ -203,6 +238,7 @@ class RSSCollector:
                     updated_at=updated_at,
                     language=source.language,
                     summary_original=summary,
+                    image_url=image_url,
                     category=default_category,
                     source_quality=source.reliability,
                     origin_collector="rss",

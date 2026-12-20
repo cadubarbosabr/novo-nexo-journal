@@ -126,6 +126,7 @@ class EditorialEngine:
                 confidence_level=confidence,
                 confirmation_limitation=limitation,
                 editorial_score=article.editorial_score or 70.0,
+                image_url=article.image_url or next((a.image_url for a in group_articles if a.image_url), None),
                 ai_synthesized=ai_synthesized,
                 is_demo=article.is_demo,
             )
