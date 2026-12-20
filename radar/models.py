@@ -234,6 +234,10 @@ class MarketQuote(BaseModel):
     label: str
     value: str
     change_pct: float = 0.0
+    symbol: str = ""
+    change_abs: str = ""
+    url: str = ""
+    sparkline: list[float] = Field(default_factory=list)
 
 
 class Edition(BaseModel):

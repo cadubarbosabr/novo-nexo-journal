@@ -12,7 +12,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from radar.config import load_config  # noqa: E402
-from radar.market_quotes import fetch_market_quotes  # noqa: E402
+from radar.market_quotes import fetch_market_and_portfolio_quotes  # noqa: E402
 from radar.models import Edition  # noqa: E402
 from radar.publishers.html_generator import HTMLGenerator  # noqa: E402
 
@@ -51,9 +51,12 @@ def build_pages(
             )
 
     html_gen = HTMLGenerator(layout="atlas")
-    live_quotes = fetch_market_quotes()
-    if live_quotes:
-        print(f"Cotações coletadas: {len(live_quotes)} indicadores")
+    live_quotes, portfolio_quotes = fetch_market_and_portfolio_quotes()
+    if live_quotes or portfolio_quotes:
+        print(
+            f"Cotações coletadas: {len(live_quotes)} no topo | "
+            f"{len(portfolio_quotes)} no portfólio financeiro"
+        )
     index_entries: list[dict[str, object]] = []
     latest_html: str | None = None
     latest_json_path: Path | None = None
@@ -85,6 +88,8 @@ def build_pages(
         if idx == 0 and live_quotes:
             edition.market_quotes = live_quotes
         meta = dict(edition.metadata or {})
+        if idx == 0 and portfolio_quotes:
+            meta["portfolio_quotes"] = [q.model_dump() for q in portfolio_quotes]
         meta["archive"] = archive_meta
         meta["archive_current"] = date_slug
         edition.metadata = meta

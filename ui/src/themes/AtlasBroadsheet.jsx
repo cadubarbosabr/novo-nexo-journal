@@ -26,6 +26,36 @@ import {
   fixHeadlineBreaks,
 } from '../data/edition';
 
+function Sparkline({ points, positive, slug }) {
+  if (!Array.isArray(points) || points.length < 2) return null;
+  const w = 104;
+  const h = 32;
+  const min = Math.min(...points);
+  const max = Math.max(...points);
+  const range = max - min || 1;
+  const coords = points.map((p, idx) => {
+    const x = (idx / (points.length - 1)) * w;
+    const y = h - 3 - ((p - min) / range) * (h - 6);
+    return `${x.toFixed(1)},${y.toFixed(1)}`;
+  });
+  const linePath = `M${coords.join(' L')}`;
+  const areaPath = `${linePath} L${w},${h} L0,${h} Z`;
+  const stroke = positive ? '#1b6352' : '#a6232b';
+  const fill = positive ? 'rgba(27, 99, 82, 0.14)' : 'rgba(166, 35, 43, 0.14)';
+  return (
+    <svg
+      viewBox={`0 0 ${w} ${h}`}
+      className="w-full h-8 overflow-visible"
+      preserveAspectRatio="none"
+      aria-hidden="true"
+      data-spark={slug}
+    >
+      <path d={areaPath} fill={fill} />
+      <path d={linePath} fill="none" stroke={stroke} strokeWidth="1.6" strokeLinejoin="round" strokeLinecap="round" />
+    </svg>
+  );
+}
+
 export default function AtlasBroadsheet({
   edition,
   fontScale,
@@ -650,6 +680,82 @@ export default function AtlasBroadsheet({
                   Voltar para a capa
                 </button>
               </div>
+            )}
+
+            {/* PORTFÓLIO FINANCEIRO (estilo topo do Yahoo Finance na paleta Novo Nexo) */}
+            {showFrontPage && Array.isArray(edition.metadata?.portfolio_quotes) && edition.metadata.portfolio_quotes.length > 0 && (
+              <section
+                id="atlas-portfolio"
+                aria-label="Portfólio financeiro"
+                className="py-7 md:py-9 border-b-[2px] border-[#141413]"
+              >
+                <div className="flex flex-wrap items-baseline justify-between gap-2 mb-4 pb-2 border-b-2 border-[#935a12]">
+                  <div className="flex items-center gap-2">
+                    <TrendingUp className="w-4 h-4 text-[#935a12]" />
+                    <h2 className="font-editorial-display text-2xl sm:text-[1.65rem] font-bold text-[#935a12]">
+                      Portfólio Financeiro
+                    </h2>
+                  </div>
+                  <a
+                    href="https://finance.yahoo.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-[11px] font-editorial-sans font-semibold uppercase tracking-[0.12em] text-[#666055] hover:text-[#1b2a41] hover:underline"
+                  >
+                    Dados: Yahoo Finance (5 dias)
+                    <ArrowUpRight className="w-3 h-3" />
+                  </a>
+                </div>
+
+                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-3">
+                  {edition.metadata.portfolio_quotes.map((q) => {
+                    const up = q.change_pct > 0;
+                    const down = q.change_pct < 0;
+                    const sign = up ? '+' : '';
+                    const pctStr = `${sign}${Number(q.change_pct || 0).toFixed(2).replace('.', ',')}%`;
+                    return (
+                      <a
+                        key={q.slug}
+                        href={q.url || 'https://finance.yahoo.com/'}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group p-3 sm:p-3.5 bg-[#faf6ee] border border-[#cbc2af] border-t-2 hover:border-[#935a12] transition-colors flex flex-col justify-between gap-2 min-w-0"
+                        style={{
+                          borderTopColor: up ? '#1b6352' : down ? '#a6232b' : '#935a12',
+                        }}
+                      >
+                        <div className="flex items-start justify-between gap-2 min-w-0">
+                          <div className="min-w-0">
+                            <div className="text-[11px] font-editorial-sans font-bold text-[#141413] truncate group-hover:text-[#935a12] transition-colors">
+                              {q.label}
+                            </div>
+                            <div className="text-[9px] font-editorial-mono uppercase tracking-[0.08em] text-[#756e62] truncate">
+                              {q.symbol}
+                            </div>
+                          </div>
+                          <ArrowUpRight className="w-3 h-3 shrink-0 text-[#9c9280] group-hover:text-[#1b2a41] transition-colors mt-0.5" />
+                        </div>
+
+                        <Sparkline points={q.sparkline} positive={q.change_pct >= 0} slug={q.slug} />
+
+                        <div className="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-0.5">
+                          <span className="text-[13px] sm:text-sm font-editorial-mono font-bold text-[#141413] tabular-nums">
+                            {q.value}
+                          </span>
+                          <span
+                            className={[
+                              'text-[10px] font-editorial-mono font-semibold tabular-nums',
+                              up ? 'text-[#1b6352]' : down ? 'text-[#a6232b]' : 'text-[#666055]',
+                            ].join(' ')}
+                          >
+                            {q.change_abs ? `${q.change_abs} ` : ''}({pctStr})
+                          </span>
+                        </div>
+                      </a>
+                    );
+                  })}
+                </div>
+              </section>
             )}
 
             {/* CADERNOS */}
