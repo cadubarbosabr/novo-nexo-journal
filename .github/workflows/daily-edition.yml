@@ -91,70 +91,68 @@ jobs:
             git push origin main
           fi
 
-      - name: Limpar arquivos do deploy anterior na raiz / e default.php em public_html
+      - name: Publicar na Hostinger via FTP em /public_html/ (novonexo.cadubarbosa.com.br)
         env:
           FTP_SERVER: ${{ secrets.HOSTINGER_FTP_SERVER }}
           FTP_USER: ${{ secrets.HOSTINGER_FTP_USERNAME }}
           FTP_PASS: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
         run: |
           python - <<'PY'
-          import ftplib, os
+          import ftplib, os, time
+          from pathlib import Path
 
-          def rm_tree(ftp, path):
-              try:
-                  items = ftp.nlst(path)
-              except Exception:
-                  return
-              for item in items:
-                  name = item.rstrip("/").split("/")[-1]
-                  if name in (".", ".."):
-                      continue
-                  full = item if item.startswith(path) else f"{path.rstrip('/')}/{name}"
+          host = os.environ["FTP_SERVER"]
+          user = os.environ["FTP_USER"]
+          passwd = os.environ["FTP_PASS"]
+          local_root = Path("site")
+          remote_root = "/public_html"
+
+          def connect():
+              ftp = ftplib.FTP()
+              ftp.connect(host, 21, timeout=20)
+              ftp.login(user, passwd)
+              ftp.set_pasv(True)
+              return ftp
+
+          def ensure_dir(ftp, path):
+              parts = [p for p in path.split("/") if p]
+              cur = ""
+              for part in parts:
+                  cur += f"/{part}"
                   try:
-                      ftp.delete(full)
+                      ftp.cwd(cur)
                   except Exception:
-                      rm_tree(ftp, full)
+                      ftp.mkd(cur)
+                      ftp.cwd(cur)
+
+          ftp = connect()
+          files = sorted(p for p in local_root.rglob("*") if p.is_file() and p.name != ".nojekyll")
+          uploaded = 0
+          for fpath in files:
+              rel = fpath.relative_to(local_root).as_posix()
+              remote_dir = f"{remote_root}/{Path(rel).parent.as_posix()}" if "/" in rel else remote_root
+              remote_name = fpath.name
+              for attempt in range(3):
+                  try:
+                      ensure_dir(ftp, remote_dir)
+                      with fpath.open("rb") as fh:
+                          ftp.storbinary(f"STOR {remote_name}", fh)
+                      uploaded += 1
+                      print(f"OK [{uploaded}/{len(files)}]: {remote_dir}/{remote_name}")
+                      break
+                  except Exception as exc:
+                      print(f"Tentativa {attempt + 1} falhou para {rel}: {exc}")
                       try:
-                          ftp.rmd(full)
+                          ftp.quit()
                       except Exception:
                           pass
-              try:
-                  ftp.rmd(path)
-              except Exception:
-                  pass
-
-          with ftplib.FTP() as ftp:
-              ftp.connect(os.environ["FTP_SERVER"], 21, timeout=15)
-              ftp.login(os.environ["FTP_USER"], os.environ["FTP_PASS"])
-              for f in ("/index.html", "/.nojekyll", "/.ftp-deploy-sync-state.json"):
-                  try:
-                      ftp.delete(f)
-                      print(f"Removido lixo da raiz: {f}")
-                  except Exception:
-                      pass
-              for d in ("/data", "/editions"):
-                  try:
-                      ftp.cwd(d)
-                      ftp.cwd("/")
-                      rm_tree(ftp, d)
-                      print(f"Pasta removida da raiz: {d}")
-                  except Exception:
-                      pass
-              try:
-                  ftp.delete("/public_html/default.php")
-                  print("Removido /public_html/default.php")
-              except Exception:
-                  pass
+                      if attempt == 2:
+                          raise
+                      time.sleep(1.5 * (attempt + 1))
+                      ftp = connect()
+          try:
+              ftp.quit()
+          except Exception:
+              pass
+          print(f"Deploy finalizado: {uploaded} arquivo(s) enviados para {remote_root}/")
           PY
-
-      - name: Publicar na Hostinger via FTP (novonexo.cadubarbosa.com.br)
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ${{ secrets.HOSTINGER_FTP_SERVER }}
-          username: ${{ secrets.HOSTINGER_FTP_USERNAME }}
-          password: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
-          protocol: ftp
-          port: 21
-          local-dir: ./site/
-          server-dir: /public_html/
-          dangerous-clean-slate: false
