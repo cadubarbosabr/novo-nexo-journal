@@ -113,3 +113,151 @@ body {
     background-image: none !important;
   }
 }
+
+/* =====================================================================
+   MODO ESCURO — Jornal impresso retrô (carvão sépia + gradientes suaves)
+   ===================================================================== */
+html.dark body {
+  background-color: #1a1815;
+  background-image:
+    radial-gradient(ellipse 120% 70% at 50% 0%, #26221d 0%, #1a1815 55%, #12100e 100%);
+  color: #efe8da;
+}
+
+html.dark .paper-grain {
+  background-color: #1a1815;
+  background-image:
+    radial-gradient(rgba(239, 232, 218, 0.032) 1px, transparent 0),
+    radial-gradient(rgba(239, 232, 218, 0.018) 1px, transparent 0),
+    radial-gradient(ellipse 120% 65% at 50% 0%, rgba(42, 37, 31, 0.9) 0%, rgba(26, 24, 21, 0.6) 55%, rgba(16, 14, 12, 0.92) 100%);
+  background-size: 26px 26px, 26px 26px, 100% 100%;
+  background-position: 0 0, 13px 13px, center top;
+}
+
+/* Superfícies de papel escuro com gradiente sutil */
+html.dark .bg-\[\#faf6ee\],
+html.dark .bg-\[\#faf6ee\]\/95 {
+  background-color: #23201b !important;
+  background-image: linear-gradient(180deg, rgba(46, 41, 35, 0.35) 0%, rgba(30, 27, 23, 0.35) 100%);
+}
+html.dark .bg-\[\#f5f0e6\],
+html.dark .bg-\[\#f5f0e6\]\/95 {
+  background-color: rgba(26, 24, 21, 0.95) !important;
+}
+html.dark .bg-\[\#f3ecde\],
+html.dark .bg-\[\#ebe4d5\],
+html.dark .bg-\[\#e9e1d0\] {
+  background-color: #2a2620 !important;
+}
+html.dark .bg-\[\#f4ecdc\] {
+  background-color: #2e271c !important;
+}
+html.dark .bg-white\/75,
+html.dark .hover\:bg-white:hover {
+  background-color: #26221c !important;
+}
+
+/* Tintas claras de alto contraste sobre papel carvão */
+html.dark .text-\[\#141413\],
+html.dark .text-\[\#171614\],
+html.dark .text-\[\#1d1c19\],
+html.dark .text-\[\#21201c\],
+html.dark .text-\[\#262420\],
+html.dark .text-\[\#2a2824\],
+html.dark .text-\[\#2c2a26\] {
+  color: #efe8da !important;
+}
+html.dark .text-\[\#3a3731\],
+html.dark .text-\[\#3c3832\],
+html.dark .text-\[\#4a453d\],
+html.dark .text-\[\#4d4840\],
+html.dark .text-\[\#4f4a42\],
+html.dark .text-\[\#524d45\] {
+  color: #d0c6b4 !important;
+}
+html.dark .text-\[\#5c564c\],
+html.dark .text-\[\#666055\],
+html.dark .text-\[\#6b655a\],
+html.dark .text-\[\#6e675a\],
+html.dark .text-\[\#6e675b\],
+html.dark .text-\[\#736c5f\],
+html.dark .text-\[\#756e62\],
+html.dark .text-\[\#847c6e\] {
+  color: #aca18f !important;
+}
+html.dark .text-\[\#1b2a41\] {
+  color: #a9c6e8 !important;
+}
+
+/* Linhas, divisórias e molduras tipográficas */
+html.dark .border-\[\#141413\],
+html.dark .border-\[\#1a222d\] {
+  border-color: #544c40 !important;
+}
+html.dark .border-\[\#cbc2af\],
+html.dark .border-\[\#c8bfad\],
+html.dark .border-\[\#cfc6b5\],
+html.dark .border-\[\#d6cfc2\],
+html.dark .border-\[\#d9d2c5\],
+html.dark .border-\[\#ddd6c8\],
+html.dark .border-\[\#e2dbce\] {
+  border-color: #3a342c !important;
+}
+html.dark .divide-\[\#d6cfc2\] > :not(:first-child) {
+  border-color: #3a342c !important;
+}
+
+/* Botões e destaques da fonte principal no escuro */
+html.dark .bg-\[\#1b2a41\] {
+  background-color: #2f4d73 !important;
+  background-image: linear-gradient(180deg, #355680 0%, #274162 100%);
+  color: #faf6ee !important;
+}
+html.dark .bg-\[\#1b2a41\]:hover,
+html.dark .hover\:bg-\[\#141413\]:hover {
+  background-color: #3e6493 !important;
+}
+html.dark .bg-\[\#141413\] {
+  background-color: #efe8da !important;
+  color: #1a1815 !important;
+}
+
+/* Fotos retrô adaptadas ao modo escuro (continuam colorindo no hover) */
+html.dark .retro-photo {
+  filter: grayscale(100%) contrast(1.06) brightness(0.9) sepia(0.1);
+}
+html.dark .retro-photo:hover,
+html.dark .group:hover .retro-photo {
+  filter: grayscale(0%) contrast(1.02) brightness(0.98) sepia(0);
+}
+
+/* Inputs e selects no escuro */
+html.dark select,
+html.dark input[type="search"] {
+  background-color: #23201b !important;
+  color: #efe8da !important;
+  border-color: #463f35 !important;
+}
+html.dark input[type="search"]::placeholder {
+  color: #9e9381 !important;
+}
+html.dark .placeholder\:text-\[\#847c6e\]::placeholder {
+  color: #9e9381 !important;
+}
+
+/* Acentos mais luminosos para manter leitura confortável no escuro */
+html.dark .text-\[\#8b1e24\] {
+  color: #e88086 !important;
+}
+html.dark .text-\[\#935a12\] {
+  color: #e7b05f !important;
+}
+html.dark .text-\[\#22485c\] {
+  color: #7eb8d6 !important;
+}
+html.dark .text-\[\#1b6352\] {
+  color: #5fd3ac !important;
+}
+html.dark .text-\[\#a6232b\] {
+  color: #ee7f86 !important;
+}

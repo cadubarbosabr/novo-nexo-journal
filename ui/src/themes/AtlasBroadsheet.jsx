@@ -13,6 +13,8 @@ import {
   Plus,
   Printer,
   AlertTriangle,
+  Sun,
+  Moon,
 } from 'lucide-react';
 import StoryMedia from '../components/StoryMedia';
 import {
@@ -70,6 +72,25 @@ export default function AtlasBroadsheet({
   const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
   const [scrollProgress, setScrollProgress] = useState(0);
   const [showBackToTop, setShowBackToTop] = useState(false);
+  const [darkMode, setDarkMode] = useState(() => {
+    try {
+      const saved = window.localStorage.getItem('novo-nexo-theme');
+      if (saved === 'dark') return true;
+      if (saved === 'light') return false;
+    } catch {
+      // ignora se storage estiver indisponível
+    }
+    return false;
+  });
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', darkMode);
+    try {
+      window.localStorage.setItem('novo-nexo-theme', darkMode ? 'dark' : 'light');
+    } catch {
+      // ignora se storage estiver indisponível
+    }
+  }, [darkMode]);
 
   const tz = edition.timezone || 'America/Sao_Paulo';
   const longDate = formatLongDateBR(edition.created_at, tz);
@@ -406,8 +427,19 @@ export default function AtlasBroadsheet({
             })()}
           </nav>
 
-          {/* Seletor de edições anteriores + Busca inline */}
+          {/* Seletor de edições anteriores + Modo escuro + Busca inline */}
           <div className="flex items-center gap-2 shrink-0 w-full lg:w-auto">
+            <button
+              type="button"
+              onClick={() => setDarkMode((prev) => !prev)}
+              aria-label={darkMode ? 'Ativar modo claro' : 'Ativar modo escuro'}
+              title={darkMode ? 'Modo claro' : 'Modo escuro'}
+              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 min-h-[36px] bg-[#faf6ee] border border-[#c8bfad] text-[11px] font-editorial-sans font-semibold text-[#141413] hover:border-[#141413] cursor-pointer shrink-0 transition-colors"
+            >
+              {darkMode ? <Sun className="w-3.5 h-3.5" /> : <Moon className="w-3.5 h-3.5" />}
+              <span className="hidden sm:inline">{darkMode ? 'Claro' : 'Escuro'}</span>
+            </button>
+
             {Array.isArray(edition.metadata?.archive) && edition.metadata.archive.length > 0 && (
               <label className="relative inline-flex items-center shrink-0">
                 <span className="sr-only">Edições anteriores</span>
