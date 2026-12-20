@@ -1,8 +1,8 @@
 {
-  "id": "ed_20261220_014502",
-  "created_at": "2026-12-20T01:45:20.133206Z",
-  "period_start": "2026-12-19T01:45:02.441602Z",
-  "period_end": "2026-12-20T01:45:02.441602Z",
+  "id": "ed_20261220_020049",
+  "created_at": "2026-12-20T02:01:06.708224Z",
+  "period_start": "2026-12-19T02:00:49.504290Z",
+  "period_end": "2026-12-20T02:00:49.504290Z",
   "timezone": "America/Sao_Paulo",
   "stories": [
     {
@@ -161,8 +161,8 @@
       "subtitle": "",
       "body": "\"O campeão voltou!\", canta torcida após título de Gabriel Medina na WSL Quase seis horas depois de assegurar o tetracampeonato mundial de surfe, Gabriel Medina levantou, na noite deste sábado (tarde no horário do Havaí), o troféu de 2026 da WSL. Ele foi bastante saudado, aos gritos de \"o campeão voltou\", pelo público brasileiro que vibrava sem parar na areia da Praia de Pipeline, no Havaí.",
       "why_it_matters": "",
-      "category": "sports_entertainment",
-      "category_name": "Esportes e entretenimento",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
       "published_at": "2026-12-20T00:36:31Z",
       "event_date": null,
       "sources": [
@@ -309,31 +309,6 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 77.5,
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
-      "id": "b68d138920609eaa",
-      "headline": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "subtitle": "",
-      "body": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they",
-      "why_it_matters": "",
-      "category": "world_events",
-      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
-      "published_at": "2026-12-19T14:00:00Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-          "domain": "theverge.com",
-          "quality": "B",
-          "published_at": "2026-12-19T14:00:00Z"
-        }
-      ],
-      "confidence_level": "limitada",
-      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
-      "editorial_score": 77.2,
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -488,6 +463,31 @@
       "is_demo": false
     },
     {
+      "id": "b68d138920609eaa",
+      "headline": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "subtitle": "",
+      "body": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-19T14:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-19T14:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.4,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
       "id": "bfb68ca65034b169",
       "headline": "Leonardo Fioravanti vence etapa de Pipeline e é vice mundial; Brasil fecha ano com quatro no top 6",
       "subtitle": "",
@@ -543,8 +543,8 @@
       "subtitle": "",
       "body": "The researchers failed to mention that they had given the therapy to a girl in China, who subsequently died.",
       "why_it_matters": "",
-      "category": "science",
-      "category_name": "Ciência e pesquisa",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
       "published_at": null,
       "event_date": null,
       "sources": [
@@ -609,6 +609,31 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 75.5,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2fba9890b7583b48",
+      "headline": "Of course AI can’t make GTA VI",
+      "subtitle": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people.",
+      "body": "Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-19T14:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-19T14:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -693,8 +718,8 @@
       "subtitle": "Semiconductors are essential to modern electronics and are used in everything from mobile phones to solar cells.",
       "body": "Most conventional semiconductors are made from silicon, and their production requires large amounts of energy and may involve environmentally harmful chemicals.",
       "why_it_matters": "",
-      "category": "technology",
-      "category_name": "Tecnologia e inteligência artificial",
+      "category": "energy",
+      "category_name": "Energia e recursos",
       "published_at": "2026-12-19T16:00:01Z",
       "event_date": null,
       "sources": [
@@ -738,27 +763,52 @@
       "is_demo": false
     },
     {
-      "id": "be0f2b6f6b83c110",
-      "headline": "Accidental discovery leads to a flu test that uses an airborne signal",
-      "subtitle": "Imagine a small device:much like a smoke detector:mounted on the ceiling, keeping watch for airborne influenza particles.",
-      "body": "The technology could be installed in classrooms, hospitals or livestock barns to help prevent unnecessary transmission:perhaps even sending a notification to your phone if particle levels cross a certain threshold.",
+      "id": "a20fb52f131938e9",
+      "headline": "100 Years of Attenborough: a festive song by Nature",
+      "subtitle": "",
+      "body": "To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
       "why_it_matters": "",
       "category": "science",
       "category_name": "Ciência e pesquisa",
-      "published_at": "2026-12-19T14:00:01Z",
+      "published_at": null,
       "event_date": null,
       "sources": [
         {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html",
-          "domain": "phys.org",
-          "quality": "B",
-          "published_at": "2026-12-19T14:00:01Z"
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04164-y",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
         }
       ],
-      "confidence_level": "limitada",
-      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
-      "editorial_score": 74.5,
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 74.2,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a78c72a0d3180903",
+      "headline": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "subtitle": "",
+      "body": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11216-w",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 74.2,
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -988,31 +1038,6 @@
       "is_demo": false
     },
     {
-      "id": "82f27801cc283e04",
-      "headline": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "subtitle": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws.",
-      "body": "But affected individuals haven’t been notified about possible privacy risks.",
-      "why_it_matters": "",
-      "category": "world_events",
-      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
-      "published_at": "2026-12-19T13:00:00Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "Wired",
-          "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout",
-          "domain": "wired.com",
-          "quality": "B",
-          "published_at": "2026-12-19T13:00:00Z"
-        }
-      ],
-      "confidence_level": "limitada",
-      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
-      "editorial_score": 72.9,
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
       "id": "300adb5a845f3bff",
       "headline": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
       "subtitle": "",
@@ -1165,7 +1190,7 @@
       "is_demo": false
     }
   ],
-  "editorial_summary": "Esta edição reúne 41 matérias aprovadas em processamento 100% local após coleta direta de fontes públicas, verificação de qualidade, deduplicação e filtro absoluto contra conteúdo político. Os principais destaques concentram-se em: Religião católica (8), Esportes e entretenimento (8), Ciência e pesquisa (8), Tecnologia e inteligência artificial (8).",
+  "editorial_summary": "Esta edição reúne 42 matérias aprovadas em processamento 100% local após coleta direta de fontes públicas, verificação de qualidade, deduplicação e filtro absoluto contra conteúdo político. Os principais destaques concentram-se em: Religião católica (8), Esportes e entretenimento (8), Ciência e pesquisa (8), Tecnologia e inteligência artificial (8).",
   "trends": [],
   "discoveries": [
     {
@@ -1190,18 +1215,18 @@
       "source_url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph"
     },
     {
-      "title": "Gene-editing animal study retracted following death of child",
-      "summary": "The researchers failed to mention that they had given the therapy to a girl in China, who subsequently died.",
-      "category_name": "Ciência e pesquisa",
-      "source_name": "Nature",
-      "source_url": "https://www.nature.com/articles/d41586-026-04134-4"
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measur",
+      "category_name": "Tecnologia e inteligência artificial",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"
     },
     {
-      "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
-      "summary": "A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from research centers in Münster, Prague and Grenoble, has observed a remarkably strong e",
-      "category_name": "Ciência e pesquisa",
-      "source_name": "Phys.org",
-      "source_url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html"
+      "title": "Gene-editing animal study retracted following death of child",
+      "summary": "The researchers failed to mention that they had given the therapy to a girl in China, who subsequently died.",
+      "category_name": "Saúde e biotecnologia",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-04134-4"
     }
   ],
   "source_audit": [
