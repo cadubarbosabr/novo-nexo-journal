@@ -2,7 +2,8 @@
 
 Este projeto implementa o **NOVO NEXO**, um jornal digital local em Python com interface CLI e publicação em HTML5 broadsheet (folha dupla, virada lateral 3D e som procedural de papel 100% offline).
 
-**Diretório do projeto:** `G:\Meu Drive\AI-Projects-Repos\Novo-Nexo-Journal`  
+**Diretório local (legado, sem `.git`):** `G:\Meu Drive\AI-Projects-Repos\Novo-Nexo-Journal`  
+**Repositório oficial (fonte de verdade):** `https://github.com/cadubarbosabr/novo-nexo-journal` (branch `main`, GitHub Actions + GitHub Pages). **Sempre aplicar qualquer alteração diretamente no repositório do GitHub** (clone/edição, build se tocar `ui/`, commit e push em `main`) — nunca deixar mudanças apenas na pasta local.  
 **Modo operacional:** **100% local, sem APIs externas pagas** (sem OpenAI API e sem Tavily API). Toda curadoria semântica, revisão editorial e redação jornalística em português brasileiro é executada diretamente por prompts no agente de IA.
 
 ---
