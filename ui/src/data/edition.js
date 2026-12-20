@@ -61,7 +61,7 @@ export const CATEGORY_META = {
   },
   sports_entertainment: {
     label: 'Esportes e entretenimento',
-    short: 'Cultura',
+    short: 'Esportes',
     light: { accent: '#a6232b', bg: 'rgba(166, 35, 43, 0.08)', border: 'rgba(166, 35, 43, 0.28)' },
     dark: { accent: '#ee7b82', bg: 'rgba(238, 123, 130, 0.12)', border: 'rgba(238, 123, 130, 0.30)' },
     soft: { accent: '#99252c', bg: '#f8ecec', border: '#e6c5c7' },

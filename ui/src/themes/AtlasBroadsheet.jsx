@@ -744,20 +744,20 @@ export default function AtlasBroadsheet({
               >
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
                   {edition.discoveries?.length > 0 && (
-                    <div className="lg:col-span-6">
+                    <div className={edition.trends?.length > 0 ? 'lg:col-span-6' : 'lg:col-span-12'}>
                       <div className="flex items-center gap-2 mb-5 pb-2 border-b border-[#22485c]">
                         <Compass className="w-4 h-4 text-[#22485c]" />
                         <h2 className="font-editorial-display text-2xl font-bold text-[#22485c]">
                           Radar de Descobertas
                         </h2>
                       </div>
-                      <div className="space-y-4">
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                         {edition.discoveries.map((disc, idx) => {
                           const pal = getCategoryPalette(disc.category);
                           return (
                             <div
                               key={idx}
-                              className="p-4 sm:p-5 bg-[#faf6ee] border border-[#d6cfc2] border-l-[3px]"
+                              className="p-4 sm:p-5 bg-[#faf6ee] border border-[#d6cfc2] border-l-[3px] flex flex-col h-full"
                               style={{ borderLeftColor: pal.accent }}
                             >
                               <div
@@ -769,18 +769,20 @@ export default function AtlasBroadsheet({
                               <h3 className="font-editorial-display text-lg font-bold leading-snug text-[#141413] mb-1.5 text-balance">
                                 {fixHeadlineBreaks(disc.title)}
                               </h3>
-                              <p className="font-editorial-serif text-[0.9rem] leading-relaxed text-[#3c3832] mb-2.5">
+                              <p className="font-editorial-serif text-[0.9rem] leading-relaxed text-[#3c3832] mb-3 flex-1">
                                 {disc.summary}
                               </p>
-                              <a
-                                href={disc.source_url}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center gap-1 text-xs font-editorial-sans font-semibold text-[#1b2a41] hover:underline py-0.5"
-                              >
-                                Fonte: {disc.source_name}
-                                <ArrowUpRight className="w-3.5 h-3.5" />
-                              </a>
+                              <div className="mt-auto">
+                                <a
+                                  href={disc.source_url}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[32px] text-[11px] font-editorial-sans font-bold bg-[#1b2a41] text-[#faf6ee] hover:bg-[#141413] transition-colors"
+                                >
+                                  <span>Ler na fonte: {disc.source_name}</span>
+                                  <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
+                                </a>
+                              </div>
                             </div>
                           );
                         })}
