@@ -229,6 +229,13 @@ class ExecutionSummary(BaseModel):
         return result
 
 
+class MarketQuote(BaseModel):
+    slug: str
+    label: str
+    value: str
+    change_pct: float = 0.0
+
+
 class Edition(BaseModel):
     id: str
     created_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
@@ -240,6 +247,7 @@ class Edition(BaseModel):
     editorial_summary: str = ""
     trends: list[TrendItem] = Field(default_factory=list)
     discoveries: list[DiscoveryItem] = Field(default_factory=list)
+    market_quotes: list[MarketQuote] = Field(default_factory=list)
     source_audit: list[SourceAuditEntry] = Field(default_factory=list)
     html_path: Optional[str] = None
     pdf_path: Optional[str] = None

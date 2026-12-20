@@ -233,28 +233,67 @@ export default function AtlasBroadsheet({
         )}
       </div>
 
-      {/* Masthead clássico (desktop + abertura mobile) */}
+      {/* Masthead clássico: título à esquerda + cards de cotação à direita */}
       <header className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 md:pt-8 pb-4">
-        <div className="text-center border-b-[2px] md:border-b-[3px] border-[#141413] pb-4 md:pb-5">
-          <div className="flex items-center justify-center gap-2 sm:gap-3 mb-1.5 md:mb-2">
-            <span className="h-px w-6 sm:w-16 bg-[#9c9280]" />
-            <span className="text-[10px] sm:text-[11px] font-editorial-sans uppercase tracking-[0.2em] sm:tracking-[0.26em] text-[#666055] font-semibold">
-              Curadoria Factual Sem Política
-            </span>
-            <span className="h-px w-6 sm:w-16 bg-[#9c9280]" />
+        <div className="border-b-[2px] md:border-b-[3px] border-[#141413] pb-4 md:pb-5 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 lg:gap-8">
+          <div className="text-center lg:text-left shrink-0">
+            <div className="flex items-center justify-center lg:justify-start gap-2 sm:gap-3 mb-1.5 md:mb-2">
+              <span className="h-px w-6 sm:w-10 bg-[#9c9280]" />
+              <span className="text-[10px] sm:text-[11px] font-editorial-sans uppercase tracking-[0.2em] sm:tracking-[0.24em] text-[#666055] font-semibold">
+                Curadoria Factual Sem Política
+              </span>
+              <span className="h-px w-6 sm:w-10 bg-[#9c9280] lg:hidden" />
+            </div>
+            <h1
+              onClick={() => handleSelectCategory('all')}
+              className="hidden md:block font-editorial-display text-5xl xl:text-6xl font-bold tracking-[0.05em] leading-none text-[#141413] cursor-pointer"
+            >
+              NOVO NEXO
+            </h1>
+            <div className="md:hidden text-[11px] font-editorial-sans font-semibold uppercase tracking-[0.1em] text-[#1b2a41] mb-1">
+              {longDate} · {allStories.length} matérias
+            </div>
+            <p className="mt-1.5 md:mt-2 text-xs sm:text-sm font-editorial-serif italic text-[#4d4840] max-w-md mx-auto lg:mx-0">
+              Ciência, tecnologia, mercados, energia e cultura com fontes primárias e zero ruído partidário.
+            </p>
           </div>
-          <h1
-            onClick={() => handleSelectCategory('all')}
-            className="hidden md:block font-editorial-display text-6xl lg:text-7xl font-bold tracking-[0.06em] leading-none text-[#141413] cursor-pointer"
-          >
-            NOVO NEXO
-          </h1>
-          <div className="md:hidden text-[11px] font-editorial-sans font-semibold uppercase tracking-[0.1em] text-[#1b2a41] mb-1">
-            {longDate} · {allStories.length} matérias
-          </div>
-          <p className="mt-1.5 md:mt-2.5 text-xs sm:text-sm font-editorial-serif italic text-[#4d4840] max-w-xl mx-auto">
-            Ciência, tecnologia, mercados, energia e cultura com fontes primárias e zero ruído partidário.
-          </p>
+
+          {Array.isArray(edition.market_quotes) && edition.market_quotes.length > 0 && (
+            <div
+              aria-label="Cotações de moedas, commodities e bolsas"
+              className="w-full lg:w-auto lg:flex-1 lg:max-w-[600px] grid grid-cols-2 sm:grid-cols-5 gap-1.5"
+            >
+              {edition.market_quotes.map((q) => {
+                const up = q.change_pct > 0;
+                const down = q.change_pct < 0;
+                const sign = up ? '+' : '';
+                const pctStr = `${sign}${Number(q.change_pct || 0).toFixed(2).replace('.', ',')}%`;
+                return (
+                  <div
+                    key={q.slug}
+                    className="px-2.5 py-2 bg-[#faf6ee] border border-[#cbc2af] flex flex-col justify-between min-w-0"
+                  >
+                    <div className="flex items-center justify-between gap-1">
+                      <span className="text-[9px] font-editorial-sans font-bold uppercase tracking-[0.1em] text-[#666055] truncate">
+                        {q.label}
+                      </span>
+                      <span
+                        className={[
+                          'text-[9px] font-editorial-mono font-semibold tabular-nums shrink-0',
+                          up ? 'text-[#1b6352]' : down ? 'text-[#a6232b]' : 'text-[#666055]',
+                        ].join(' ')}
+                      >
+                        {up ? '▲' : down ? '▼' : '•'} {pctStr}
+                      </span>
+                    </div>
+                    <div className="mt-0.5 text-[12px] font-editorial-mono font-bold text-[#141413] tabular-nums truncate">
+                      {q.value}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          )}
         </div>
 
         {/* Barra de cadernos horizontal (scroll fluido no mobile) + busca desktop */}
