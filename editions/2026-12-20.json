@@ -1,0 +1,1250 @@
+{
+  "id": "ed_20261220_154222",
+  "created_at": "2026-12-20T15:43:28.359897Z",
+  "period_start": "2026-12-19T15:42:22.903920Z",
+  "period_end": "2026-12-20T15:42:22.903920Z",
+  "timezone": "America/Sao_Paulo",
+  "stories": [
+    {
+      "id": "c248e01193a877e6",
+      "headline": "Ucrânia: igreja destruída em Zaporizhzhia. Espera pela trégua de Natal",
+      "subtitle": "Um drone russo atingiu o templo ortodoxo na ilha de Khortytsia, no sudeste do país.",
+      "body": "Zelensky espera que haja novas trocas de prisioneiros durante as festas de Natal. Enquanto isso, os bombardeios continuam. Segundo a Organização Internacional para as Migrações, 750 mil ucranianos estão avaliando a possibilidade de deixar o país. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-20T08:43:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-igreja-destruida-zaporizhzhia-espera-tregua.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-20T08:43:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/18/12/1797591752307.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e03cbb2a82fd5a94",
+      "headline": "Oscar Schmidt dá nome a novo complexo de basquete e arte urbana em São Paulo",
+      "subtitle": "",
+      "body": "Memória MG homenageia Oscar Schmidt A cidade de Diadema, na Grande São Paulo, vai inaugurar, no dia 9 de janeiro de 2027, um complexo esportivo e cultural em homenagem a Oscar Schmidt, um dos maiores nomes da história do basquete brasileiro. O espaço ocupa a tradicional Praça da Mantiqueira, conhecida pela prática do basquete de rua, e contará com duas quadras da modalidade 3x3, além de uma galeria de arte urbana a céu aberto.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-20T15:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/basquete/noticia/2026/12/20/oscar-schmidt-da-nome-a-novo-complexo-de-basquete-e-arte-urbana-em-sao-paulo.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T15:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.5,
+      "image_url": "https://s2-ge.glbimg.com/gHkoDJvBYbmY_9kwNYpNu44nF_Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/U/VuN8TcSyiNzG1ZULklBA/oscar3.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ed67f1197dbc62d5",
+      "headline": "Pureza vence Meninos da Vila Rica e é campeão da Série A do Amador de Campinas 2026",
+      "subtitle": "",
+      "body": "Melhores momentos de Pureza 2 x 1 Meninos da Vila Rica, pela final do Amador de Campinas O EC Pureza conquistou o título da Série A do Amador de Campinas 2026 ao vencer o Meninos da Vila Rica por 2 a 1 na manhã deste domingo (20), diante de aproximadamente 6 mil pessoas no campo do São Bernardo. O ge transmitiu a final ao vivo e de graça (assista aos melhores momentos do jogo no v.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-20T15:08:06Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/sp/campinas-e-regiao/historias-da-varzea/noticia/2026/12/20/pureza-vence-meninos-da-vila-rica-e-e-campeao-da-serie-a-do-amador-de-campinas-2026.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T15:08:06Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://s2-ge.glbimg.com/PVyebK8oTH517lmVaUg4H9OhKTA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/1/UmvUh7S2KXI82iRPLYtQ/print-final.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8f9a97d35ba863d5",
+      "headline": "Real Sociedade bate Assermurb e é campeão invicto do Acreano de Futsal Feminino Sub-15",
+      "subtitle": "O Real Sociedade é o novo campeão do Campeonato Acreano de Futsal Feminino Sub-15.",
+      "body": "Dono da melhor campanha da competição com 100% de aproveitamento, o time levou a melhor na decisão diante da Assermurb por 4 a 2, neste sábado (19), no Ginásio do Universitário, em Rio Branco. Real Sociedade, campeão acreano de futsal feminino sub-15 Divulgação/Fafs O duelo foi uma 'revanche' para a Assermurb, derrotada na primeira fase pelo mesmo placar. O Real Sociedade mostrou eficiência no confronto, convertendo em gols as chances criadas e segurando o ímpeto ofensivo das adversárias.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-20T14:23:26Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/ac/noticia/2026/12/20/real-sociedade-bate-assermurb-e-e-campeao-invicto-do-acreano-de-futsal-feminino-sub-15.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T14:23:26Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://s2-ge.glbimg.com/hrcPPSu_YIAn9ZUn5ZxQE2QiIUc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/A/gDiAm0RLS1RJgiSReJaA/whatsapp-image-2026-12-20-at-01.32.40.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "fbb5423a019526a4",
+      "headline": "Teresina lança novos uniformes para o Piauiense 2027 e homenageia \"Céu de Anil\" em camisa azul",
+      "subtitle": "Teresina lança novos uniformes para o Piauiense 2027 O Teresina apresentou os novos uniformes que serão utilizados pela equipe na disputa do Campeonato Piauiense de 2027.",
+      "body": "Em duas publicações nas redes sociais, o Alvinegro divulgou a coleção para a próxima temporada e explicou os conceitos utilizados na criação das camisas. Além do tradicional modelo preto e branco, o Lobo apresentou um uniforme azul em homenagem ao céu da capital piauiense, conhecido como \"Céu de Anil\".",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-20T15:07:14Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pi/futebol/times/teresina/noticia/2026/12/20/teresina-lanca-novos-uniformes-para-o-piauiense-2027-e-homenageia-ceu-de-anil-em-camisa-azul.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T15:07:14Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.0,
+      "image_url": "https://s2-ge.glbimg.com/DSWh6YYxChuC8NKzpSFwpUEy4oo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/X/3vs8vaRY6SObZ2Qy9ikA/novo-projeto-1-.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4d75b8335668b6d2",
+      "headline": "Fluminense acerta renovação de cinco jogadoras do futebol feminino",
+      "subtitle": "",
+      "body": "Hulk e Fluminense fazem acordo para diluir salários do jogador Depois de conquistar dois títulos inéditos ao longo de 2026 : o da Copa Rio e o Campeonato Carioca :, o Fluminense já iniciou o planejamento para a próxima temporada do futebol feminino e acertou a renovação de cinco nomes do elenco.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-20T15:00:22Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/20/fluminense-acerta-renovacao-de-cinco-jogadoras-do-futebol-feminino.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T15:00:22Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.0,
+      "image_url": "https://s2-ge.glbimg.com/AoX0x2QbfaeBtnftsg6VHdMV1-Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/R/BvWAFsTCAST81fHnkk8g/hzq87lix0aaidpe.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0e97e9f8db3b1d86",
+      "headline": "APOD: 2026, 20 de dezembro - Solstício: um ano de pôr do sol na Califórnia",
+      "subtitle": "",
+      "body": "APOD Ciência APOD APOD: 2026 20 de dezembro -… Arquivo APOD de hoje Índice de envios Pesquisar Calendário RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos! Cada dia é apresentada uma imagem ou fotografia diferente do nosso fascinante universo, juntamente com uma breve explicação escrita por um astrônomo profissional. Solstício: um ano",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-20T05:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-20T05:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3013bff78e8c4e82",
+      "headline": "Missão e planejamento: para onde nossas comunidades são enviadas?",
+      "subtitle": "A missão não nasce de uma escala de serviço.",
+      "body": "Nasce do Batismo. O Concílio do Vaticano II, na Lumen Gentium (n. 33), ensina que o apostolado dos leigos participa da missão da própria Igreja, para a qual o Senhor os destina pelo batismo e pela confirmação. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-20T14:13:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/missao-antes-planejamento-nossas-comunidades.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-20T14:13:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/Luglio/14/whatsapp-image-2026-07-13-at-22-30-14-2-e1783975107438-768x564aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2f31e96f9072fddd",
+      "headline": "Pizzaballa em Gaza: “vocês não estão abandonados”",
+      "subtitle": "",
+      "body": "Na igreja da Sagrada Família, o patriarca latino de Jerusalém presidiu a missa de Natal, com a Primeira Comunhão e a Crisma de algumas crianças: “espero que possamos começar a imaginar algo diferente para o futuro. O Natal é também manter vivo esse desejo, um desejo fortalecido pela presença do Senhor”. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-20T14:01:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-gaza-nao-estao-abandonados.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-20T14:01:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/20/12/1797765434689.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "de391af1b887396a",
+      "headline": "Papa, esperança na trégua natalina entre a Rússia e a Ucrânia",
+      "subtitle": "",
+      "body": "Durante a saudação aos fiéis reunidos na Praça São Pedro para a oração do Angelus deste domingo, a esperança pelo fim das hostilidades entre Rússia e Ucrânia nas festas de Natal, o apreço pela libertação de prisioneiros em Cuba e o pedido de proteção a migrantes no Mediterrâneo. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-20T11:33:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-esperanca-tregua-natalina-russia-ucrania.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-20T11:33:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-angelus/1797763911655.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d4eea3cb81e0e150",
+      "headline": "O Papa: não temais, o Senhor vem! “Ele pede para ser acolhido na nossa vida\"",
+      "subtitle": "",
+      "body": "A Oração do Angelus na Praça São Pedro: a poucos dias do Natal, a mensagem da Anunciação volta a colocar o foco no acolhimento, na esperança e na recusa da indiferença perante as crises do mundo. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-20T11:15:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-temais-senhor-vem-pede-para-ser-acolhido-angelus.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-20T11:15:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-angelus/1797764511157.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "339ddbbe7c12f9fc",
+      "headline": "Sem os cristãos, a Síria não seria mais um mosaico cultural",
+      "subtitle": "A comunidade cristã síria teme pelo futuro de sua presença no país.",
+      "body": "A persistência da violência, a economia em crise e uma reconstrução que demora a começar alimentam na população um sentimento de desespero e levam ao exílio. No entanto, os cristãos da Síria ainda querem acreditar no futuro. Entrevista com o irmão Georges Sabé, marista em Aleppo. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-20T09:06:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/cristaos-siria-nao-mosaico-cultural-maristas.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-20T09:06:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/11/20/038A4317.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "90ce782fff543903",
+      "headline": "Dom Murio Krieger: O que acontece no Natal?",
+      "subtitle": "",
+      "body": "O que acontece no Natal? Com a ajuda do evangelista Lucas descobrimos que, no Natal, Deus abre imensos horizontes diante de nós, pois nos tira do caminho da morte e nos introduz no caminho da vida. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-20T08:24:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/dom-murio-krieger-acontece-natal.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-20T08:24:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2019/12/27/2019.12.27-Natale-candele-presepe.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a7e4d54999b7c57e",
+      "headline": "Vasco tem interesse em renovar contrato de Puma Rodríguez",
+      "subtitle": "",
+      "body": "Aos 34 min do 1º tempo - gol de dentro da área de Puma Rodríguez do Vasco contra o Corinthians O Vasco tem um projeto financeiro e interesse na renovação do contrato de Puma Rodríguez, atualmente válido até dezembro de 2027. O lateral-direito de 29 anos foi o artilheiro do time em 2026.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-20T15:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/20/vasco-tem-interesse-em-renovar-contrato-de-puma-rodriguez.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T15:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://s2-ge.glbimg.com/mDEaowMZ-3kADmTxTLIbiVM2Amk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/D/KNij9KQ2KGIZszRluAvQ/mdj8704.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "6ba07cfd3c24a7b1",
+      "headline": "Confira a tabela detalhada do Mirassol no Brasileirão",
+      "subtitle": "Mirassol abre vendas e renovações do Passaporte do Leão para próxima temporada O Mirassol conheceu neste sábado a ordem dos adversários no Campeonato Brasileiro de 2027.",
+      "body": "A CBF divulgou a tabela básica das 38 rodadas da competição, que será disputada entre 27 de janeiro e 1º de dezembro. ✅ Clique aqui e siga o canal do ge Mirassol no WhatsApp! Em sua terceira temporada consecutiva na elite nacional, o Leão estreia contra o Fluminense, no Rio de Janeiro, entre os dias 27 ou 28 de janeiro. Em 2026, o time amarelo e verde foi derrotado por 1 a 0 pelo Tricolor no Maracanã, pela 36ª rodada, com gol sofrido nos acréscimos.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-20T14:53:23Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/20/confira-a-tabela-detalhada-do-mirassol-no-brasileirao.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T14:53:23Z"
+        },
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/20/confira-a-tabela-detalhada-do-novorizontino-no-brasileirao.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T14:50:57Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://s2-ge.glbimg.com/BdzGqZK1ziheFm-Cz0WYnQHRHic=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/Q/p1YqxKQWOCAGYb0zlAyw/whatsapp-image-2026-11-22-at-20.10.20.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "211425d88b87d0a8",
+      "headline": "Brasileirão 2027: confira a tabela completa com jogos do Athletico",
+      "subtitle": "Torcida do Athletico analisa desafios na altitude da pré-Libertadores A Confederação Brasileira de Futebol (CBF) divulgou a tabela de jogos da Série A do Campeonato Brasileiro 2027.",
+      "body": "O Athletico estreia contra o Santos, na Arena da Baixada, em Curitiba. O jogo deve ocorrer no dia 27 ou 28 de janeiro. Athletico inicia trabalhos remotos na pré-temporada para 2027 🗞️ Leia mais notícias sobre o Athletico ✅ Clique aqui e siga o canal ge Athletico no WhatsApp 🔍 Adicione o ge nas suas fontes favoritas do Google A partida vai colocar frente a frente os times que têm como foco inicial na temporada a disputa de uma vaga na fase de grupos da Libertadores.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-20T14:29:40Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/20/brasileirao-2027-confira-a-tabela-completa-com-jogos-do-athletico.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T14:29:40Z"
+        },
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/20/brasileirao-2027-confira-a-tabela-completa-com-os-jogos-do-coritiba.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T14:12:38Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://s2-ge.glbimg.com/pg_qIdHIJIx6whHBzc83Z-ZH8YE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/i/ZC1ip7Q36uygXbtk8Xgw/2880x1200-cap-vs-spfc-scaled.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c3d9b09f40b69419",
+      "headline": "Substância alimentar pode inibir crescimento do câncer relacionado ao estresse",
+      "subtitle": "",
+      "body": "Pesquisa identificou como a quercetina é capaz de combater os efeitos cancerígeno da depressão The post Substância alimentar pode inibir crescimento do câncer relacionado ao estresse appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-20T15:33:42Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/saude/substancia-alimentares-pode-inibir-crescimento-do-cancer-relacionado-ao-estresse",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-20T15:33:42Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.5,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2019/06/hortifruti-campo-vegetais-legumes.jpg?fit=300%2C199&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4cad0773841d31e2",
+      "headline": "Brasil testa batata-doce e grão-de-bico para cultivo na Lua e em Marte",
+      "subtitle": "",
+      "body": "Projeto liderado pela Embrapa reúne 23 instituições e busca desenvolver alternativas para a produção de alimentos em futuras missões espaciais The post Brasil testa batata-doce e grão-de-bico para cultivo na Lua e em Marte appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-20T15:21:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/brasil-testa-batata-doce-e-grao-de-bico-para-cultivo-na-lua-e-em-marte",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-20T15:21:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.5,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/d1eb7f9f-ab94-455f-b625-9692d0ef7a7a.avif?resize=300,169",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c7cab896017a357f",
+      "headline": "O que motivou o extraordinário calor e as tempestades de 2026? El Niño é apenas parte da resposta.",
+      "subtitle": "",
+      "body": "A temperatura média global do ar na superfície durante um mês inteiro foi superior a 2° Celsius.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-20T12:05:36Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer",
+          "domain": "arstechnica.com",
+          "quality": "B",
+          "published_at": "2026-12-20T12:05:36Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.9,
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "6dde5a38f3bdc4b8",
+      "headline": "As melhores ofertas da Aer (2026): 15% de desconto em mochilas de viagem, tipoias e muito mais",
+      "subtitle": "",
+      "body": "Nossas mochilas favoritas para viagens diárias, de fim de semana e de viagem têm um desconto de 15%, com frete rápido e gratuito para as férias também.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-20T11:15:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/best-aer-deals-december-2026",
+          "domain": "wired.com",
+          "quality": "B",
+          "published_at": "2026-12-20T11:15:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.9,
+      "image_url": "https://media.wired.com/photos/6b25b7c269822405d39bdac9/master/pass/Aer-Quietly-Dropped-the-Price-on-Last-Year%E2%80%99s-Best-Backpacks.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0da37ef8b859f865",
+      "headline": "Os contratempos que catapultaram estes 14 cientistas para o sucesso profissional",
+      "subtitle": "",
+      "body": "Dislexia não diagnosticada, reprovações em exames de piano na infância e resultados negativos são importantes nesta lista de obstáculos à construção do caráter contados a Nada Soufi.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04073-0",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 74.2,
+      "image_url": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04073-0/d41586-026-04073-0_54099162.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9836a32669fb9673",
+      "headline": "Desenvolvendo seu manual de proposta de subsídio",
+      "subtitle": "Escrever seu primeiro pedido de subsídio independente pode ser assustador.",
+      "body": "Pesquisadores bem-sucedidos compartilham estratégias para atingir o alvo.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03778-6",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 74.2,
+      "image_url": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03778-6/d41586-026-03778-6_54103382.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "51f832dba297061d",
+      "headline": "O financiamento europeu da investigação está ameaçado, uma vez que os regimes “segundos classificados” enfrentam cortes orçamentais",
+      "subtitle": "",
+      "body": "Os programas de financiamento concebidos para resgatar investigação de excelência que perde subvenções do Conselho Europeu de Investigação estão sob pressão.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03912-4",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 74.2,
+      "image_url": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03912-4/d41586-026-03912-4_54042624.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "32e5cc308c41054b",
+      "headline": "O super El Niño está provocando uma onda “sem precedentes” de CO 2 na atmosfera da Terra",
+      "subtitle": "",
+      "body": "As condições quentes e secas estão a enfraquecer a capacidade dos ecossistemas de absorverem os gases com efeito de estufa: um padrão que poderá piorar à medida que as temperaturas aumentam.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04094-9",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 74.2,
+      "image_url": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04094-9/d41586-026-04094-9_54104572.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9d696c83038bd287",
+      "headline": "Acelere as retratações: ou desacelere a publicação",
+      "subtitle": "",
+      "body": "Os periódicos são rápidos em prometer tempos de publicação rápidos. E se eles tivessem que fazer o mesmo para as correções?",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04144-2",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 74.2,
+      "image_url": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04144-2/d41586-026-04144-2_54099498.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e5ae55706f090e66",
+      "headline": "Briefing diário: O antibiótico ‘unicórnio’ em uma amostra de solo de 20 anos",
+      "subtitle": "Uma molécula de formato estranho tem como alvo a bactéria que causa a tuberculose.",
+      "body": "Além disso, um marco na supercondutividade e na moralidade de criar “infernos digitais”.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04168-8",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 74.2,
+      "image_url": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04168-8/d41586-026-04168-8_54115122.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "573cf5474abcd019",
+      "headline": "Sem oxigênio? Sem problemas! Simplificando a síntese de proteínas anaeróbicas",
+      "subtitle": "",
+      "body": "Os pesquisadores ampliam a caixa de ferramentas de expressão de proteínas livres de células para abranger peptídeos que são sensíveis ao oxigênio.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04022-x",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 74.2,
+      "image_url": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04022-x/d41586-026-04022-x_54104536.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d74e35a9ef58d8ce",
+      "headline": "Os EUA estão aumentando a dependência do carro",
+      "subtitle": "Este é The Stepback, um boletim informativo semanal que detalha uma história essencial do mundo da tecnologia.",
+      "body": "Para saber mais sobre os custos de propriedade de um carro, siga Andrew J. Hawkins. O Stepback chega às caixas de entrada de nossos assinantes no domingo às 8h ET. Opte por The Stepback aqui. O Stepback tirará folga no próximo domingo para o",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-20T13:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-20T13:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d3d052037f2a1dee",
+      "headline": "OpenAI afirma ter resolvido outro prestigioso problema do Prêmio Millennium em matemática",
+      "subtitle": "A OpenAI afirma ter resolvido um dos problemas abertos mais diabólicos da matemática, superando um desafio que escapou a alguns dos melhores matemáticos do mundo durante décadas.",
+      "body": "Se verificado, isso se somaria a uma série crescente de conquistas inovadoras em IA que rapidamente revolucionaram o campo e deixaram os matemáticos lutando para acompanhar. De uma forma casual",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-20T11:59:15Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-20T11:59:15Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "285ebaefd00b4d8d",
+      "headline": "Deixei o Skydive da OpenAI solto no meu iPhone: e mal consegui acompanhar",
+      "subtitle": "",
+      "body": "O agente de desktop da OpenAI jogou Candy Crush, respondeu aos meus DMs do TikTok e pechinchou um par de Doc Martens. É assustadoramente rápido e me rendeu $ 20 de desconto.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-20T10:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+          "domain": "wired.com",
+          "quality": "B",
+          "published_at": "2026-12-20T10:30:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "66cd55cb2fbe5298",
+      "headline": "Mãe segue conselho de influenciadora e quase perde recém-nascido nos EUA; entenda",
+      "subtitle": "",
+      "body": "Família recusou aplicação de vitamina vital para saúde dos bebês e lutou contra quadro hemorrágico The post Mãe segue conselho de influenciadora e quase perde recém-nascido nos EUA; entenda appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-20T15:37:07Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/saude/mae-segue-conselho-de-influenciadora-e-quase-perde-recem-nascido-nos-eua-entenda",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-20T15:37:07Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2024/04/salario-maternidade-1.jpg?fit=300%2C200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b380bf147ce19803",
+      "headline": "Irã proíbe venda de GTA 6 por violência, nudez e “relacionamentos não convencionais”",
+      "subtitle": "",
+      "body": "Decisão atinge varejistas físicos e plataformas online do país, mas presença do jogo em lojas digitais internacionais pode dificultar a aplicação da medida The post Irã proíbe venda de GTA 6 por violência, nudez e “relacionamentos não convencionais” appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-20T14:17:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/ira-proibe-venda-de-gta-6-por-violencia-nudez-e-relacionamentos-nao-convencionais",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-20T14:17:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-19T093141Z_1928277512_RC2VQOABLLWO_RTRMADP_3_GAMING-GTA-VI-THAILAND.jpg?fit=300%2C200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2dd21f8e7233b922",
+      "headline": "As melhores ofertas da AT&T para iPhone: trocas, planos e modelos de iPhone",
+      "subtitle": "",
+      "body": "Analisamos as melhores ofertas da AT&T para iPhone para ajudá-lo a conseguir o smartphone Apple dos seus sonhos.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-20T12:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/best-atandt-iphone-deal",
+          "domain": "wired.com",
+          "quality": "B",
+          "published_at": "2026-12-20T12:30:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://media.wired.com/photos/68cb83e86a7338e553645554/master/pass/iPhone%2017%20Sage%20SOURCE%20Julian%20Chokkattu.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9403373825ae216e",
+      "headline": "Esta câmera digital sem tela torna a impressão de fotos fácil",
+      "subtitle": "",
+      "body": "Cansado de fotos de smartphones aprimoradas por IA? O Await da Rolling Square oferece fotos charmosas e granuladas e automatiza a viagem até a gráfica.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-20T12:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless",
+          "domain": "wired.com",
+          "quality": "B",
+          "published_at": "2026-12-20T12:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://media.wired.com/photos/6b21d05f44848602c18cd079/master/pass/DSC_0722.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "af6babd5c4e58489",
+      "headline": "10 melhores assinaturas de café (2026), testadas por Caffeine Hounds",
+      "subtitle": "",
+      "body": "Experimentamos dezenas das melhores assinaturas de café para encontrar um café delicioso e recém-torrado para todos os gostos.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-20T11:06:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/best-coffee-subscription",
+          "domain": "wired.com",
+          "quality": "B",
+          "published_at": "2026-12-20T11:06:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://media.wired.com/photos/6ab5b6a391f3c7f71908e5ec/master/pass/I-Tried-Dozens-of-Roasters.-These-Are-the-10-Best-Coffee-Subscriptions.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d9d5f472b0c36351",
+      "headline": "Lucas Pinheiro é campeão do Slalom Gigante na etapa de Alta Badia da Copa do Mundo",
+      "subtitle": "Lucas Pinheiro é campeão em duas provas na Copa de Esqui Alpino Lucas Pinheiro Braathen dominou mais uma vez uma etapa da Copa do Mundo de Esqui Alpino.",
+      "body": "Na manhã deste domingo, o brasileiro liderou as duas descidas da prova e conquistou o ouro do Slalom Gigante na etapa de Alta Badia, na Itália. No retorno ao país que o sagrou campeão olímpico, no início desse ano, Lucas somou 1min48s28 na disputa, conquistando a quarta vitória em cinco disputas da disciplina na temporada.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-20T14:17:14Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/olimpiadas-de-inverno/noticia/2026/12/20/lucas-pinheiro-e-campeao-do-slalom-gigante-na-etapa-de-alta-badia-da-copa-do-mundo.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T14:17:14Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.7,
+      "image_url": "https://s2-ge.glbimg.com/XNbGa980jCi9dxIdr5F__lXOb4U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/O/t2tbXtRMC8Lswh0DOLIw/afp-20261220-e32x8tx-v1-midres-alpineworlditalymengiant.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "headlines": [
+    {
+      "id": "c248e01193a877e6",
+      "headline": "Ucrânia: igreja destruída em Zaporizhzhia. Espera pela trégua de Natal",
+      "subtitle": "Um drone russo atingiu o templo ortodoxo na ilha de Khortytsia, no sudeste do país.",
+      "body": "Zelensky espera que haja novas trocas de prisioneiros durante as festas de Natal. Enquanto isso, os bombardeios continuam. Segundo a Organização Internacional para as Migrações, 750 mil ucranianos estão avaliando a possibilidade de deixar o país. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-20T08:43:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-igreja-destruida-zaporizhzhia-espera-tregua.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-20T08:43:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/18/12/1797591752307.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e03cbb2a82fd5a94",
+      "headline": "Oscar Schmidt dá nome a novo complexo de basquete e arte urbana em São Paulo",
+      "subtitle": "",
+      "body": "Memória MG homenageia Oscar Schmidt A cidade de Diadema, na Grande São Paulo, vai inaugurar, no dia 9 de janeiro de 2027, um complexo esportivo e cultural em homenagem a Oscar Schmidt, um dos maiores nomes da história do basquete brasileiro. O espaço ocupa a tradicional Praça da Mantiqueira, conhecida pela prática do basquete de rua, e contará com duas quadras da modalidade 3x3, além de uma galeria de arte urbana a céu aberto.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-20T15:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/basquete/noticia/2026/12/20/oscar-schmidt-da-nome-a-novo-complexo-de-basquete-e-arte-urbana-em-sao-paulo.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T15:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.5,
+      "image_url": "https://s2-ge.glbimg.com/gHkoDJvBYbmY_9kwNYpNu44nF_Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/U/VuN8TcSyiNzG1ZULklBA/oscar3.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ed67f1197dbc62d5",
+      "headline": "Pureza vence Meninos da Vila Rica e é campeão da Série A do Amador de Campinas 2026",
+      "subtitle": "",
+      "body": "Melhores momentos de Pureza 2 x 1 Meninos da Vila Rica, pela final do Amador de Campinas O EC Pureza conquistou o título da Série A do Amador de Campinas 2026 ao vencer o Meninos da Vila Rica por 2 a 1 na manhã deste domingo (20), diante de aproximadamente 6 mil pessoas no campo do São Bernardo. O ge transmitiu a final ao vivo e de graça (assista aos melhores momentos do jogo no v.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-20T15:08:06Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/sp/campinas-e-regiao/historias-da-varzea/noticia/2026/12/20/pureza-vence-meninos-da-vila-rica-e-e-campeao-da-serie-a-do-amador-de-campinas-2026.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T15:08:06Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://s2-ge.glbimg.com/PVyebK8oTH517lmVaUg4H9OhKTA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/1/UmvUh7S2KXI82iRPLYtQ/print-final.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8f9a97d35ba863d5",
+      "headline": "Real Sociedade bate Assermurb e é campeão invicto do Acreano de Futsal Feminino Sub-15",
+      "subtitle": "O Real Sociedade é o novo campeão do Campeonato Acreano de Futsal Feminino Sub-15.",
+      "body": "Dono da melhor campanha da competição com 100% de aproveitamento, o time levou a melhor na decisão diante da Assermurb por 4 a 2, neste sábado (19), no Ginásio do Universitário, em Rio Branco. Real Sociedade, campeão acreano de futsal feminino sub-15 Divulgação/Fafs O duelo foi uma 'revanche' para a Assermurb, derrotada na primeira fase pelo mesmo placar. O Real Sociedade mostrou eficiência no confronto, convertendo em gols as chances criadas e segurando o ímpeto ofensivo das adversárias.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-20T14:23:26Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/ac/noticia/2026/12/20/real-sociedade-bate-assermurb-e-e-campeao-invicto-do-acreano-de-futsal-feminino-sub-15.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T14:23:26Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://s2-ge.glbimg.com/hrcPPSu_YIAn9ZUn5ZxQE2QiIUc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/A/gDiAm0RLS1RJgiSReJaA/whatsapp-image-2026-12-20-at-01.32.40.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "fbb5423a019526a4",
+      "headline": "Teresina lança novos uniformes para o Piauiense 2027 e homenageia \"Céu de Anil\" em camisa azul",
+      "subtitle": "Teresina lança novos uniformes para o Piauiense 2027 O Teresina apresentou os novos uniformes que serão utilizados pela equipe na disputa do Campeonato Piauiense de 2027.",
+      "body": "Em duas publicações nas redes sociais, o Alvinegro divulgou a coleção para a próxima temporada e explicou os conceitos utilizados na criação das camisas. Além do tradicional modelo preto e branco, o Lobo apresentou um uniforme azul em homenagem ao céu da capital piauiense, conhecido como \"Céu de Anil\".",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-20T15:07:14Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pi/futebol/times/teresina/noticia/2026/12/20/teresina-lanca-novos-uniformes-para-o-piauiense-2027-e-homenageia-ceu-de-anil-em-camisa-azul.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T15:07:14Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.0,
+      "image_url": "https://s2-ge.glbimg.com/DSWh6YYxChuC8NKzpSFwpUEy4oo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/X/3vs8vaRY6SObZ2Qy9ikA/novo-projeto-1-.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "editorial_summary": "Ucrânia: igreja destruída em Zaporizhzhia. Espera pela trégua de Natal (Religião católica, score 79,5). Um drone russo atingiu o templo ortodoxo na ilha de Khortytsia, no sudeste do país.",
+  "trends": [],
+  "discoveries": [
+    {
+      "title": "APOD: 2026, 20 de dezembro - Solstício: um ano de pôr do sol na Califórnia",
+      "summary": "APOD Ciência APOD APOD: 2026 20 de dezembro -… Arquivo APOD de hoje Índice de envios Pesquisar Calendário RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos! Cada dia é apresentada uma imagem ou fotografia diferente",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets"
+    },
+    {
+      "title": "Os contratempos que catapultaram estes 14 cientistas para o sucesso profissional",
+      "summary": "Dislexia não diagnosticada, reprovações em exames de piano na infância e resultados negativos são importantes nesta lista de obstáculos à construção do caráter contados a Nada Soufi.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-04073-0"
+    },
+    {
+      "title": "Desenvolvendo seu manual de proposta de subsídio",
+      "summary": "Pesquisadores bem-sucedidos compartilham estratégias para atingir o alvo.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-03778-6"
+    },
+    {
+      "title": "O financiamento europeu da investigação está ameaçado, uma vez que os regimes “segundos classificados” enfrentam cortes orçamentais",
+      "summary": "Os programas de financiamento concebidos para resgatar investigação de excelência que perde subvenções do Conselho Europeu de Investigação estão sob pressão.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-03912-4"
+    },
+    {
+      "title": "O super El Niño está provocando uma onda “sem precedentes” de CO 2 na atmosfera da Terra",
+      "summary": "As condições quentes e secas estão a enfraquecer a capacidade dos ecossistemas de absorverem os gases com efeito de estufa: um padrão que poderá piorar à medida que as temperaturas aumentam.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-04094-9"
+    }
+  ],
+  "market_quotes": [],
+  "source_audit": [
+    {
+      "source_name": "Nature",
+      "source_type": "rss",
+      "url_or_query": "https://www.nature.com/nature.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ScienceDaily",
+      "source_type": "rss",
+      "url_or_query": "https://www.sciencedaily.com/rss/all.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "source_type": "rss",
+      "url_or_query": "https://www.technologyreview.com/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Ars Technica",
+      "source_type": "rss",
+      "url_or_query": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "The Verge",
+      "source_type": "rss",
+      "url_or_query": "https://www.theverge.com/rss/index.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Wired",
+      "source_type": "rss",
+      "url_or_query": "https://www.wired.com/feed/rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "TechCrunch",
+      "source_type": "rss",
+      "url_or_query": "https://techcrunch.com/feed/",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "NASA Breaking News",
+      "source_type": "rss",
+      "url_or_query": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Phys.org",
+      "source_type": "rss",
+      "url_or_query": "https://phys.org/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Pesquisa FAPESP",
+      "source_type": "rss",
+      "url_or_query": "https://revistapesquisa.fapesp.br/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Tecnoblog",
+      "source_type": "rss",
+      "url_or_query": "https://tecnoblog.net/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "InfoMoney",
+      "source_type": "rss",
+      "url_or_query": "https://www.infomoney.com.br/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Vatican News (Português)",
+      "source_type": "rss",
+      "url_or_query": "https://www.vaticannews.va/pt.rss.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ge (Esportes)",
+      "source_type": "rss",
+      "url_or_query": "https://ge.globo.com/rss/ge/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    }
+  ],
+  "html_path": "/home/runner/work/novo-nexo-journal/novo-nexo-journal/output/NOVO_NEXO_2026-12-20.html",
+  "pdf_path": null,
+  "edition_type": "real",
+  "ai_enabled": false,
+  "metadata": {}
+}
