@@ -412,17 +412,20 @@ export default function AtlasBroadsheet({
               Capa ({allStories.length})
             </button>
             {sections.map((sec) => {
-              const pal = getCategoryPalette(sec.slug);
+              const pal = getCategoryPalette(sec.slug, darkMode ? 'dark' : 'light');
               const active = activeCategory === sec.slug;
               return (
                 <button
                   key={sec.slug}
                   type="button"
                   onClick={() => handleSelectCategory(sec.slug)}
-                  className="px-3 py-1.5 min-h-[36px] text-[11px] font-editorial-sans font-semibold uppercase tracking-[0.1em] transition-colors whitespace-nowrap cursor-pointer border-b-2 flex items-center gap-1.5"
+                  className={[
+                    'px-3 py-1.5 min-h-[36px] text-[11px] font-editorial-sans font-semibold uppercase tracking-[0.1em] transition-colors whitespace-nowrap cursor-pointer border-b-2 flex items-center gap-1.5',
+                    active ? '' : 'text-[#5c564c] hover:text-[#141413]',
+                  ].join(' ')}
                   style={{
                     borderBottomColor: active ? pal.accent : 'transparent',
-                    color: active ? pal.accent : '#5c564c',
+                    ...(active ? { color: pal.accent } : {}),
                   }}
                 >
                   <span
@@ -434,7 +437,7 @@ export default function AtlasBroadsheet({
               );
             })}
             {hasRadar && (() => {
-              const radarPal = getCategoryPalette('radar');
+              const radarPal = getCategoryPalette('radar', darkMode ? 'dark' : 'light');
               return (
                 <a
                   href="#atlas-radar"
@@ -829,10 +832,10 @@ export default function AtlasBroadsheet({
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className={[
-                                      'inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[32px] font-bold truncate transition-colors',
+                                      'inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[32px] font-bold truncate transition-colors border',
                                       sIdx === 0
-                                        ? 'bg-[#1b2a41] text-[#faf6ee] hover:bg-[#141413]'
-                                        : 'border border-[#1b2a41]/35 bg-[#faf6ee] text-[#1b2a41] hover:bg-[#1b2a41] hover:text-[#faf6ee]',
+                                        ? 'border-[#1b2a41] bg-transparent text-[#1b2a41] hover:bg-[#1b2a41] hover:text-[#faf6ee]'
+                                        : 'border-[#1b2a41]/35 bg-transparent text-[#1b2a41] hover:bg-[#1b2a41] hover:text-[#faf6ee]',
                                     ].join(' ')}
                                   >
                                     <span className="truncate">{src.name}</span>
@@ -921,7 +924,7 @@ export default function AtlasBroadsheet({
                                   href={disc.source_url}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[32px] text-[11px] font-editorial-sans font-bold bg-[#1b2a41] text-[#faf6ee] hover:bg-[#141413] transition-colors"
+                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[32px] text-[11px] font-editorial-sans font-bold border border-[#1b2a41] text-[#1b2a41] hover:bg-[#1b2a41] hover:text-[#faf6ee] transition-colors"
                                 >
                                   <span>Ler na fonte: {disc.source_name}</span>
                                   <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
@@ -1004,28 +1007,28 @@ export default function AtlasBroadsheet({
         </footer>
       </main>
 
-      {/* Barra inferior fixa de apoio no mobile (safe-area aware) */}
+      {/* Barra inferior fixa de apoio no mobile (safe-area aware, estética editorial reta) */}
       <div
-        className="no-print md:hidden fixed bottom-0 left-0 right-0 z-30 bg-[#171614]/95 backdrop-blur-md text-[#faf6ee] border-t border-white/10"
+        className="no-print md:hidden fixed bottom-0 left-0 right-0 z-30 bg-[#171614] text-[#faf6ee] border-t border-[#3a342c]"
         style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
       >
         <div className="px-3 h-14 flex items-center justify-between gap-2">
           <button
             type="button"
             onClick={() => setMobileMenuOpen(true)}
-            className="inline-flex items-center gap-1.5 min-h-[44px] px-3.5 text-xs font-editorial-sans font-semibold active:bg-white/10 rounded-full cursor-pointer"
+            className="inline-flex items-center gap-1.5 min-h-[44px] px-3 text-xs font-editorial-sans font-semibold uppercase tracking-[0.08em] active:bg-white/10 cursor-pointer"
           >
             <Menu className="w-4 h-4" />
             Cadernos
           </button>
 
-          <div className="flex items-center gap-0.5 bg-white/10 rounded-full px-1">
+          <div className="flex items-center border border-white/20 px-1">
             <button
               type="button"
               onClick={onDecreaseFont}
               disabled={fontScale <= 0.88}
               aria-label="Diminuir fonte"
-              className="w-10 h-10 inline-flex items-center justify-center rounded-full disabled:opacity-30 cursor-pointer"
+              className="w-10 h-10 inline-flex items-center justify-center disabled:opacity-30 cursor-pointer"
             >
               <Minus className="w-3.5 h-3.5" />
             </button>
@@ -1037,7 +1040,7 @@ export default function AtlasBroadsheet({
               onClick={onIncreaseFont}
               disabled={fontScale >= 1.24}
               aria-label="Aumentar fonte"
-              className="w-10 h-10 inline-flex items-center justify-center rounded-full disabled:opacity-30 cursor-pointer"
+              className="w-10 h-10 inline-flex items-center justify-center disabled:opacity-30 cursor-pointer"
             >
               <Plus className="w-3.5 h-3.5" />
             </button>
@@ -1046,7 +1049,7 @@ export default function AtlasBroadsheet({
           <button
             type="button"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="inline-flex items-center gap-1 min-h-[44px] px-3.5 text-xs font-editorial-sans font-semibold active:bg-white/10 rounded-full cursor-pointer"
+            className="inline-flex items-center gap-1 min-h-[44px] px-3 text-xs font-editorial-sans font-semibold uppercase tracking-[0.08em] active:bg-white/10 cursor-pointer"
           >
             <ChevronUp className="w-4 h-4" />
             Topo
@@ -1102,6 +1105,35 @@ export default function AtlasBroadsheet({
                 <X className="w-5 h-5" />
               </button>
             </div>
+
+            {Array.isArray(edition.metadata?.archive) && edition.metadata.archive.length > 0 && (
+              <div className="px-4 py-3 border-b border-[#cbc2af] bg-[#f5f0e6]">
+                <label className="block">
+                  <span className="block text-[10px] font-editorial-sans font-bold uppercase tracking-[0.14em] text-[#666055] mb-1.5">
+                    Edições anteriores
+                  </span>
+                  <select
+                    aria-label="Selecionar edição anterior"
+                    value={edition.metadata.archive_current || edition.metadata.archive[0].date}
+                    onChange={(e) => {
+                      const selected = e.target.value;
+                      if (!selected) return;
+                      const inEditionsDir = window.location.pathname.includes('/editions/');
+                      window.location.href = inEditionsDir
+                        ? `./${selected}.html`
+                        : `./editions/${selected}.html`;
+                    }}
+                    className="w-full bg-[#faf6ee] border border-[#c8bfad] px-2.5 min-h-[40px] text-xs font-editorial-sans font-semibold text-[#141413] focus:outline-none focus:border-[#141413]"
+                  >
+                    {edition.metadata.archive.map((item, i) => (
+                      <option key={item.date} value={item.date}>
+                        {i === 0 ? `Hoje · ${item.label}` : item.label} ({item.stories_count})
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              </div>
+            )}
 
             <nav className="flex-1 overflow-y-auto px-3 py-3 space-y-1">
               <button

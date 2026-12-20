@@ -189,6 +189,9 @@ html.dark .text-\[\#847c6e\] {
 html.dark .text-\[\#1b2a41\] {
   color: #a9c6e8 !important;
 }
+html.dark .border-\[\#1b2a41\] {
+  border-color: #5b7da6 !important;
+}
 
 /* Linhas, divisórias e molduras tipográficas */
 html.dark .border-\[\#141413\],
