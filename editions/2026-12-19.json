@@ -1,8 +1,8 @@
 {
-  "id": "ed_20261220_022413",
-  "created_at": "2026-12-20T02:24:52.596114Z",
-  "period_start": "2026-12-19T02:24:13.218016Z",
-  "period_end": "2026-12-20T02:24:13.218016Z",
+  "id": "ed_20261220_022859",
+  "created_at": "2026-12-20T02:29:15.894101Z",
+  "period_start": "2026-12-19T02:28:59.151601Z",
+  "period_end": "2026-12-20T02:28:59.151601Z",
   "timezone": "America/Sao_Paulo",
   "stories": [
     {
@@ -27,6 +27,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
       "editorial_score": 80.4,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/10/12/Youth-4-Climate-2023-giovani-ambiente-manifestazione-proteste.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -52,6 +53,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 80.2,
+      "image_url": "https://s2-ge.glbimg.com/JXxkVXdLlLAyXNOs7Kl1teF_PUo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/8/eq5KylRjCeswGYBwhO6A/2026-12-19t235323z-3437288-up1emcj1ucxgn-rtrmadp-3-soccer-argentina-bel-riv.jpg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -77,6 +79,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
       "editorial_score": 78.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/12/10/PRESEPE-2023.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -102,6 +105,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 78.5,
+      "image_url": "https://s2-ge.glbimg.com/PTWowiD0ORxdPElR8NC0vXQqLs0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/Y/u/XysA6HStu8jBj6ithteg/whatsapp-image-2025-05-10-at-19.20.07-1-.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -127,6 +131,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 78.5,
+      "image_url": "https://s2-ge.glbimg.com/wJDzWoUIwsvxP6wBxtqf5Bpwjdw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/u/mtmCpSQC249IhdjbZnfQ/gemini-generated-image-aefd9f0e50244578.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -152,6 +157,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
       "editorial_score": 78.0,
+      "image_url": null,
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -177,6 +183,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 78.0,
+      "image_url": "https://s2-ge.glbimg.com/Omv0z6kgELASi-H9tslBLDqQF1c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/N/CikSBVQqqaPukTBUq9Qw/gabriel-medina-26pipect-m3a9549-tony-heff.jpg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -202,6 +209,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 78.0,
+      "image_url": "https://s2-ge.glbimg.com/XJBfKGRxUZ7Ogttj8N6tR1coJRg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/V/xlIIF2RXmD7OdIPTfgXw/bruno-teixeira-cacerense-2.jpg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -227,6 +235,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 78.0,
+      "image_url": "https://s2-ge.glbimg.com/XrakHT5gBgrNaVF5dbXvtbtL0Dw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/y/ydj0NgSUaDBqTBAZK3qA/diogo-pecora-fmf.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -252,6 +261,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
       "editorial_score": 77.7,
+      "image_url": null,
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -277,6 +287,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
       "editorial_score": 77.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/19/14/1797686230826.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -309,6 +320,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 77.5,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2025/11/11-09-2020_loteria-4.webp?fit=300%2C225&quality=70&strip=all",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -334,6 +346,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
       "editorial_score": 76.9,
+      "image_url": null,
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -359,6 +372,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
       "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/14/img-6954.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -384,6 +398,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
       "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/sequenza-01-01-07-13-15-immagine010.png/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.png",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -409,6 +424,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
       "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/10/21/2026-10-21-udienza-generale/1792569898317.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -434,6 +450,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
       "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/19/don-rodolfo-lunkenbein-e-simao-bororo.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -459,6 +476,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
       "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2020/09/28/7352281.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -484,6 +502,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 76.4,
+      "image_url": null,
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -509,6 +528,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 76.2,
+      "image_url": "https://s2-ge.glbimg.com/laB_45L9QiXqV1D26ynDuZYMGPs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/L/nxUSLBRUGezLGOfBq99Q/leonardo-fioravanti-26pipect-m3a8705-tony-heff.jpg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -534,6 +554,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 76.2,
+      "image_url": "https://s2-ge.glbimg.com/1rcRVmzNl9tRhQ2hEKCbZjmRjNI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/C/twUEpLSXya3SdLlEVm9g/54538788615-627281150d-o.jpg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -559,6 +580,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
       "editorial_score": 76.0,
+      "image_url": null,
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -584,6 +606,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 75.9,
+      "image_url": "https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -609,6 +632,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 75.5,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/07/dia_de_sorte.png?fit=300%2C170&quality=70&strip=all",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -634,6 +658,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 74.7,
+      "image_url": null,
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -659,6 +684,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 74.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/record-breaking-effect.jpg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -684,6 +710,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 74.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/cleaner-shipping-fuels.jpg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -709,6 +736,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 74.5,
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/riot-police.jpg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -734,6 +762,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 74.5,
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-purification-metho.jpg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -759,6 +788,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 74.5,
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/was-footwear-to-blame.jpg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -784,6 +814,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
       "editorial_score": 74.2,
+      "image_url": null,
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -809,6 +840,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
       "editorial_score": 74.2,
+      "image_url": null,
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -834,6 +866,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 73.7,
+      "image_url": null,
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -859,6 +892,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 73.7,
+      "image_url": null,
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -884,6 +918,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 73.7,
+      "image_url": null,
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -909,6 +944,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 73.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2025/10/2025-10-19T201403Z_749347462_UP1ELAJ1K7E53_RTRMADP_3_SOCCER-BRAZIL-FLA-PAL.jpg?fit=300%2C205&quality=70&strip=all",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -934,6 +970,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 73.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/03/2026-03-14T123850Z_1396218916_UP1EM3E0MOGSZ_RTRMADP_3_MOTOR-F1-CHINA.jpg?fit=300%2C197&quality=70&strip=all",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -959,6 +996,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 73.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2021/10/985a34ca-raizen1-1024x681-1.jpeg?fit=300%2C200&quality=70&strip=all",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -984,6 +1022,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 73.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/09/Industria.jpg?fit=300%2C200&quality=70&strip=all",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -1009,6 +1048,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 72.9,
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -1034,6 +1074,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 72.9,
+      "image_url": null,
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -1059,6 +1100,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 72.1,
+      "image_url": "https://media.wired.com/photos/6b2409f65f734d952d8163f0/master/pass/DSC_0751.jpg",
       "ai_synthesized": false,
       "is_demo": false
     }
@@ -1086,6 +1128,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
       "editorial_score": 80.4,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/10/12/Youth-4-Climate-2023-giovani-ambiente-manifestazione-proteste.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -1111,6 +1154,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 80.2,
+      "image_url": "https://s2-ge.glbimg.com/JXxkVXdLlLAyXNOs7Kl1teF_PUo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/8/eq5KylRjCeswGYBwhO6A/2026-12-19t235323z-3437288-up1emcj1ucxgn-rtrmadp-3-soccer-argentina-bel-riv.jpg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -1136,6 +1180,7 @@
       "confidence_level": "média",
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
       "editorial_score": 78.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/12/10/PRESEPE-2023.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -1161,6 +1206,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 78.5,
+      "image_url": "https://s2-ge.glbimg.com/PTWowiD0ORxdPElR8NC0vXQqLs0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/Y/u/XysA6HStu8jBj6ithteg/whatsapp-image-2025-05-10-at-19.20.07-1-.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -1186,6 +1232,7 @@
       "confidence_level": "limitada",
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 78.5,
+      "image_url": "https://s2-ge.glbimg.com/wJDzWoUIwsvxP6wBxtqf5Bpwjdw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/u/mtmCpSQC249IhdjbZnfQ/gemini-generated-image-aefd9f0e50244578.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     }
