@@ -136,32 +136,6 @@
       "is_demo": false
     },
     {
-      "id": "2183932f041e7fc5",
-      "headline": "Anthropic divulga centenas de ‘conjecturas’ sobre biologia de IA: e oferece US$ 100 milhões para testá-las",
-      "subtitle": "",
-      "body": "Conjecturas são insights gerados por IA apoiados por evidências computacionais que ainda não foram confirmadas experimentalmente.",
-      "why_it_matters": "",
-      "category": "science",
-      "category_name": "Ciência e pesquisa",
-      "published_at": null,
-      "event_date": null,
-      "sources": [
-        {
-          "name": "Nature",
-          "url": "https://www.nature.com/articles/d41586-026-04156-y",
-          "domain": "nature.com",
-          "quality": "A",
-          "published_at": null
-        }
-      ],
-      "confidence_level": "média",
-      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
-      "editorial_score": 78.0,
-      "image_url": null,
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
       "id": "8fdbab32b3bcf7fc",
       "headline": "Medina recebe troféu do tetra mundial ao som de \"o campeão voltou\" e se emociona; assista",
       "subtitle": "",
@@ -1240,13 +1214,6 @@
   "editorial_summary": "2027: a nova (des)ordem mundial e os velhos desafios (Religião católica, score 80,4). O mundo chega a 2027 com instrumentos extraordinários para enfrentar seus problemas e uma inquietante incapacidade política de fazê-lo.",
   "trends": [],
   "discoveries": [
-    {
-      "title": "Anthropic divulga centenas de ‘conjecturas’ sobre biologia de IA: e oferece US$ 100 milhões para testá-las",
-      "summary": "Conjecturas são insights gerados por IA apoiados por evidências computacionais que ainda não foram confirmadas experimentalmente.",
-      "category_name": "Ciência e pesquisa",
-      "source_name": "Nature",
-      "source_url": "https://www.nature.com/articles/d41586-026-04156-y"
-    },
     {
       "title": "Dados de desempenho do equipamento de teste de inclinação 1 (TWTR1)",
       "summary": "Um desses desafios é que as ferramentas de projeto existentes não são totalmente validadas para aeronaves multirotor verticais de decolagem e pouso, particularmente configurações de asa inclinada e asa soprada, devido",

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import logging
 import re
 import time
@@ -317,6 +318,15 @@ class RadarWorkflow:
         representatives, group_map, duplicates_count = dedup.deduplicate(articles)
         timings["deduplicacao"] = round(time.perf_counter() - t3, 2)
 
+        # 3b. Anti-repetição entre edições (nunca republica matéria já saída em edição anterior)
+        if edition_type == EditionType.REAL:
+            representatives, skipped_hist = self._filter_already_published(
+                representatives=representatives,
+                current_date_str=period_end.strftime("%Y-%m-%d"),
+                logger=logger,
+            )
+            duplicates_count += skipped_hist
+
         # 4. Score editorial
         t4 = time.perf_counter()
         curation = CurationEngine(
@@ -429,6 +439,59 @@ class RadarWorkflow:
             html_path,
         )
         return edition, summary, log_file
+
+    def _filter_already_published(
+        self,
+        representatives: list[Article],
+        current_date_str: str,
+        logger: logging.Logger,
+    ) -> tuple[list[Article], int]:
+        """Remove qualquer artigo já publicado em edições anteriores em `editions/*.json`."""
+        editions_dir = Path(self.config.project_root) / "editions"
+        if not editions_dir.exists():
+            return representatives, 0
+
+        def _norm_title(text: str) -> str:
+            return re.sub(r"\W+", " ", (text or "").lower()).strip()
+
+        def _norm_url(url: str) -> str:
+            return (url or "").strip().rstrip("/").lower()
+
+        seen_urls: set[str] = set()
+        seen_titles: set[str] = set()
+        for path in sorted(editions_dir.glob("*.json")):
+            if path.name.lower() == "index.json" or path.stem >= current_date_str:
+                continue
+            try:
+                data = json.loads(path.read_text(encoding="utf-8"))
+                for story in data.get("stories") or []:
+                    hl = _norm_title(str(story.get("headline") or ""))
+                    if hl:
+                        seen_titles.add(hl)
+                    for src in story.get("sources") or []:
+                        u = _norm_url(str(src.get("url") or ""))
+                        if u:
+                            seen_urls.add(u)
+            except Exception as exc:
+                logger.debug("Ignorando edição '%s' no histórico anti-repetição: %s", path.name, exc)
+
+        if not seen_urls and not seen_titles:
+            return representatives, 0
+
+        kept: list[Article] = []
+        skipped = 0
+        for art in representatives:
+            art_url = _norm_url(art.url)
+            art_title = _norm_title(art.title)
+            if (art_url and art_url in seen_urls) or (art_title and art_title in seen_titles):
+                art.political_status = PoliticalStatus.REJECTED_DUPLICATE
+                skipped += 1
+            else:
+                kept.append(art)
+
+        if skipped:
+            logger.info("Anti-repetição histórica: %d matéria(s) já publicada(s) ignorada(s).", skipped)
+        return kept, skipped
 
 
 def format_execution_report(summary: ExecutionSummary, tz_name: str, pdf_requested: bool) -> str:
