@@ -160,21 +160,36 @@ class EditorialEngine:
         )
 
     def _backfill_missing_images(self, stories: list[PublishedStory]) -> None:
-        """Busca og:image / twitter:image apenas para matérias aprovadas ainda sem imagem."""
+        """Busca imagem original real (og:image, twitter:image, JSON-LD, image_src) apenas para matérias aprovadas sem imagem."""
         missing = [s for s in stories if not s.image_url and not s.is_demo and s.sources]
         if not missing:
             return
         try:
+            import re
+            from html import unescape
             import httpx
-            from bs4 import BeautifulSoup
         except Exception:
             return
 
         headers = {
-            "User-Agent": "Mozilla/5.0 (compatible; NovoNexoBot/1.0)",
-            "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.1",
+            "User-Agent": (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+            ),
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept-Language": "en-US,en;q=0.9,pt-BR;q=0.8",
         }
-        with httpx.Client(timeout=8.0, follow_redirects=True, max_redirects=4, headers=headers) as client:
+        patterns = (
+            r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)["\']',
+            r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image(?::secure_url)?["\']',
+            r'<meta[^>]+name=["\']twitter:image(?::src)?["\'][^>]+content=["\']([^"\']+)["\']',
+            r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']twitter:image(?::src)?["\']',
+            r'<link[^>]+rel=["\']image_src["\'][^>]+href=["\']([^"\']+)["\']',
+            r'"image"\s*:\s*\{\s*"@type"\s*:\s*"ImageObject"[^}]*"url"\s*:\s*"([^"]+)"',
+            r'"image"\s*:\s*\[\s*"(https?://[^"]+)"',
+            r'"image"\s*:\s*"(https?://[^"]+)"',
+        )
+        with httpx.Client(timeout=10.0, follow_redirects=True, max_redirects=5, headers=headers) as client:
             for story in missing:
                 url = story.sources[0].url
                 safe, _ = is_safe_public_url(url, resolve_dns=False)
@@ -184,22 +199,20 @@ class EditorialEngine:
                     resp = client.get(url)
                     if resp.status_code >= 400 or "html" not in resp.headers.get("content-type", "").lower():
                         continue
-                    soup = BeautifulSoup(resp.text[:180_000], "html.parser")
-                    for attrs in (
-                        {"property": "og:image"},
-                        {"property": "og:image:secure_url"},
-                        {"name": "twitter:image"},
-                        {"name": "twitter:image:src"},
-                    ):
-                        tag = soup.find("meta", attrs=attrs)
-                        if tag and tag.get("content"):
-                            candidate = str(tag["content"]).strip()
-                            ok, _ = is_safe_public_url(candidate, resolve_dns=False)
-                            if ok:
-                                story.image_url = candidate
-                                break
+                    html = resp.text[:300_000]
+                    for pat in patterns:
+                        m = re.search(pat, html, re.I)
+                        if not m:
+                            continue
+                        candidate = unescape(m.group(1)).strip()
+                        if candidate.startswith("//"):
+                            candidate = "https:" + candidate
+                        ok, _ = is_safe_public_url(candidate, resolve_dns=False)
+                        if ok:
+                            story.image_url = candidate
+                            break
                 except Exception as exc:
-                    self.logger.debug("Fallback og:image falhou para '%s': %s", story.headline[:50], exc)
+                    self.logger.debug("Fallback imagem original falhou para '%s': %s", story.headline[:50], exc)
 
     @staticmethod
     def _collect_unique_sources(group_articles: list[Article]) -> list[StorySource]:
