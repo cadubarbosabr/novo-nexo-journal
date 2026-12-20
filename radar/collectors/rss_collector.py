@@ -14,6 +14,7 @@ from typing import Any, Optional
 
 import feedparser
 import httpx
+from bs4 import BeautifulSoup
 
 from radar.models import Article, SourceAuditEntry, SourceConfig
 from radar.url_utils import canonicalize_url, extract_domain, is_safe_public_url
