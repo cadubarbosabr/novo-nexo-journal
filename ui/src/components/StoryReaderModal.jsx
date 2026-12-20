@@ -15,11 +15,9 @@ import {
 import StoryMedia from './StoryMedia';
 import {
   getCategoryPalette,
-  getConfidenceMeta,
   formatDateTimeBR,
   estimateReadMinutes,
   getSourceQualityLabel,
-  formatScore,
   fixHeadlineBreaks,
 } from '../data/edition';
 
@@ -58,7 +56,6 @@ export default function StoryReaderModal({
   if (!story) return null;
 
   const cat = getCategoryPalette(story.category);
-  const conf = getConfidenceMeta(story.confidence_level);
   const readMin = estimateReadMinutes(story);
 
   return (
@@ -143,14 +140,6 @@ export default function StoryReaderModal({
           style={{ paddingBottom: 'max(2.5rem, calc(1.5rem + env(safe-area-inset-bottom)))' }}
         >
           <div className="flex flex-wrap items-center gap-x-3 gap-y-2 mb-4 sm:mb-5 text-[11px] sm:text-xs font-editorial-sans">
-            <span
-              className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 font-medium border"
-              style={{ color: conf.text, backgroundColor: conf.bg, borderColor: conf.border }}
-            >
-              <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
-              {conf.label}
-            </span>
-
             <span className="inline-flex items-center gap-1.5 text-[#666055]">
               <Calendar className="w-3.5 h-3.5 shrink-0" />
               {story.published_at
@@ -161,10 +150,6 @@ export default function StoryReaderModal({
             <span className="inline-flex items-center gap-1.5 text-[#666055]">
               <Clock className="w-3.5 h-3.5 shrink-0" />
               {readMin} min
-            </span>
-
-            <span className="font-editorial-mono text-[10px] sm:text-[11px] px-2 py-0.5 rounded border border-[#d6cfc2] text-[#4a453d] bg-black/3">
-              Score {formatScore(story.editorial_score)}
             </span>
           </div>
 
@@ -214,17 +199,6 @@ export default function StoryReaderModal({
               <p className="text-[0.96rem] sm:text-[0.98rem] leading-[1.68] font-editorial-serif text-[#1d1c19]">
                 {story.why_it_matters}
               </p>
-            </div>
-          )}
-
-          {/* Nota de verificação */}
-          {story.confirmation_limitation && (
-            <div className="flex items-start gap-2.5 p-3.5 sm:p-4 mb-6 sm:mb-7 text-xs leading-relaxed font-editorial-sans border bg-[#f4ecdc] border-[#d6c39c] text-[#5e4318]">
-              <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
-              <div>
-                <span className="font-semibold">Nota de verificação: </span>
-                {story.confirmation_limitation}
-              </div>
             </div>
           )}
 

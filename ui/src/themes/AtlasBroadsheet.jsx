@@ -20,12 +20,10 @@ import StoryMedia from '../components/StoryMedia';
 import FolhinhaCatolica from '../components/FolhinhaCatolica';
 import {
   getCategoryPalette,
-  getConfidenceMeta,
   groupStoriesByCategory,
   formatDateBR,
   formatLongDateBR,
   estimateReadMinutes,
-  formatScore,
   splitTrendField,
   fixHeadlineBreaks,
 } from '../data/edition';
@@ -547,7 +545,7 @@ export default function AtlasBroadsheet({
                           {fixHeadlineBreaks(leadStory.headline)}
                         </strong>
                         <span className="ml-2 font-editorial-sans text-[10px] uppercase tracking-[0.12em] text-[#6e675b]">
-                          {leadStory.category_name || getCategoryPalette(leadStory.category).label} · Score {formatScore(leadStory.editorial_score)}
+                          {leadStory.category_name || getCategoryPalette(leadStory.category).label}
                         </span>
                         {(leadStory.subtitle || leadStory.why_it_matters) && (
                           <span className="block text-[0.88rem] text-[#4d4840] mt-0.5">
@@ -568,7 +566,6 @@ export default function AtlasBroadsheet({
                   <article className="lg:col-span-7 lg:pr-9 lg:border-r border-[#cbc2af]">
                     {(() => {
                       const pal = getCategoryPalette(leadStory.category);
-                      const conf = getConfidenceMeta(leadStory.confidence_level);
                       return (
                         <>
                           <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 mb-2.5 sm:mb-3 text-[11px] font-editorial-sans">
@@ -577,17 +574,6 @@ export default function AtlasBroadsheet({
                               style={{ color: pal.accent }}
                             >
                               Manchete · {leadStory.category_name || pal.label}
-                            </span>
-                            <span className="hidden sm:inline text-[#a89f8e]">•</span>
-                            <span className="font-editorial-mono text-[10px] px-1.5 py-0.5 border border-[#c8bfad] text-[#4d4840]">
-                              Score {formatScore(leadStory.editorial_score)}
-                            </span>
-                            <span
-                              className="inline-flex items-center gap-1 text-[10px] font-semibold uppercase tracking-[0.08em]"
-                              style={{ color: conf.text }}
-                            >
-                              <span className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: conf.dot }} />
-                              {conf.short}
                             </span>
                           </div>
 
@@ -786,7 +772,6 @@ export default function AtlasBroadsheet({
                         }
                       >
                       {sec.stories.map((story, idx) => {
-                        const conf = getConfidenceMeta(story.confidence_level);
                         const isBorderLeftLg = hasFolhinha ? idx % 2 !== 0 : idx % 3 !== 0;
                         return (
                           <article
@@ -796,13 +781,7 @@ export default function AtlasBroadsheet({
                               isBorderLeftLg ? 'lg:border-l lg:border-[#d6cfc2] lg:pl-8' : '',
                             ].join(' ')}
                           >
-                            <div className="flex items-center justify-between gap-2 mb-2 text-[10px] font-editorial-sans">
-                              <span
-                                className="font-bold uppercase tracking-[0.12em]"
-                                style={{ color: conf.text }}
-                              >
-                                {conf.label}
-                              </span>
+                            <div className="flex items-center justify-end gap-2 mb-2 text-[10px] font-editorial-sans">
                               <span className="font-editorial-mono text-[#736c5f]">
                                 {story.published_at ? formatDateBR(story.published_at, tz) : 'S/ data'}
                               </span>
