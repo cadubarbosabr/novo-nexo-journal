@@ -819,6 +819,84 @@
       "is_demo": false
     },
     {
+      "id": "c46a7b380362a3f7",
+      "headline": "Correção do autor: Isolador fracionário de alto Chern em grafeno romboédrico torcido",
+      "subtitle": "",
+      "body": "Correção do autor: Isolador fracionário de alto Chern em grafeno romboédrico torcido",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11410-w",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 74.2,
+      "image_url": null,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d7eb4014731ef944",
+      "headline": "Briefing Chat: O que está reservado para a IA em 2027?",
+      "subtitle": "",
+      "body": "Ouvimos o que os cientistas da conferência NeurIPS AI acham que o próximo ano reserva.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04172-y",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 74.2,
+      "image_url": null,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "cc4770fd613b1302",
+      "headline": "Um povo misterioso viveu na Arábia há 100 mil anos: novas pistas sugerem uma origem africana",
+      "subtitle": "",
+      "body": "Ferramentas de pedra indicam que uma população viveu na Arábia durante algum tempo: os investigadores estão a debater se eles migraram de África.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04162-0",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 74.2,
+      "image_url": null,
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
       "id": "82fd36ccfb35f2b9",
       "headline": "Estes são nossos presentes favoritos em promoção que você ainda pode comprar antes do Natal",
       "subtitle": "Com o Natal chegando e a Black Friday atrás de nós, você pode pensar que perdeu a chance de conseguir um acordo para um possível presente de Natal.",
