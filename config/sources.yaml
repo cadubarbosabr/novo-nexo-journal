@@ -37,7 +37,7 @@ sources:
 
   - name: "The Verge"
     url: "https://www.theverge.com/rss/index.xml"
-    categories: ["technology", "sports_entertainment"]
+    categories: ["technology", "sports_entertainment", "world_events"]
     language: "en"
     source_type: "rss"
     reliability: "B"
@@ -45,7 +45,7 @@ sources:
 
   - name: "Wired"
     url: "https://www.wired.com/feed/rss"
-    categories: ["technology", "science"]
+    categories: ["technology", "science", "world_events"]
     language: "en"
     source_type: "rss"
     reliability: "B"
@@ -118,7 +118,7 @@ sources:
 
   - name: "ge (Esportes)"
     url: "https://ge.globo.com/rss/ge/"
-    categories: ["sports_entertainment"]
+    categories: ["sports_entertainment", "world_events"]
     language: "pt-BR"
     source_type: "rss"
     reliability: "B"

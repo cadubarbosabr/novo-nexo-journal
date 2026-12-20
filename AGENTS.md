@@ -16,7 +16,7 @@ Este projeto implementa o **NOVO NEXO**, um jornal digital local em Python com i
    - Diagramação de jornal broadsheet em **folha dupla** com dobra central, virada lateral 3D, som procedural de virada de página (com botão de mudo) e modo contínuo/impressão.
    - **100% offline:** CSS e JS embutidos no próprio arquivo HTML, sem fontes externas, sem CDN e sem JS remoto.
    - **Sem página "Expediente e Fontes Consultadas"** (as fontes já aparecem clicáveis em cada matéria).
-   - **Identidade cromática por caderno** (Tecnologia: azul-petróleo, Ciência: verde-esmeralda, Mercados: âmbar/bronze, Energia: terracota, Saúde: verde-petróleo, Esportes/Entretenimento: carmim, Religião Católica: púrpura, Radar de Descobertas: azul-ardósia).
+   - **Identidade cromática por caderno** (Tecnologia: azul-petróleo, Ciência: verde-esmeralda, Mercados: âmbar/bronze, Energia: terracota, Saúde: verde-petróleo, Esportes/Entretenimento: carmim, Festas, shows, eventos esportivos, feiras e eventos culturais: magenta editorial, Religião Católica: púrpura, Radar de Descobertas: azul-ardósia).
 
 ---
 
@@ -24,7 +24,7 @@ Este projeto implementa o **NOVO NEXO**, um jornal digital local em Python com i
 - `main.py` — ponto de entrada da CLI.
 - `config/`:
   - `settings.yaml` — modo `local` (`use_external_apis: false`), prefixo `NOVO_NEXO`, pesos de score.
-  - `categories.yaml` — 8 categorias editoriais configuráveis.
+  - `categories.yaml` — 9 categorias editoriais configuráveis (incluindo `world_events`: Festas, shows, eventos esportivos, feiras e eventos culturais).
   - `sources.yaml` — 14 feeds RSS/Atom verificados ao vivo + 1 desabilitado (`IEEE Spectrum`).
   - `political_filter.yaml` — termos e padrões determinísticos de exclusão política.
 - `radar/`:

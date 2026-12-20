@@ -15,6 +15,7 @@ export const CATEGORY_ORDER = [
   'energy',
   'health',
   'sports_entertainment',
+  'world_events',
   'catholic',
 ];
 
@@ -64,6 +65,13 @@ export const CATEGORY_META = {
     light: { accent: '#a6232b', bg: 'rgba(166, 35, 43, 0.08)', border: 'rgba(166, 35, 43, 0.28)' },
     dark: { accent: '#ee7b82', bg: 'rgba(238, 123, 130, 0.12)', border: 'rgba(238, 123, 130, 0.30)' },
     soft: { accent: '#99252c', bg: '#f8ecec', border: '#e6c5c7' },
+  },
+  world_events: {
+    label: 'Festas, shows, eventos esportivos, feiras e eventos culturais',
+    short: 'Eventos',
+    light: { accent: '#9a2658', bg: 'rgba(154, 38, 88, 0.08)', border: 'rgba(154, 38, 88, 0.28)' },
+    dark: { accent: '#e07aa6', bg: 'rgba(224, 122, 166, 0.12)', border: 'rgba(224, 122, 166, 0.30)' },
+    soft: { accent: '#8c2652', bg: '#f7ecf1', border: '#e3c3d1' },
   },
   catholic: {
     label: 'Religião Católica',
