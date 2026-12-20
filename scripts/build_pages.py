@@ -58,16 +58,37 @@ def build_pages(
     latest_html: str | None = None
     latest_json_path: Path | None = None
 
-    for idx, json_path in enumerate(json_files):
+    loaded_editions: list[tuple[Path, str, Edition]] = []
+    for json_path in json_files:
         raw_text = json_path.read_text(encoding="utf-8")
         edition = Edition.model_validate_json(raw_text)
-        if idx == 0 and live_quotes:
-            edition.market_quotes = live_quotes
-        html = html_gen.render_html(edition, config.categories)
-
         date_slug = json_path.stem
         if date_slug == "latest_edition":
             date_slug = edition.created_at.strftime("%Y-%m-%d")
+        loaded_editions.append((json_path, date_slug, edition))
+
+    # Lista embutida para navegação instantânea e 100% offline entre edições anteriores.
+    archive_meta = [
+        {
+            "date": date_slug,
+            "label": (
+                f"{date_slug[8:10]}/{date_slug[5:7]}/{date_slug[0:4]}"
+                if len(date_slug) == 10 and date_slug[4] == "-" and date_slug[7] == "-"
+                else date_slug
+            ),
+            "stories_count": len(ed.stories),
+        }
+        for _, date_slug, ed in loaded_editions
+    ]
+
+    for idx, (json_path, date_slug, edition) in enumerate(loaded_editions):
+        if idx == 0 and live_quotes:
+            edition.market_quotes = live_quotes
+        meta = dict(edition.metadata or {})
+        meta["archive"] = archive_meta
+        meta["archive_current"] = date_slug
+        edition.metadata = meta
+        html = html_gen.render_html(edition, config.categories)
 
         out_html_path = site_dir / "editions" / f"{date_slug}.html"
         out_html_path.write_text(html, encoding="utf-8")

@@ -355,27 +355,54 @@ export default function AtlasBroadsheet({
             })()}
           </nav>
 
-          {/* Busca inline (apenas desktop) */}
-          <div className="hidden md:block relative w-full lg:w-64 shrink-0">
-            <Search className="w-3.5 h-3.5 text-[#756e62] absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-            <input
-              type="search"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Buscar na edição..."
-              aria-label="Buscar matérias nesta edição"
-              className="w-full bg-[#faf6ee] border border-[#c8bfad] pl-8 pr-8 py-1.5 text-xs font-editorial-sans text-[#141413] placeholder:text-[#847c6e] focus:outline-none focus:border-[#141413]"
-            />
-            {query && (
-              <button
-                type="button"
-                onClick={() => setQuery('')}
-                aria-label="Limpar busca"
-                className="absolute right-2 top-1/2 -translate-y-1/2 text-[#756e62] hover:text-[#141413] cursor-pointer"
-              >
-                <X className="w-3.5 h-3.5" />
-              </button>
+          {/* Seletor de edições anteriores + Busca inline */}
+          <div className="flex items-center gap-2 shrink-0 w-full lg:w-auto">
+            {Array.isArray(edition.metadata?.archive) && edition.metadata.archive.length > 0 && (
+              <label className="relative inline-flex items-center shrink-0">
+                <span className="sr-only">Edições anteriores</span>
+                <select
+                  aria-label="Selecionar edição anterior"
+                  value={edition.metadata.archive_current || edition.metadata.archive[0].date}
+                  onChange={(e) => {
+                    const selected = e.target.value;
+                    if (!selected) return;
+                    const inEditionsDir = window.location.pathname.includes('/editions/');
+                    window.location.href = inEditionsDir
+                      ? `./${selected}.html`
+                      : `./editions/${selected}.html`;
+                  }}
+                  className="bg-[#faf6ee] border border-[#c8bfad] px-2.5 py-1.5 min-h-[36px] text-[11px] font-editorial-sans font-semibold text-[#141413] focus:outline-none focus:border-[#141413] cursor-pointer"
+                >
+                  {edition.metadata.archive.map((item, i) => (
+                    <option key={item.date} value={item.date}>
+                      {i === 0 ? `Hoje · ${item.label}` : item.label} ({item.stories_count})
+                    </option>
+                  ))}
+                </select>
+              </label>
             )}
+
+            <div className="hidden md:block relative flex-1 lg:w-56 shrink-0">
+              <Search className="w-3.5 h-3.5 text-[#756e62] absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+              <input
+                type="search"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Buscar na edição..."
+                aria-label="Buscar matérias nesta edição"
+                className="w-full bg-[#faf6ee] border border-[#c8bfad] pl-8 pr-8 py-1.5 min-h-[36px] text-xs font-editorial-sans text-[#141413] placeholder:text-[#847c6e] focus:outline-none focus:border-[#141413]"
+              />
+              {query && (
+                <button
+                  type="button"
+                  onClick={() => setQuery('')}
+                  aria-label="Limpar busca"
+                  className="absolute right-2 top-1/2 -translate-y-1/2 text-[#756e62] hover:text-[#141413] cursor-pointer"
+                >
+                  <X className="w-3.5 h-3.5" />
+                </button>
+              )}
+            </div>
           </div>
         </div>
       </header>
