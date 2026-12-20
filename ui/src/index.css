@@ -24,6 +24,9 @@ body {
   margin: 0;
   padding: 0;
   background-color: #f5f0e6;
+  background-image:
+    radial-gradient(ellipse 120% 70% at 50% 0%, #fcf9f3 0%, #f5f0e6 55%, #eae1cf 100%);
+  background-attachment: fixed;
   color: #141413;
   overflow-x: clip;
 }
@@ -54,13 +57,15 @@ body {
   font-weight: 700;
 }
 
-/* Textura sutil offline de papel (zero requisições externas) */
+/* Textura sutil offline de papel + gradiente suave no tom pergaminho (zero requisições externas) */
 .paper-grain {
+  background-color: #f5f0e6;
   background-image:
     radial-gradient(rgba(20, 20, 19, 0.028) 1px, transparent 0),
-    radial-gradient(rgba(20, 20, 19, 0.018) 1px, transparent 0);
-  background-size: 26px 26px;
-  background-position: 0 0, 13px 13px;
+    radial-gradient(rgba(20, 20, 19, 0.018) 1px, transparent 0),
+    radial-gradient(ellipse 120% 65% at 50% 0%, rgba(252, 249, 243, 0.9) 0%, rgba(245, 240, 230, 0.5) 55%, rgba(232, 222, 201, 0.85) 100%);
+  background-size: 26px 26px, 26px 26px, 100% 100%;
+  background-position: 0 0, 13px 13px, center top;
 }
 
 /* Padrão global retrô P&B / escala de cinza para todas as imagens de matérias (revela cor no hover) */
