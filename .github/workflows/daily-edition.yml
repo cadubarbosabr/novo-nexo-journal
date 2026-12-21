@@ -111,11 +111,18 @@ jobs:
           remote_root = "/public_html"
 
           def connect():
-              ftp = ftplib.FTP()
-              ftp.connect(host, 21, timeout=20)
-              ftp.login(user, passwd)
-              ftp.set_pasv(True)
-              return ftp
+              for attempt in range(4):
+                  try:
+                      ftp = ftplib.FTP()
+                      ftp.connect(host, 21, timeout=30)
+                      ftp.login(user, passwd)
+                      ftp.set_pasv(True)
+                      return ftp
+                  except Exception as exc:
+                      print(f"Conexão FTP tentativa {attempt + 1}/4 falhou: {exc}")
+                      if attempt == 3:
+                          raise
+                      time.sleep(3 * (attempt + 1))
 
           def ensure_dir(ftp, path):
               parts = [p for p in path.split("/") if p]
