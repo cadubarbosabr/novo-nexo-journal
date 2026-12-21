@@ -2,8 +2,10 @@ name: Edição Diária Novo Nexo (Hostinger)
 
 on:
   schedule:
-    # Roda todo dia às 05:45 BRT (08:45 UTC)
-    - cron: "45 8 * * *"
+    # Primário: todo dia às 05:43 BRT (08:43 UTC), fora da fila de :45
+    - cron: "43 8 * * *"
+    # Backup: todo dia às 07:19 BRT (10:19 UTC) caso o GitHub atrase/pule o primário
+    - cron: "19 10 * * *"
   workflow_dispatch:
     inputs:
       period:
@@ -88,6 +90,7 @@ jobs:
           else
             TODAY=$(date +%Y-%m-%d)
             git commit -m "edition: publica edição ${TODAY} [skip ci]"
+            git pull --rebase origin main
             git push origin main
           fi
 
