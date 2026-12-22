@@ -1,0 +1,1418 @@
+{
+  "id": "ed_20261222_153654",
+  "created_at": "2026-12-22T15:37:35.642861Z",
+  "period_start": "2026-12-21T15:36:54.170428Z",
+  "period_end": "2026-12-22T15:36:54.170428Z",
+  "timezone": "America/Sao_Paulo",
+  "stories": [
+    {
+      "id": "252ef23196fcf568",
+      "headline": "Atlético-MG encerra 2026 com 35 baixas médicas; Victor Hugo lidera idas ao DM",
+      "subtitle": "Everson termina o ano sem taças pela primeira vez no Atlético O elenco do Atlético-MG terminou 2026 com uma lesão a menos do que registrou em 2025.",
+      "body": "Foram 35 baixas médicas na atual temporada, contra 36 no ano passado. O recorde do Galo na série histórica do ge, que monitora as lesões desde 2016, continua sendo em 2018, quando teve 17 baixas, sendo o clube com menos contusões naquele ano. Já a temporada com mais ocorrências foi a primeira, em 2016, quando atingiu a marca de 56 casos.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-22T14:50:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/22/atletico-mg-encerra-2026-com-35-baixas-medicas-victor-hugo-lidera-idas-ao-dm.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-22T14:50:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 82.2,
+      "image_url": "https://s2-ge.glbimg.com/gZHJmajZ2U0kwytv6Qe4iryl3Jw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/R/N7larcSWuYxuu6rkOkuw/agif26101116440782.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "897a805349d919d3",
+      "headline": "Time da Série A com mais lesões, Corinthians tem Memphis como o jogador que mais vezes foi ao DM",
+      "subtitle": "Torcedor do Corinthians com síndrome rara conhece jogadores e o técnico Seedorf no CT O Corinthians conviveu com o departamento médico cheio nesta temporada.",
+      "body": "Time da Série A com mais lesões em 2026, com 49 casos, o Timão viu o seu número de problemas médicos aumentar pelo segundo ano seguido. Em 2024, o clube teve o seu recorde positivo na série histórica do ge (que monitora as lesões desde 2016), com 31 baixas - mesmo número de 2021. As lesões aumentaram para 43 em 2025 e, nesta temporada, para 49. Um aumento de 14% em 2026. O ano em que o clube teve mais problemas no período foi em 2022, com 64 lesões.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-22T14:50:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/22/time-da-serie-a-com-mais-lesoes-corinthians-tem-memphis-como-o-jogador-que-mais-vezes-foi-ao-dm.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-22T14:50:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 82.2,
+      "image_url": "https://s2-ge.glbimg.com/xAsZzyBtbq-864F8OhLfubkPfj0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/v/FaFeFBTiKt4ACEwfDQRw/rib3756.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0afa5899a2d6c3e0",
+      "headline": "Fluminense reduz número de lesões em 27% em 2026; Cano e Nonato lideram idas ao DM",
+      "subtitle": "Presidente diz que Fluminense não deve investir forte, mas não vai desmanchar o time O Fluminense diminuiu consideravelmente em 2026 o seu número de lesões em comparação com o ano passado.",
+      "body": "Foram 44 em 2025 e 32 na atual temporada, uma queda de 27% nos casos médicos. O recorde positivo do Tricolor na série histórica do ge, que monitora as lesões desde 2016, continua sendo em 2023, quando teve 25 baixas. Já a temporada com mais ocorrências foi em 2024, quando teve 54 casos. Veja abaixo: + Veja o ranking dos clubes da Série A com mais baixas médicas em 2026 Cano e Nonato foram os jogadores que mais passaram pelo departamento médico, com três contusões cada.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-22T14:50:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/22/fluminense-reduz-numero-de-lesoes-em-27percent-em-2026-cano-e-nonato-lideram-idas-ao-dm.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-22T14:50:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 82.2,
+      "image_url": "https://s2-ge.glbimg.com/CpvTgPFhAyo0fPBZ1gfPUAWOCgc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/1/rKlxxnQi6brUInLNeVsg/agif2608112100374.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e558b26c2d177f09",
+      "headline": "Bahia é o time da Série A com menos lesões em 2026; Caio Alexandre vira desfalque frequente",
+      "subtitle": "Bahia vai realizar nova pré-temporada na Inglaterra O Bahia encerrou o ano com vaga direta para a fase de grupos da Libertadores e disputará a competição pela terceira vez consecutiva.",
+      "body": "Fora de campo, o clube também se destacou por conta do trabalho realizado pelo departamento médico. O Tricolor foi o time da Série A com menos lesões em 2026: 21 casos. Ao todo, 15 jogadores diferentes ficaram em tratamento de alguma contusão.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-22T14:50:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/22/bahia-e-o-time-da-serie-a-com-menos-lesoes-em-2026-caio-alexandre-vira-desfalque-frequente.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-22T14:50:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.7,
+      "image_url": "https://s2-ge.glbimg.com/heAGwCQUrU-QI6_h0FQd0Un7JFk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/F/Zy6523TeSIveCE10iO0Q/destaques-individuais-no-dm-do-bahia.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a4520b48ee656f48",
+      "headline": "Bragantino reduz pela metade número de lesões de coxa em 2026 e tem melhor ano no DM",
+      "subtitle": "",
+      "body": "Bragantino renova contrato do técnico Vagner Mancini Depois de três temporadas de relativa estabilidade no número de lesões divulgadas pelo clube, o Bragantino registrou uma queda de 25% em 2026. Foram 33 casos em 59 partidas, uma lesão a cada 1,8 jogo, em média. É o menor número desde que o time voltou à Série A, em 2020. Em 2025, haviam sido 44 casos, uma lesão a cada 1,3 jogo. O Bragantino está na elite desde 2020.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-22T14:50:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/22/bragantino-reduz-pela-metade-numero-de-lesoes-de-coxa-em-2026-e-tem-melhor-ano-no-dm.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-22T14:50:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.7,
+      "image_url": "https://s2-ge.glbimg.com/kPeKveBZq6ZxIRgykKIGZ-10qVk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/g/YSNzJxREACPrPYlZRzEA/afp-20260820-c6376gp-v1-highres-fblsudamericanamineirobragantino.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "1b74f1fc3ce16547",
+      "headline": "Leão XIV unifica a Pontifícia Academia das Ciências e a das Ciências Sociais",
+      "subtitle": "",
+      "body": "Foram publicados hoje, 22 de dezembro, os novos Estatutos das duas Academias, aprovados por Leão XIV e acompanhados de um quirógrafo, no qual o Papa determina que sejam reunidas na nova “Pontifícia Academia das Ciências e das Ciências Sociais”, estruturada em duas seções: Ciências e Ciências Sociais. Está prevista uma única Chancelaria e Secretaria, mas cada seção terá seu próprio presidente, a fim de valorizar sua identidade científica e o patrimônio de suas tradições. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-22T12:01:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-unifica-a-pontificia-academia-das-ciencias-vaticano.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-22T12:01:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.2,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/novembre/19/shutterstock_126690455.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8700db56a2a177e4",
+      "headline": "Universidade Gregoriana, pe. Spadaro criará uma cátedra dedicada ao Papa Francisco",
+      "subtitle": "A iniciativa surge de um pedido do pe.",
+      "body": "Geral à Pontifícia Universidade Gregoriana, que aceitou a incumbência e iniciou os trabalhos preliminares. \"Trabalharei com as autoridades da Universidade para estabelecer esta nova instituição. A tarefa é lançar as bases para uma iniciativa duradoura, capaz de impactar a realidade da Igreja e do mundo\", escreve o pe. Spadaro, que diz abraçar \"esta missão com espírito de obediência e com grande afeto por Francisco\". Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-22T10:27:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/padre-spadaro-missao-construir-catedra-francisco-gregoriana.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-22T10:27:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.2,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/ottobre/28/Papa-Francesco-Padre-Spadaro-1.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "15c9f8dd6b8698cf",
+      "headline": "No Gemelli, Parolin abençoa a obra do Centro Coração dedicado ao Papa Francisco",
+      "subtitle": "",
+      "body": "Cerimônia de intitulação, nesta manhã de 21 de dezembro, do novo polo especializado do policlínico, financiado pela Fundação Roma, dedicado às doenças cardiovasculares, cuja inauguração está prevista para o início de 2029. É preciso “contribuir para a proteção daquele bem fundamental que é a saúde integral da pessoa, garantida a todos”, ressalta o secretário de Estado do Vaticano. A reitora Beccalli insiste na construção do bem comum, eixo cultural do ano acadêmico da universidade. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-21T16:41:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/gemelli-parolin-abencoa-obra-centro-coracao-dedicado-francisco.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-21T16:41:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 80.4,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/21/img-9431.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "90ea8539fb63a405",
+      "headline": "Em ano de queda, Chapecoense é o quarto time da Série A com mais lesões e bate recorde de cirurgias",
+      "subtitle": "Chapecoense inicia pré-temporada para 2027 Uma temporada para esquecer.",
+      "body": "A Chapecoense perdeu as finais do Campeonato Catarinense e Copa Sul-Sudeste e encerrou o ano de 2026 com a queda para a Série B ao terminar na lanterna do Brasileirão. A alta quantidade de lesões foi um fator preponderante para dificultar ainda mais o desempenho do time nas competições. O Verdão do Oeste conviveu com 43 baixas médicas, quarto maior número entre os times da Série A, e não pôde contar com 29 jogadores diferentes durante a temporada.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-22T14:50:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/22/em-ano-de-queda-chapecoense-e-o-quarto-time-da-serie-a-com-mais-lesoes-e-bate-recorde-de-cirurgias.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-22T14:50:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.2,
+      "image_url": "https://s2-ge.glbimg.com/I2MajkV-0w9Bm9sd14zVJf2TB3Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/I/qe6qE5SgSpPoip8Ljtxw/destaques-dm-lesoes-2026-chapecoense.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3611011f0a60245d",
+      "headline": "Mirassol reduz número de lesões e tem Negueba como principal desfalque: veja o balanço",
+      "subtitle": "",
+      "body": "Aos 25 minutos do segundo tempo, gol de dentro da área de Negueba, do Mirassol, contra o Santos No ano em que disputou a Libertadores pela primeira vez e se manteve na Série A do Brasileiro, o Mirassol registrou 26 lesões na temporada, uma a menos que em 2025. Em 2026, a coxa foi a região do corpo com mais casos, 63% do total. Dez jogadores passaram pelo DM por lesões nessa área. A dupla André Luís e Neto Moura liderou o quesito, com três idas cada.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-22T14:49:51Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/22/mirassol-reduz-numero-de-lesoes-e-tem-negueba-como-principal-desfalque-veja-o-balanco.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-22T14:49:51Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.0,
+      "image_url": "https://s2-ge.glbimg.com/-TMBJm4HfJG40TkQsGszX4S1dtI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/n/CBBloZTH2yLwldWQvfhA/lesoes-por-parte-do-corpo-no-mirassol.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "435a44f0f0c14190",
+      "headline": "NASA concede contratos para expandir o desenvolvimento da base lunar",
+      "subtitle": "",
+      "body": "A NASA concedeu à Voyager Technologies um contrato para entregar a carga útil LID-1 (Lunar Infrastructure Demonstration-1) da NASA desenvolvida pela Northrop Grumman para a região lunar do Pólo Sul como parte da primeira fase do desenvolvimento da Base Lunar. O contrato, incluindo duas opções, está avaliado em aproximadamente US$ 160 milhões para integração, teste e entrega do LID-1 à superfície lunar.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-21T22:06:50Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-21T22:06:50Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.7,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4e0e2cae3cbc96ff",
+      "headline": "Grupo Ibirá compra assessoria da XP com R$ 400 milhões sob custódia",
+      "subtitle": "",
+      "body": "Aquisição da Safe Investimentos pela Leblon Partners amplia presença do grupo no Sul; escritório mira R$ 1 bilhão sob custódia em 2027 The post Grupo Ibirá compra assessoria da XP com R$ 400 milhões sob custódia appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-22T14:39:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/advisor/grupo-ibira-compra-assessoria-da-xp-com-r-400-milhoes-sob-custodia",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-22T14:39:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/pexels-freestockpro-10925674_34a4dc.jpg?fit=300%2C200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e81b319fbd71ad6c",
+      "headline": "SpaceX Super Heavy Booster dirige-se para plataforma de lançamento",
+      "subtitle": "O Super Heavy Booster 24 da SpaceX é visto durante o transporte para o Complexo de Lançamento 39A, quinta-feira, 21 de dezembro.",
+      "body": "17 de outubro de 2026, no Centro Espacial Kennedy da NASA, na Flórida. O primeiro booster Super Heavy a chegar à Flórida está sendo transferido para a plataforma para testes de pré-lançamento antes do primeiro lançamento da Starship de Kennedy. A nave estelar da SpaceX apoiará a NASA",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-21T19:56:24Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-21T19:56:24Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg?w=2048",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8f38b67ba346d64d",
+      "headline": "O Natal e a história",
+      "subtitle": "O nascimento de um \"judeu marginalizado\", Deus feito homem que dividiu a história da humanidade em duas.",
+      "body": "Pesquisas sobre a celebração em dezembro. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-22T13:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/natal-historia-jesus-tornielli.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-22T13:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/dicembre/09/039.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ee2f95d9fd701ab2",
+      "headline": "Papa nomeia cardeal Sérgio da Rocha arcebispo metropolitano de São Paulo",
+      "subtitle": "Leão XIV nomeou o cardeal Sérgio da Rocha, até então arcebispo de São Salvador da Bahia e primaz do Brasil, como novo arcebispo metropolitano de São Paulo.",
+      "body": "O purpurado sucede ao cardeal Odilo Pedro Scherer, que se torna arcebispo emérito após mais de 19 anos à frente da arquidiocese. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-22T11:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-nomeia-cardeal-sergio-da-rocha-arcebispo-de-sao-paulo-br.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-22T11:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/22/021.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d79f36c27af14414",
+      "headline": "ONU denuncia mortes de civis e ataques a equipes humanitárias na Ucrânia",
+      "subtitle": "Combates nas regiões de Donetsk e Zaporizhzhia provocaram vítimas, danos a residências e infraestruturas essenciais.",
+      "body": "Apagões ainda atingem áreas de sete regiões do país, enquanto aumenta o risco para os trabalhadores humanitários. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-22T08:17:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-onu-denuncia-mortes-civis-ataques-equipes-humanitarias.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-22T08:17:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/21/18/1797875811095.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "782f04703bf5dfa9",
+      "headline": "Blog Curiosity, Sols 5104-5110: Imagens de características sedimentológicas em ‘Valle Grande’",
+      "subtitle": "Escrito por Benjamin Tutolo, professor da Universidade de Calgary. Data de planejamento da Terra: sexta-feira, 12 de dezembro.",
+      "body": "18, 2026 Esta semana, continuámos a nossa subida ao “Valle Grande” na nossa busca contínua pela descoberta da cratera Gale. É inverno em Marte, por isso devemos considerar a quantidade de energia disponível no nosso planeamento. Mesmo assim, nossa equipe",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-21T23:43:48Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-21T23:43:48Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.7,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0ee0b9ed1e4e63a9",
+      "headline": "Earendil lança Pi Roam, um sistema operacional agente de código aberto",
+      "subtitle": "",
+      "body": "Earendil, os fabricantes do equipamento de codificação Pi, levantaram US$ 25 milhões em financiamento inicial e lançaram o Pi Roam, um sistema operacional agente de código aberto.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-21T17:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+          "domain": "techcrunch.com",
+          "quality": "B",
+          "published_at": "2026-12-21T17:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.4,
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4748200ebb1598c6",
+      "headline": "APOD: 2026, 22 de dezembro - Estrelas dançam e cantam com Gaia",
+      "subtitle": "",
+      "body": "APOD Science APOD APOD: 2026 22 de dezembro -… Arquivo APOD de hoje Inscrições Pesquisar Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos! Cada dia é apresentada uma imagem ou fotografia diferente do nosso fascinante universo, juntamente com uma breve explicação escrita por um astrônomo profissional. Estrelas dançam e",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-22T05:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-22T05:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/gaia-frame.png?w=1024&h=512&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e289352c5d670025",
+      "headline": "Exposição ‘Moon Joy’ da NASA compartilha Artemis II com viajantes de Orlando",
+      "subtitle": "",
+      "body": "Os visitantes do Aeroporto Internacional de Orlando, na Flórida, podem vivenciar a Lua através dos olhos dos astronautas do Artemis II em “Moon Joy”, uma nova exposição fotográfica da NASA com imagens selecionadas pela tripulação e acompanhadas de suas reflexões pessoais. Os astronautas da NASA Reid Wiseman, Victor Glover e Christina Koch, juntamente com o astronauta da CSA (Agência Espacial Canadense)",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-21T21:27:20Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-21T21:27:20Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg?w=1024",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0d17204d9d36f580",
+      "headline": "NASA antecipa o controle da missão da base lunar",
+      "subtitle": "",
+      "body": "Os líderes da NASA e o diretor de vôo da Apollo, Gene Kranz, se reuniram no Johnson Space Center para compartilhar a visão da agência para o Controle da Missão da Base Lunar.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-21T21:05:16Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-21T21:05:16Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://www.youtube.com/embed/CkgYbtpew7E",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c60bdf5ba628c6cd",
+      "headline": "Imagens finais de Marte da NASA Odyssey mostram paisagem de crateras",
+      "subtitle": "",
+      "body": "Durante 25 anos, a sonda orbital Mars Odyssey da NASA, de 2001, mapeou o gelo, a composição química e os elementos da superfície do Planeta Vermelho, fornecendo dados que os cientistas ainda hoje utilizam quando procuram potenciais locais de aterragem. A missão da Odyssey em Marte chegou ao fim em 7 de dezembro, quando os tanques de propulsão da espaçonave indicaram que ela estava quase esgotada.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-21T16:36:57Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-21T16:36:57Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "12485f38d4891fbb",
+      "headline": "Ataques russos matam mais um músico; violinista seguia para ensaio em Zaporizhzhia",
+      "subtitle": "Anatolii Revutskyi, de 32 anos, integrava a Orquestra Filarmônica da região de Zaporizhzhia.",
+      "body": "Sua morte se soma à de outros artistas ucranianos, entre eles o contrabaixista Oleksandr Melnyk, morto em um ataque à Ópera de Kyiv no início de dezembro. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-22T14:53:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-ataque-russo-zaporizhzhia-mata-violinista.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-22T14:53:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2023/01/22/15/1674398041117.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "89846472f14ff154",
+      "headline": "Imagens 3D de Leão XIV em telões em Roma e Milão",
+      "subtitle": "",
+      "body": "De 23 de dezembro a 2 de janeiro, graças à colaboração entre o Dicastério para a Comunicação e a plataforma Selfiestreet, fotografias oficiais do Papa serão exibidas com efeito 3D em diversos telões em Roma e Milão. A programação começa na quarta-feira, 23 de dezembro, na Piazza del Gesù, em Roma. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-22T14:31:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/leao-xiv-dicasterio-comunicacao-imagens-roma-milao.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-22T14:31:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/10/28/2026-10-28-udienza-generale/1793180716508.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c20b9287d9a73910",
+      "headline": "NASA aprendeu a pilotar naves espaciais por décadas com um único tanque de combustível",
+      "subtitle": "",
+      "body": "A LRO praticamente eliminou a necessidade de disparar os seus propulsores para realizar uma manobra crítica que anteriormente representava a maior parte do consumo de combustível da nave espacial.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-21T20:28:21Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-21T20:28:21Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "90ce4882ad20b36a",
+      "headline": "Atlético-MG negocia empréstimo de Júnior Santos ao Juventude",
+      "subtitle": "Atlético fecha a contratação de um novo diretor de futebol Júnior Santos deve ter novo destino em 2027.",
+      "body": "O jogador do Atlético-MG tem negociação em andamento com o Juventude. O clube gaúcho sinalizou interesse em contar com o atacante por empréstimo. Mais notícias do Atlético Mais notícias do Juventude O Juventude conseguiu o acesso da Série B para a Série A do Campeonato Brasileiro de 2027. As conversas são para um período de empréstimo válido por um ano. Júnior Santos, de 32 anos, estava cedido ao Botafogo desde março passado. Fez 30 jogos (14 como titular) e marcou dois gols.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-22T14:52:06Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/22/atletico-mg-negocia-emprestimo-de-junior-santos-ao-juventude.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-22T14:52:06Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.5,
+      "image_url": "https://s2-ge.glbimg.com/wuCCLH_eB4yx8cfBGgifWOuADd4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/P/2Z4gxORLGfCWxNReHsXw/55108361419-d1c3713760-o.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "382faabd6331c802",
+      "headline": "Fotos de micróbios: o que desenhos animados me ensinaram sobre a comunicação da ciência",
+      "subtitle": "",
+      "body": "Marta Tufet usou décadas de experiência em saúde global para fazer ilustrações que se tornaram um sucesso viral.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": null,
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03477-2",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": null
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada. Data de publicação não fornecida pela fonte.",
+      "editorial_score": 76.2,
+      "image_url": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03477-2/d41586-026-03477-2_54049752.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f1d9f706d3b95ec3",
+      "headline": "Realme 17 Ultra: celular gamer com tela de 185 Hz já pode ser vendido no Brasil",
+      "subtitle": "Smartphone terá suporte nativo a 185 fps em Mobile Legends e pode chegar ao mercado brasileiro em uma data próxima à de sua estreia global.",
+      "body": "Realme 17 Ultra: celular gamer com tela de 185 Hz já pode ser vendido no Brasil",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-22T15:35:49Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/realme-17-ultra-celular-gamer-com-tela-de-185-hz-ja-pode-ser-vendido-no-brasil",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-22T15:35:49Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.7,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/12/1797488797193958c93d83ba246dabb7c6b9e30d42489-1060x596.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0c38657cd707a27a",
+      "headline": "Da vacina da Covid à luta contra o câncer: o BDR que disparou quase 760% em 2026",
+      "subtitle": "",
+      "body": "Enquanto Nvidia e Microsoft acumulam perdas, outros papéis ligados à inteligência artificial sobem mais de 160% na Bolsa brasileira; veja quanto renderam R$ 1 mil em 17 BDRs The post Da vacina da Covid à luta contra o câncer: o BDR que disparou quase 760% em 2026 appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-22T15:10:14Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/bdrs-maiores-altas-2026-moderna-nvidia",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-22T15:10:14Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Cientista-pesquisa-mRNA-no-laboratorio.jpg?fit=300%2C169&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "eb70192bc521e6ae",
+      "headline": "Milho: Brasil pode colher 147 milhões de toneladas, acima da projeção dos EUA",
+      "subtitle": "",
+      "body": "Itaú BBA aponta condições favoráveis ao desenvolvimento das lavouras, mas alerta para o risco de chuvas irregulares entre março e abril de 2027 The post Milho: Brasil pode colher 147 milhões de toneladas, acima da projeção dos EUA appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-22T14:44:06Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/safra-milho-brasil-2026-27-projecao-itau-bba",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-22T14:44:06Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Milho-dourado-entre-sol-e-chuva.jpg?fit=300%2C169&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a740b9cc33fda679",
+      "headline": "Ibovespa Hoje Ao Vivo: Bolsa cai mais de 1% e ronda os 165 mil pontos",
+      "subtitle": "",
+      "body": "Bolsas dos EUA operam de forma mista com preocupações sobre IA The post Ibovespa Hoje Ao Vivo: Bolsa cai mais de 1% e ronda os 165 mil pontos appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-22T14:35:05Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-22T14:35:05Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/08/Ibovespa-ao-vivo-36.jpg?fit=300%2C200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "fdc6286980df2bbf",
+      "headline": "As histórias mais populares do MIT Technology Review de 2026",
+      "subtitle": "Como uma redação que cobre tecnologia emergente, estivemos incansavelmente ocupados em 2026.",
+      "body": "Publicamos edições de revistas sobre inovação, crime, natureza, engenharia, crianças e ideias impossíveis. Organizamos 13 conversas virtuais exclusivas com repórteres e editores em nossa série exclusiva para assinantes, Roundtables, e organizamos dois eventos no campus do MIT. Antes de mergulharmos no que quer que 2027 possa trazer,…",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-22T10:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026",
+          "domain": "technologyreview.com",
+          "quality": "B",
+          "published_at": "2026-12-22T10:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.5,
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_MostRead.jpg?resize=1200,600",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a4b16e17dbd4c5ca",
+      "headline": "Xbox sofre nova pane que bloqueia acesso aos jogos",
+      "subtitle": "Instabilidade afeta login e desconecta contas.",
+      "body": "É a segunda grande interrupção dos serviços da plataforma em 2026. Xbox sofre nova pane que bloqueia acesso aos jogos",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-22T13:40:07Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/xbox-enfrenta-nova-pane-e-bloqueia-acesso-aos-jogos",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-22T13:40:07Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.5,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2022/04/xbox-s_capa-1_tb-1060x596.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "625214f2e8615bb6",
+      "headline": "Como a IA ajuda a revisar textos e editar imagens no dia a dia",
+      "subtitle": "Ferramentas online permitem corrigir documentos, analisar conteúdos e remover fundos de imagens, agilizando tarefas de trabalho e estudo.",
+      "body": "Como a IA ajuda a revisar textos e editar imagens no dia a dia",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-22T11:55:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/publieditoriais/como-a-ia-ajuda-a-revisar-textos-e-editar-imagens-no-dia-a-dia",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-22T11:55:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.5,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/12/image-20.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "59c722eac8e2fb06",
+      "headline": "Anatel bloqueia empresa após 32 mil ligações em um dia",
+      "subtitle": "Presidente da Anatel rejeitou recurso de uma administradora de consórcios que teve 98,6% das ligações classificadas como curtas.",
+      "body": "Anatel bloqueia empresa após 32 mil ligações em um dia",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-21T19:41:39Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/anatel-bloqueia-empresa-apos-32-mil-chamadas-abusivas-em-um-dia",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-21T19:41:39Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.9,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2024/05/capa-ligacoes-abusivas-2_tb-1060x596.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "04413ca425a08927",
+      "headline": "Por que os biólogos percebem que a IA está se preparando para o futuro",
+      "subtitle": "Esta história apareceu originalmente em The Algorithm, nosso boletim informativo semanal sobre IA.",
+      "body": "Para receber histórias como essa em sua caixa de entrada primeiro, inscreva-se aqui. Na quinta-feira passada, a Anthropic divulgou mais de 250 conjecturas científicas: hipóteses não comprovadas: sobre tudo, desde genes de tubarão até doenças autoimunes. Ele os gerou instruindo Claude a examinar os dados genômicos disponíveis e encontrar coisas que…",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-21T19:26:41Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+          "domain": "technologyreview.com",
+          "quality": "B",
+          "published_at": "2026-12-21T19:26:41Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4cca1cc38d2768cd",
+      "headline": "Slate Auto inicia produção de sua picape EV analógica de baixo custo",
+      "subtitle": "",
+      "body": "A Slate Auto está ziguezagueando onde muitas montadoras já ziguezaguearam, com um simples caminhão elétrico cinza sem pintura que carece dos recursos tecnológicos comuns nos veículos modernos.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-21T21:31:09Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck",
+          "domain": "techcrunch.com",
+          "quality": "B",
+          "published_at": "2026-12-21T21:31:09Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/05/slate-auto-suv.jpg?resize=1200,800",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "6cb6d67527a52fff",
+      "headline": "Gabi Guimarães é eleita a sexta melhor jogadora do mundo em 2026",
+      "subtitle": "Julia Bergmann e Gabi celebram vaga olímpica do Brasil no vôlei feminino A ponteira Gabi Guimarães foi eleita, nesta terça-feira (22), a sexta melhor jogadora de vôlei do mundo.",
+      "body": "A Volleyball World anunciou através das redes sociais a colocação da estrela da seleção brasileira, que ocupa o Top 10 embora tenha passado uma parte do ano lesionada. - A Filha do Deus do Vôlei ataca novamente. Mesmo sem jogar a Liga das Nações (VNL) 2026, Gabi deixou sua marca em mais um ano marcante, brilhando na Liga Italiana com Conegliano.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-22T14:52:47Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/volei/noticia/2026/12/22/gabi-guimaraes-e-eleita-a-sexta-melhor-jogadora-do-mundo-em-2026.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-22T14:52:47Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.5,
+      "image_url": "https://s2-ge.glbimg.com/-aA-xVGbqpz_PygbrCCUn2xFpHE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/b/B5BICQSduj1nATW5yjQA/mg-0242.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "6d9fc4acfa4a2706",
+      "headline": "A casa inteligente em 2026 era só conversa",
+      "subtitle": "Na maioria das manhãs, quando digo “Alexa, faça um café grande para mim”, minha inteligente máquina de café expresso Bosch prepara a bebida estilo americano sem problemas.",
+      "body": "Mas de vez em quando, Alexa responde: “Eu adoraria, mas estou sem armas e sem uma cafeteira”, ou me mostra uma imagem de um moedor de café gerada por IA. Esse é o",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-22T12:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-22T12:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "709918dd30ec60c0",
+      "headline": "Tarcísio anuncia bombeamento entre rios Tietê e Pinheiros para conter enchentes",
+      "subtitle": "",
+      "body": "Projeto prevê instalação de equipamentos em barragem na zona oeste de São Paulo para reduzir alagamentos na marginal Tietê The post Tarcísio anuncia bombeamento entre rios Tietê e Pinheiros para conter enchentes appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-22T14:50:17Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/tarcisio-anuncia-bombeamento-entre-rios-tiete-e-pinheiros-para-conter-enchentes",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-22T14:50:17Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/17978791256b29755530d6a_1797879125_16x9_xl.jpg?fit=300%2C169&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d2dce37ad0dc8c32",
+      "headline": "Julgamento da morte de Maradona termina com pedidos de até 16 anos de prisão",
+      "subtitle": "",
+      "body": "Craque argentino faleceu aos 60 anos em decorrência de uma insuficiência cardíaca The post Julgamento da morte de Maradona termina com pedidos de até 16 anos de prisão appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-22T14:41:59Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/julgamento-da-morte-de-maradona-termina-com-pedidos-de-ate-16-anos-de-prisao",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-22T14:41:59Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/07/Maradona.jpg?fit=300%2C208&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "963899683571155e",
+      "headline": "Justiça manda demolir muro que bloqueia acesso a praia de Maracaípe, em Pernambuco",
+      "subtitle": "",
+      "body": "Decisão estabelece prazo de 15 dias para retirada da estrutura e determina a recuperação da área ambiental afetada em Ipojuca The post Justiça manda demolir muro que bloqueia acesso a praia de Maracaípe, em Pernambuco appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-22T14:34:48Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/justica-manda-demolir-muro-que-bloqueia-acesso-a-praia-de-maracaipe-em-pernambuco",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-22T14:34:48Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/17793115926a0e23e84e75b_1779311592_3x2_lg.jpg?fit=300%2C200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "82f8f5fca4dfa8cc",
+      "headline": "Amostras de asteróides sugerem que metade do mercúrio da Terra veio do sistema solar exterior",
+      "subtitle": "A maior parte da rocha que construiu a Terra veio do interior do sistema solar.",
+      "body": "No entanto, materiais vindos de muito mais longe poderiam ter fornecido cerca de metade do mercúrio da Terra, sugerem novas simulações.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-22T14:40:06Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-asteroid-samples-earth-mercury-outer.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-22T14:40:06Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-the-outer-solar-sy.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "headlines": [
+    {
+      "id": "252ef23196fcf568",
+      "headline": "Atlético-MG encerra 2026 com 35 baixas médicas; Victor Hugo lidera idas ao DM",
+      "subtitle": "Everson termina o ano sem taças pela primeira vez no Atlético O elenco do Atlético-MG terminou 2026 com uma lesão a menos do que registrou em 2025.",
+      "body": "Foram 35 baixas médicas na atual temporada, contra 36 no ano passado. O recorde do Galo na série histórica do ge, que monitora as lesões desde 2016, continua sendo em 2018, quando teve 17 baixas, sendo o clube com menos contusões naquele ano. Já a temporada com mais ocorrências foi a primeira, em 2016, quando atingiu a marca de 56 casos.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-22T14:50:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/22/atletico-mg-encerra-2026-com-35-baixas-medicas-victor-hugo-lidera-idas-ao-dm.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-22T14:50:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 82.2,
+      "image_url": "https://s2-ge.glbimg.com/gZHJmajZ2U0kwytv6Qe4iryl3Jw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/R/N7larcSWuYxuu6rkOkuw/agif26101116440782.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "897a805349d919d3",
+      "headline": "Time da Série A com mais lesões, Corinthians tem Memphis como o jogador que mais vezes foi ao DM",
+      "subtitle": "Torcedor do Corinthians com síndrome rara conhece jogadores e o técnico Seedorf no CT O Corinthians conviveu com o departamento médico cheio nesta temporada.",
+      "body": "Time da Série A com mais lesões em 2026, com 49 casos, o Timão viu o seu número de problemas médicos aumentar pelo segundo ano seguido. Em 2024, o clube teve o seu recorde positivo na série histórica do ge (que monitora as lesões desde 2016), com 31 baixas - mesmo número de 2021. As lesões aumentaram para 43 em 2025 e, nesta temporada, para 49. Um aumento de 14% em 2026. O ano em que o clube teve mais problemas no período foi em 2022, com 64 lesões.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-22T14:50:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/22/time-da-serie-a-com-mais-lesoes-corinthians-tem-memphis-como-o-jogador-que-mais-vezes-foi-ao-dm.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-22T14:50:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 82.2,
+      "image_url": "https://s2-ge.glbimg.com/xAsZzyBtbq-864F8OhLfubkPfj0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/v/FaFeFBTiKt4ACEwfDQRw/rib3756.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0afa5899a2d6c3e0",
+      "headline": "Fluminense reduz número de lesões em 27% em 2026; Cano e Nonato lideram idas ao DM",
+      "subtitle": "Presidente diz que Fluminense não deve investir forte, mas não vai desmanchar o time O Fluminense diminuiu consideravelmente em 2026 o seu número de lesões em comparação com o ano passado.",
+      "body": "Foram 44 em 2025 e 32 na atual temporada, uma queda de 27% nos casos médicos. O recorde positivo do Tricolor na série histórica do ge, que monitora as lesões desde 2016, continua sendo em 2023, quando teve 25 baixas. Já a temporada com mais ocorrências foi em 2024, quando teve 54 casos. Veja abaixo: + Veja o ranking dos clubes da Série A com mais baixas médicas em 2026 Cano e Nonato foram os jogadores que mais passaram pelo departamento médico, com três contusões cada.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-22T14:50:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/22/fluminense-reduz-numero-de-lesoes-em-27percent-em-2026-cano-e-nonato-lideram-idas-ao-dm.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-22T14:50:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 82.2,
+      "image_url": "https://s2-ge.glbimg.com/CpvTgPFhAyo0fPBZ1gfPUAWOCgc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/1/rKlxxnQi6brUInLNeVsg/agif2608112100374.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e558b26c2d177f09",
+      "headline": "Bahia é o time da Série A com menos lesões em 2026; Caio Alexandre vira desfalque frequente",
+      "subtitle": "Bahia vai realizar nova pré-temporada na Inglaterra O Bahia encerrou o ano com vaga direta para a fase de grupos da Libertadores e disputará a competição pela terceira vez consecutiva.",
+      "body": "Fora de campo, o clube também se destacou por conta do trabalho realizado pelo departamento médico. O Tricolor foi o time da Série A com menos lesões em 2026: 21 casos. Ao todo, 15 jogadores diferentes ficaram em tratamento de alguma contusão.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-22T14:50:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/22/bahia-e-o-time-da-serie-a-com-menos-lesoes-em-2026-caio-alexandre-vira-desfalque-frequente.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-22T14:50:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.7,
+      "image_url": "https://s2-ge.glbimg.com/heAGwCQUrU-QI6_h0FQd0Un7JFk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/F/Zy6523TeSIveCE10iO0Q/destaques-individuais-no-dm-do-bahia.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a4520b48ee656f48",
+      "headline": "Bragantino reduz pela metade número de lesões de coxa em 2026 e tem melhor ano no DM",
+      "subtitle": "",
+      "body": "Bragantino renova contrato do técnico Vagner Mancini Depois de três temporadas de relativa estabilidade no número de lesões divulgadas pelo clube, o Bragantino registrou uma queda de 25% em 2026. Foram 33 casos em 59 partidas, uma lesão a cada 1,8 jogo, em média. É o menor número desde que o time voltou à Série A, em 2020. Em 2025, haviam sido 44 casos, uma lesão a cada 1,3 jogo. O Bragantino está na elite desde 2020.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-22T14:50:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/22/bragantino-reduz-pela-metade-numero-de-lesoes-de-coxa-em-2026-e-tem-melhor-ano-no-dm.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-22T14:50:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.7,
+      "image_url": "https://s2-ge.glbimg.com/kPeKveBZq6ZxIRgykKIGZ-10qVk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/g/YSNzJxREACPrPYlZRzEA/afp-20260820-c6376gp-v1-highres-fblsudamericanamineirobragantino.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "editorial_summary": "Atlético-MG encerra 2026 com 35 baixas médicas; Victor Hugo lidera idas ao DM (Esportes e entretenimento, score 82,2). Everson termina o ano sem taças pela primeira vez no Atlético O elenco do Atlético-MG terminou 2026 com uma lesão a menos do que registrou em 2025.",
+  "trends": [],
+  "discoveries": [
+    {
+      "title": "NASA concede contratos para expandir o desenvolvimento da base lunar",
+      "summary": "A NASA concedeu à Voyager Technologies um contrato para entregar a carga útil LID-1 (Lunar Infrastructure Demonstration-1) da NASA desenvolvida pela Northrop Grumman para a região lunar do Pólo Sul como parte da primeira fase do desenvolvim",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development"
+    },
+    {
+      "title": "SpaceX Super Heavy Booster dirige-se para plataforma de lançamento",
+      "summary": "17 de outubro de 2026, no Centro Espacial Kennedy da NASA, na Flórida. O primeiro booster Super Heavy a chegar à Flórida está sendo transferido para a plataforma para testes de pré-lançamento antes do primeiro lançamento da Starship de Kenn",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad"
+    },
+    {
+      "title": "Blog Curiosity, Sols 5104-5110: Imagens de características sedimentológicas em ‘Valle Grande’",
+      "summary": "18, 2026 Esta semana, continuámos a nossa subida ao “Valle Grande” na nossa busca contínua pela descoberta da cratera Gale. É inverno em Marte, por isso devemos considerar a quantidade de energia disponível no nosso planeamento. Mesmo assim",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande"
+    },
+    {
+      "title": "APOD: 2026, 22 de dezembro - Estrelas dançam e cantam com Gaia",
+      "summary": "APOD Science APOD APOD: 2026 22 de dezembro -… Arquivo APOD de hoje Inscrições Pesquisar Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos! Cada dia é apresentada uma imagem ou fotografia diferente ",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia"
+    },
+    {
+      "title": "Exposição ‘Moon Joy’ da NASA compartilha Artemis II com viajantes de Orlando",
+      "summary": "Os visitantes do Aeroporto Internacional de Orlando, na Flórida, podem vivenciar a Lua através dos olhos dos astronautas do Artemis II em “Moon Joy”, uma nova exposição fotográfica da NASA com imagens selecionadas pela tripulação e acompanh",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers"
+    }
+  ],
+  "market_quotes": [],
+  "source_audit": [
+    {
+      "source_name": "Nature",
+      "source_type": "rss",
+      "url_or_query": "https://www.nature.com/nature.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ScienceDaily",
+      "source_type": "rss",
+      "url_or_query": "https://www.sciencedaily.com/rss/all.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "source_type": "rss",
+      "url_or_query": "https://www.technologyreview.com/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Ars Technica",
+      "source_type": "rss",
+      "url_or_query": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "The Verge",
+      "source_type": "rss",
+      "url_or_query": "https://www.theverge.com/rss/index.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Wired",
+      "source_type": "rss",
+      "url_or_query": "https://www.wired.com/feed/rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "TechCrunch",
+      "source_type": "rss",
+      "url_or_query": "https://techcrunch.com/feed/",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "NASA Breaking News",
+      "source_type": "rss",
+      "url_or_query": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Phys.org",
+      "source_type": "rss",
+      "url_or_query": "https://phys.org/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Pesquisa FAPESP",
+      "source_type": "rss",
+      "url_or_query": "https://revistapesquisa.fapesp.br/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Tecnoblog",
+      "source_type": "rss",
+      "url_or_query": "https://tecnoblog.net/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "InfoMoney",
+      "source_type": "rss",
+      "url_or_query": "https://www.infomoney.com.br/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Vatican News (Português)",
+      "source_type": "rss",
+      "url_or_query": "https://www.vaticannews.va/pt.rss.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ge (Esportes)",
+      "source_type": "rss",
+      "url_or_query": "https://ge.globo.com/rss/ge/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    }
+  ],
+  "html_path": "/home/runner/work/novo-nexo-journal/novo-nexo-journal/output/NOVO_NEXO_2026-12-22.html",
+  "pdf_path": null,
+  "edition_type": "real",
+  "ai_enabled": false,
+  "metadata": {}
+}
