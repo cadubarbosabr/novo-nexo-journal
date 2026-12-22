@@ -59,6 +59,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Coletar e salvar edição do dia (quando agendado ou manual)
+        id: collect
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
           TODAY=$(date +%Y-%m-%d)
@@ -66,21 +67,24 @@ jobs:
           PERIOD="${{ inputs.period || '24h' }}"
           TARGET="editions/${TODAY}.json"
 
-          if [ -f "$TARGET" ] && [ "$FORCE" != "true" ] && [ "${{ github.event_name }}" = "schedule" ]; then
-            echo "Edição ${TARGET} já existe (possível revisão manual). Mantendo arquivo atual."
+          if [ -f "$TARGET" ] && [ "$FORCE" != "true" ]; then
+            echo "Edição ${TARGET} já existe. Pulando coleta, commit e deploy FTP."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
           mkdir -p editions data output logs
           python main.py generate --period "$PERIOD"
           cp data/latest_edition.json "$TARGET"
+          echo "skip=false" >> "$GITHUB_OUTPUT"
           echo "Edição salva em $TARGET"
 
       - name: Montar site estático (Atlas Broadsheet)
+        if: steps.collect.outputs.skip != 'true'
         run: python scripts/build_pages.py
 
       - name: Salvar histórico em editions/ (evita pausa de 60 dias do cron)
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && steps.collect.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -95,6 +99,7 @@ jobs:
           fi
 
       - name: Publicar na Hostinger via FTP em /public_html/ (novonexo.cadubarbosa.com.br)
+        if: steps.collect.outputs.skip != 'true'
         env:
           FTP_SERVER: ${{ secrets.HOSTINGER_FTP_SERVER }}
           FTP_USER: ${{ secrets.HOSTINGER_FTP_USERNAME }}
