@@ -144,6 +144,78 @@ strict_reject_patterns:
   - "\\b(tribunal|corte suprema|juiz federal|ministério público)\\b.*\\b(decisão|julgamento|processo|ação|investigação|bloqueio)\\b"
   - "\\b(governo|government|regime|estatal)\\b.*\\b(pressão|disputa|conflito|crise|interferência|ataque|crítica|apoio|aprova|rejeita|sanciona)\\b"
 
+  # Radicais e flexões: a lista strict_reject_terms só casa a palavra exata, então
+  # plurais e adjetivos ("embaixadores", "diplomático") precisam ser cobertos aqui.
+  - "\\bembaixad(a|as|or|ora|ores|oras)\\b"
+  - "\\b(diplom[aá]tic[oa]s?|diplomatas?|diplomats?|diplomacy|itamaraty)\\b"
+  - "\\b(prefeit[oa]s|vereador[ea]s|governadoras|senadoras|candidaturas|pol[ií]ticos)\\b"
+  - "\\bcandidat[oa]s\\b(?! (ao|à|aos|às) (oscar|emmy|grammy|pr[eê]mio|t[ií]tulo|sacerd[oó]cio|diaconato|batismo|crisma))"
+  - "(?<!cora[cç][oõ]es )\\bpartidos\\b"
+  - "\\b(crise|tens[aã]o|disputa|incapacidade|instabilidade|press[aã]o|persegui[cç][aã]o|viol[eê]ncia|lideran[cç]a) pol[ií]tica\\b"
+  - "\\b(governors?|mayors?|senators?|congress(man|woman|men|women)|attorneys? general|prime ministers|voters?)\\b"
+
+  # Autoridades citadas pelo nome (revisar a lista quando mudarem os cargos).
+  # As exceções evitam homônimos: São Tarcísio, cardeal Tarcisio Bertone, Bia Haddad Maia.
+  - "(?<!são )(?<!padre )(?<!dom )(?<!cardeal )\\btarc[ií]sio\\b"
+  - "(?<!bia )(?<!beatriz )\\bhaddad\\b(?! maia)"
+  - "\\b(zelensk\\w+|alckmin|alcolumbre|hugo motta|alexandre de moraes|ronaldo caiado|romeu zema|eduardo paes|ricardo nunes|boulos|marco rubio|nicol[aá]s maduro|gustavo petro|khamenei)\\b"
+
+  # Autoridades citadas pelo cargo ("presidente" sozinho também vale para clube e empresa)
+  - "\\bpresidentes? (argentin|american|franc[eê]s|russ|chin[eê]s|ucranian|venezuelan|colombian|chilen|uruguai|paragua|mexican|turc|iranian|sul-corean)\\w*\\b"
+  - "\\bpresidentes? (dos eua|dos estados unidos|da (argentina|fran[cç]a|r[uú]ssia|china|ucr[aâ]nia|venezuela|col[oô]mbia|turquia|coreia do sul)|do (chile|peru|m[eé]xico|uruguai|paraguai|ir[aã]))\\b"
+  - "\\boposi[cç][aã]o (critica|acusa|pede|cobra|tenta|rejeita|obstrui|amea[cç]a|quer|vota)\\b"
+  - "\\b(premiês?|chanceler(es)?|primeir[oa]s?-ministr[oa]s?|l[ií]der supremo)\\b"
+  - "\\bministras?\\b(?! (a|o|as|os|uma?|aulas?|cursos?|palestras?|oficinas?|sacramentos?) )"
+
+  # Instituições em ação ("Congresso" e "Supremo" sozinhos têm outros sentidos)
+  - "\\b(congresso|senado|c[aâ]mara|supremo|planalto) (derruba|aprova|vota|adia|rejeita|julga|decide|analisa|instala|mant[eé]m|barra|debate|discute|retoma|suspende|forma maioria)\\b"
+  - "\\b(no|do|pelo|ao) (?-i:Supremo)\\b"
+  - "\\breformas? (da previd[eê]ncia|administrativa|trabalhista|tribut[aá]ria|pol[ií]tica|eleitoral|agr[aá]ria|ministerial)\\b"
+  - "\\b(eleitor(a|es|as|ado)?|reelei[cç][aã]o|reeleit[oa]s?|referendo|referendum|plebiscito|ballots?)\\b"
+  - "\\b(?-i:FCC|FTC|DOJ|DHS|Pentagon|Pent[aá]gono)\\b|\\b(homeland security|net neutrality|neutralidade da rede|immigration|deporta\\w*)\\b"
+  - "\\bjudges? (\\w+ ){0,2}(rules?|orders?|blocks?|dismisses|approves|rejects|sides)\\b"
+
+  - "\\b(chefes? de estado|ex-presidente d[oa] rep[uú]blica|c[uú]pula d[oa] (mercosul|brics|g7|g20|otan|onu|celac)|mercosul|g20|agu|anistia|opositor(es|as?)?|or[cç]amento secreto|emendas (parlamentares|pix|de relator))\\b"
+  - "\\bex-presidentes?\\b(?! d[oa]s? (?!rep[uú]blica|brasil|eua|estados))[^.\\n]{0,60}\\b(bras[ií]lia|pris[aã]o|condena\\w*|intern\\w+|pol[ií]cia)\\b"
+  - "\\b(greve geral|general strike|refugiad[oa]s|refugees|immigrants?|crise migrat[oó]ria)\\b"
+
+  # Protestos (torcida contra diretoria ou arbitragem é notícia de esporte)
+  - "\\b(manifestantes?|protestos?|protesters?)\\b(?![^.\\n]{0,80}\\b(torcid|torcedor|diretoria|arbitragem|clube))"
+
+  # Guerra e conflito entre países
+  - "\\b(ataques?|bombardeios?|drones?|m[ií]ssil|m[ií]sseis|tropas) (russ|ucranian|israelens|iranian)\\w+\\b"
+  - "\\b(russian|ukrainian|israeli|iranian) (attack|strike|drone|missile|force|troop)s?\\b"
+  - "\\br[uú]ssia\\b[\\s\\S]{0,60}\\bucr[aâ]nia\\b|\\bucr[aâ]nia\\b[\\s\\S]{0,60}\\br[uú]ssia\\b"
+  - "\\b(ataques?|bombarde\\w+|ofensiva|invas[aã]o|tr[eé]gua|ex[eé]rcito|strikes?|attacks?|invasion|troops)\\b[\\s\\S]{0,60}\\b(gaza|cisjord[aâ]nia|kiev|kyiv|ucr[aâ]nia|ukraine|r[uú]ssia|russia|israel|ir[aã]|iran|l[ií]bano|lebanon|s[ií]ria|syria)\\b"
+  - "\\b(gaza|cisjord[aâ]nia|kiev|kyiv|ucr[aâ]nia|ukraine|r[uú]ssia|russia|israel|ir[aã]|iran|l[ií]bano|lebanon|s[ií]ria|syria)\\b[\\s\\S]{0,60}\\b(ataques|bombarde\\w+|invas[aã]o|tr[eé]gua|strikes?|attacks?|invasion|troops)\\b"
+  - "\\b(tropas|golpe militar|golpe de estado|coup d'[eé]tat|guerra civil|civil war)\\b"
+  - "\\b(ex[eé]rcito|for[cç]as) (russ|ucranian|israelens|iranian)\\w+\\b|\\b(hamas|hezbollah|houthis?|talib[aã]|taliban|kremlin|otan|(?-i:NATO))\\b"
+  - "\\b(cessar-fogo|ceasefire|mortes? de civis|trocas? de prisioneiros|crimes? de guerra)\\b"
+
+  # Atos de governo, de órgão regulador e da Justiça
+  - "\\b(ir[aã]|r[uú]ssia|china|eua|israel|venezuela|cuba|coreia do norte) (pro[ií]be|autoriza|habilita|permite|veta|sanciona|restringe|imp[oõ](e|em))\\b"
+  - "\\b(uni[aã]o europeia|european union|(?-i:UE|EU))\\b[^.\\n]{0,40}\\b(aprova\\w*|mult(a|as|ou)|pro[ií]b\\w+|obrig\\w+|investig\\w+|regras|rules|fine[sd]?|laws?)\\b"
+  - "\\b(stj|tst|tcu|cgu|mpf|pgr|tj[a-z]{2}|trf\\w*)\\b"
+  - "\\b(anatel|anvisa|aneel|cade|procon|senacon|anac|banco central|bc)\\b[^.\\n]{0,40}\\b(bloque\\w+|mult(a|as|ou|ar|am)|suspend\\w+|pro[ií]b\\w+|obrig\\w+|limit(a|ou|ar|am)|restring\\w+|notific\\w+)\\b"
+  - "\\bjusti[cç]a (\\w+ ){0,3}(manda|determina|decide|condena|suspende|autoriza|pro[ií]be|nega|bloqueia|absolve|ordena|obriga|derruba|anula)\\b"
+  - "\\bju[ií]z(a|es)? (\\w+ ){0,3}(manda|determina|condena|suspende|autoriza|pro[ií]be|nega|bloqueia|absolve|ordena|decreta)\\b"
+  - "\\banos de pris[aã]o\\b|\\btrocam? acusa[cç][oõ]es\\b"
+  - "\\b(ajuste fiscal|arcabou[cç]o fiscal|(adiamento|vota[cç][aã]o|aprova[cç][aã]o) da tribut[aá]ria)\\b"
+  - "\\baprovad[oa]s? (no|pelo|na|pela) (congresso|senado|c[aâ]mara)\\b"
+
+# Seções de site bloqueadas por inteiro, comparadas com cada trecho do caminho da URL
+# (ex.: "politica" bloqueia https://www.infomoney.com.br/politica/titulo-da-materia).
+# "mundo" e "brasil" misturam política e noticiário geral: por regra, na dúvida, rejeitar.
+blocked_url_sections:
+  - "politica"
+  - "politics"
+  - "policy"
+  - "tech-policy"
+  - "eleicoes"
+  - "elections"
+  - "mundo"
+  - "brasil"
+
 # Termos ambíguos que por si sós não provam política, mas exigem revisão (NEEDS_REVIEW)
 # quando aparecem sem contexto puramente técnico ou em combinação suspeita.
 ambiguous_review_terms:
@@ -157,6 +229,7 @@ ambiguous_review_terms:
   - "subsidy"
   - "subsidies"
   - "tarifa"
+  - "tarifas"
   - "tariff"
   - "tariffs"
   - "ministério"
@@ -180,6 +253,28 @@ ambiguous_review_terms:
   - "militar"
   - "military"
   - "defesa nacional"
+  - "polícia federal"
+  - "receita federal"
+  # Flexões e termos próximos dos ambíguos acima
+  - "militares"
+  - "míssil"
+  - "mísseis"
+  - "missile"
+  - "missiles"
+  - "coreia do norte"
+  - "north korea"
+  - "north korean"
+  - "governos"
+  - "governments"
+  - "ministérios"
+  - "tribunais"
+  - "courts"
+  - "estatais"
+  - "subsídios"
+  - "reguladores"
+  - "regulators"
+  - "prefeitura"
+  - "prefeituras"
 
 # Sinais técnicos claros que, quando não há termos de rejeição estrita,
 # indicam conteúdo técnico/operacional (mas nunca sobrepõem strict_reject_terms).

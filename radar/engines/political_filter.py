@@ -6,6 +6,7 @@ import json
 import logging
 import re
 from typing import Optional
+from urllib.parse import urlparse
 
 from radar.config import PoliticalFilterConfig
 from radar.models import Article, PoliticalStatus
@@ -49,9 +50,17 @@ class PoliticalFilter:
         ]
         self._ambiguous_terms = [t.strip().lower() for t in filter_config.ambiguous_review_terms if t.strip()]
         self._technical_signals = [t.strip().lower() for t in filter_config.technical_safe_signals if t.strip()]
+        self._blocked_sections = {s.strip().lower() for s in filter_config.blocked_url_sections if s.strip()}
 
     def evaluate_deterministic(self, article: Article) -> tuple[PoliticalStatus, str]:
         """Avalia o artigo apenas com regras determinísticas (sem chamadas externas)."""
+        section = self._blocked_section(article.url)
+        if section:
+            return (
+                PoliticalStatus.REJECTED_POLITICAL,
+                f"Filtro determinístico: seção bloqueada na URL ('/{section}/').",
+            )
+
         text = self._combine_text(article)
         lowered = text.lower()
 
@@ -169,6 +178,11 @@ class PoliticalFilter:
                 article.verification_notes.append(
                     "Filtro semântico indisponível; mantido resultado determinístico."
                 )
+
+    def _blocked_section(self, url: str) -> Optional[str]:
+        """Retorna a seção bloqueada presente no caminho da URL (o último trecho é o título)."""
+        segments = [seg.lower() for seg in urlparse(url).path.split("/") if seg]
+        return next((seg for seg in segments[:-1] if seg in self._blocked_sections), None)
 
     @staticmethod
     def _combine_text(article: Article) -> str:
