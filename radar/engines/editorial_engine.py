@@ -4,10 +4,12 @@ from __future__ import annotations
 
 import logging
 from datetime import datetime, timezone
+from functools import partial
 from typing import Optional
 
 from radar.config import AppConfig
 from radar.engines.intelligence_engine import IntelligenceEngine
+from radar.engines.political_filter import PoliticalFilter
 from radar.translator import PortugueseTranslator, is_portuguese
 from radar.url_utils import is_safe_public_url
 from radar.models import (
@@ -15,6 +17,7 @@ from radar.models import (
     ConfidenceLevel,
     Edition,
     EditionType,
+    PoliticalStatus,
     PublishedStory,
     SourceAuditEntry,
     SourceQuality,
@@ -35,6 +38,7 @@ class EditorialEngine:
         self.intelligence = intelligence_engine
         self.logger = logger or logging.getLogger("radar_util.editorial")
         self.translator = PortugueseTranslator(logger=self.logger)
+        self.political_filter = PoliticalFilter(config.political_filter, logger=self.logger)
 
     def assemble_edition(
         self,
@@ -95,6 +99,7 @@ class EditorialEngine:
                     )
                 )
             else:
+                foreign = not is_portuguese(article.language)
                 headline, subtitle, body, why_it_matters, ai_synthesized = (
                     self.intelligence._fallback_extractive(
                         title=article.title,
@@ -102,16 +107,15 @@ class EditorialEngine:
                         content_text=article.content_text,
                         source_name=article.source_name,
                         category_name=cat_name,
+                        translate=(
+                            partial(self.translator.translate, source_lang=article.language)
+                            if foreign
+                            else None
+                        ),
                     )
                 )
-                if not is_portuguese(article.language):
-                    headline = self.translator.translate(headline, source_lang=article.language)
-                    if subtitle:
-                        subtitle = self.translator.translate(subtitle, source_lang=article.language)
-                    if body:
-                        body = self.translator.translate(body, source_lang=article.language)
-                    if why_it_matters:
-                        why_it_matters = self.translator.translate(why_it_matters, source_lang=article.language)
+                if foreign and not self._passes_political_recheck(article, headline, subtitle, body):
+                    continue
 
             story = PublishedStory(
                 id=article.id,
@@ -158,6 +162,25 @@ class EditorialEngine:
             edition_type=edition_type,
             ai_enabled=self.intelligence.ai_available and edition_type == EditionType.REAL,
         )
+
+    def _passes_political_recheck(
+        self, article: Article, headline: str, subtitle: str, body: str
+    ) -> bool:
+        """Repassa o texto traduzido pelo filtro político: as regras em português são mais amplas."""
+        translated = article.model_copy(
+            update={
+                "title": headline,
+                "summary_original": f"{subtitle} {body}".strip(),
+                "content_text": None,
+            }
+        )
+        status, reason = self.political_filter.evaluate_deterministic(translated)
+        if status == PoliticalStatus.APPROVED:
+            return True
+        article.political_status = status
+        article.verification_notes.append(f"Após a tradução: {reason}")
+        self.logger.info("Matéria '%s' retirada após a tradução: %s", headline[:60], reason)
+        return False
 
     def _backfill_missing_images(self, stories: list[PublishedStory]) -> None:
         """Busca imagem original real (og:image, twitter:image, JSON-LD, image_src) apenas para matérias aprovadas sem imagem."""

@@ -4,8 +4,9 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 from collections import Counter
-from typing import Optional
+from typing import Callable, Iterator, Optional
 
 from radar.models import DiscoveryItem, PublishedStory, TrendItem
 
@@ -54,8 +55,6 @@ def _strip_em_dashes(text: str) -> str:
 
 
 def _clean_feed_noise(text: str) -> str:
-    import re
-
     cleaned = re.sub(
         r"^(Nature|Science),\s*Published online:[^;]+;\s*doi:\S+\s*",
         "",
@@ -68,14 +67,41 @@ def _clean_feed_noise(text: str) -> str:
     return cleaned
 
 
+# Abreviações cujo ponto não encerra a frase (inglês e português, em minúsculas).
+_ABBREVIATIONS = frozenset(
+    "mr mrs ms dr dra sr sra srta prof profa st sto sta pe fr rev gen col lt sgt capt "
+    "vs al approx inc ltd corp co cia ltda av jr".split()
+)
+# Também são palavras comuns ("mar", "out", "no"): só valem como abreviação antes de número.
+_ABBREVIATIONS_BEFORE_NUMBER = frozenset(
+    "jan feb mar apr jun jul aug sep sept oct nov dec fev abr mai ago set out dez "
+    "no nos nº n núm num vol fig figs art arts p pp pg pág cap".split()
+)
+
+
+def _sentence_ends(text: str) -> Iterator[int]:
+    """Gera a posição logo após cada fim de frase, ignorando abreviações ("Dec. 22", "pe. Paulo")."""
+    for match in re.finditer(r"[.!?][\"”’')\]]*(?=\s+\S)", text):
+        if match.group(0)[0] == ".":
+            word = re.search(r"[\w.]*$", text[: match.start()]).group(0)
+            next_char = text[match.end() :].lstrip()[0]
+            is_initial = len(word) == 1 and word.isalpha()  # "J. Smith"
+            is_acronym = re.fullmatch(r"(?:[^\W\d_]\.)+[^\W\d_]", word) is not None  # "U.S."
+            is_abbreviation = word.lower() in _ABBREVIATIONS or (
+                next_char.isdigit() and word.lower() in _ABBREVIATIONS_BEFORE_NUMBER
+            )
+            if is_abbreviation or is_initial or is_acronym or next_char.islower():
+                continue
+        yield match.end()
+
+
 def _truncate_at_sentence(text: str, max_chars: int = 520) -> str:
     if len(text) <= max_chars:
         return text
     window = text[:max_chars]
-    for sep in (". ", "! ", "? "):
-        pos = window.rfind(sep)
-        if pos >= int(max_chars * 0.45):
-            return window[: pos + 1].strip()
+    ends = [pos for pos in _sentence_ends(text[: max_chars + 2]) if pos <= max_chars]
+    if ends and ends[-1] >= int(max_chars * 0.45):
+        return window[: ends[-1]].strip()
     last_space = window.rfind(" ")
     if last_space > 0:
         return window[:last_space].rstrip(",;:-") + "."
@@ -179,8 +205,16 @@ class IntelligenceEngine:
         content_text: Optional[str],
         source_name: str,
         category_name: str,
+        translate: Optional[Callable[[str], str]] = None,
     ) -> tuple[str, str, str, str, bool]:
+        """Monta a matéria com trechos da fonte.
+
+        `translate` recebe o texto inteiro, antes da divisão em linha fina e corpo:
+        traduzir pedaços soltos fazia o tradutor inventar datas ("Dec." | "22, 2026").
+        """
         headline = _strip_em_dashes(_clean_feed_noise(title))
+        if translate:
+            headline = translate(headline)
 
         raw_parts: list[str] = []
         if summary_original and summary_original.strip():
@@ -203,11 +237,13 @@ class IntelligenceEngine:
                 "Consulte a fonte original para leitura integral."
             )
         else:
+            if translate:
+                combined = translate(_truncate_at_sentence(combined, max_chars=690))
             # Extrai a primeira frase completa como linha fina se houver mais conteúdo
-            first_period = combined.find(". ")
-            if 35 <= first_period <= 190 and len(combined) > first_period + 50:
-                subtitle = combined[: first_period + 1].strip()
-                body = _truncate_at_sentence(combined[first_period + 2 :].strip(), max_chars=500)
+            first_end = next(_sentence_ends(combined), 0)
+            if 36 <= first_end <= 191 and len(combined) > first_end + 49:
+                subtitle = combined[:first_end].strip()
+                body = _truncate_at_sentence(combined[first_end:].strip(), max_chars=500)
             else:
                 subtitle = ""
                 body = _truncate_at_sentence(combined, max_chars=520)
