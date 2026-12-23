@@ -67,11 +67,11 @@ function Impact({ story, pal }) {
   );
 }
 
-/** Matéria principal do caderno. `wide` põe a foto ao lado do texto a partir do tablet. */
+/** Matéria principal do caderno. `wide` põe a foto (se houver) ao lado do texto a partir do tablet. */
 function LeadStory({ story, wide, className, ...shared }) {
   const { tz, pal, darkMode, onOpenStory } = shared;
   return (
-    <article className={`group ${wide ? 'md:grid md:grid-cols-2 md:gap-7 items-start' : ''} ${className}`}>
+    <article className={`group ${wide ? 'md:has-[figure]:grid md:grid-cols-2 md:gap-7 items-start' : ''} ${className}`}>
       <StoryMedia
         story={story}
         darkMode={darkMode}

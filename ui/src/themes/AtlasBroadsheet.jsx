@@ -478,7 +478,7 @@ export default function AtlasBroadsheet({
                     href={q.url || 'https://finance.yahoo.com/'}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group w-[10.5rem] shrink-0 md:w-auto px-2.5 py-2 bg-[#faf6ee] border border-[#cbc2af] border-t-2 hover:border-[#935a12] transition-colors flex flex-col justify-between gap-1 min-w-0"
+                    className="group w-[11.75rem] shrink-0 md:w-auto px-2.5 py-2 bg-[#faf6ee] border border-[#cbc2af] border-t-2 hover:border-[#935a12] transition-colors flex flex-col justify-between gap-1 min-w-0"
                     style={{
                       borderTopColor: up ? '#1b6352' : down ? '#a6232b' : '#935a12',
                     }}
