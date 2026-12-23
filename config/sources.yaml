@@ -9,6 +9,8 @@ sources:
     language: "en"
     source_type: "rss"
     reliability: "A"
+    fetch_article: false
+    notes: "Páginas atrás de cadastro: usa a linha fina do feed. Artigos sem linha fina não são publicados."
     enabled: true
 
   - name: "ScienceDaily"
@@ -57,8 +59,9 @@ sources:
     language: "en"
     source_type: "rss"
     reliability: "A"
-    enabled: false
-    notes: "Desabilitado na verificação inicial por falha de resolução DNS (getaddrinfo failed)."
+    window_hours: 72
+    enabled: true
+    notes: "Reativada em 23/12/2026: feed válido. Publica 1 ou 2 textos por dia, daí a janela de 72 h."
 
   - name: "TechCrunch"
     url: "https://techcrunch.com/feed/"
@@ -82,6 +85,8 @@ sources:
     language: "en"
     source_type: "rss"
     reliability: "B"
+    fetch_article: false
+    notes: "A página bloqueia robôs; o feed já traz o resumo inteiro."
     enabled: true
 
   - name: "Pesquisa FAPESP"
@@ -90,6 +95,7 @@ sources:
     language: "pt-BR"
     source_type: "rss"
     reliability: "B"
+    window_hours: 72
     enabled: true
 
   - name: "Tecnoblog"
@@ -106,6 +112,8 @@ sources:
     language: "pt-BR"
     source_type: "rss"
     reliability: "B"
+    pages: 3
+    notes: "O feed traz só 10 itens, cerca de 2 horas de notícias: lê 3 páginas."
     enabled: true
 
   - name: "Vatican News (Português)"
@@ -119,6 +127,79 @@ sources:
   - name: "ge (Esportes)"
     url: "https://ge.globo.com/rss/ge/"
     categories: ["sports_entertainment", "world_events"]
+    language: "pt-BR"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true
+
+  # Incluídas em 23/12/2026 para reforçar Energia, Saúde, Eventos e Outros.
+  # Fora por proibirem reprodução na própria página: Canal Solar, pv magazine Brasil, Rolling Stone Brasil.
+  # Fora por outros motivos: Petronotícias (opinião política), Jornal da USP (feed parado), Agência FAPESP (feed vazio).
+  - name: "MegaWhat"
+    url: "https://megawhat.uol.com.br/feed/"
+    categories: ["energy"]
+    language: "pt-BR"
+    source_type: "rss"
+    reliability: "B"
+    pages: 3
+    fetch_article: false
+    enabled: true
+
+  - name: "Medical Xpress"
+    url: "https://medicalxpress.com/rss-feed/"
+    categories: ["health"]
+    language: "en"
+    source_type: "rss"
+    reliability: "B"
+    fetch_article: false
+    enabled: true
+    notes: "A página bloqueia robôs; o feed já traz o resumo inteiro."
+
+  - name: "g1 Saúde"
+    url: "https://g1.globo.com/rss/g1/saude/"
+    categories: ["health"]
+    language: "pt-BR"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true
+
+  - name: "g1 Música"
+    url: "https://g1.globo.com/rss/g1/pop-arte/musica/"
+    categories: ["sports_entertainment", "world_events"]
+    language: "pt-BR"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true
+    notes: "Música e Cinema no lugar do feed geral de Pop & Arte, que é em boa parte vida de celebridade."
+
+  - name: "g1 Cinema"
+    url: "https://g1.globo.com/rss/g1/pop-arte/cinema/"
+    categories: ["sports_entertainment", "world_events"]
+    language: "pt-BR"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true
+
+  - name: "Agência Brasil Cultura"
+    url: "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml"
+    categories: ["world_events"]
+    language: "pt-BR"
+    source_type: "rss"
+    reliability: "A"
+    window_hours: 72
+    enabled: true
+
+  - name: "g1 Carros"
+    url: "https://g1.globo.com/rss/g1/carros/"
+    categories: ["other"]
+    language: "pt-BR"
+    source_type: "rss"
+    reliability: "B"
+    enabled: true
+
+  - name: "g1 Meio Ambiente"
+    url: "https://g1.globo.com/rss/g1/meio-ambiente/"
+    categories: ["other"]
     language: "pt-BR"
     source_type: "rss"
     reliability: "B"

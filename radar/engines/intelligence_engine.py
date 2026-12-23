@@ -9,6 +9,7 @@ from collections import Counter
 from typing import Callable, Iterator, Optional
 
 from radar.models import DiscoveryItem, PublishedStory, TrendItem
+from radar.text_cleanup import ends_sentence, excerpt_of, is_truncated, same_text
 
 
 SYSTEM_PROMPT_SYNTHESIS = """Você é o editor sênior do Radar Útil (jornal digital técnico em português brasileiro).
@@ -61,6 +62,8 @@ def _clean_feed_noise(text: str) -> str:
         text.strip(),
         flags=re.IGNORECASE,
     )
+    # "APOD: 2026 December 23 – The Missing Corpse...": a data já aparece na matéria.
+    cleaned = re.sub(r"^APOD: \d{4} \w+ \d{1,2}\s*[–—:-]\s*", "Astronomy picture of the day: ", cleaned)
     cleaned = re.sub(r"\bCredit:\s*[A-Za-z0-9 /\-]+\b", "", cleaned)
     cleaned = cleaned.replace("[…]", "").replace("[...]", "")
     cleaned = re.sub(r"\s+", " ", cleaned).strip()
@@ -104,8 +107,8 @@ def _truncate_at_sentence(text: str, max_chars: int = 520) -> str:
         return window[: ends[-1]].strip()
     last_space = window.rfind(" ")
     if last_space > 0:
-        return window[:last_space].rstrip(",;:-") + "."
-    return window.strip() + "."
+        return window[:last_space].rstrip(" ,;:-") + "…"
+    return window.strip() + "…"
 
 
 class IntelligenceEngine:
@@ -216,18 +219,23 @@ class IntelligenceEngine:
         if translate:
             headline = translate(headline)
 
+        summary = _clean_feed_noise(summary_original or "")
+        blocks = [_clean_feed_noise(block) for block in (content_text or "").split("\n\n")]
+        blocks = [block for block in blocks if len(block) >= 60 and not same_text(block, title)]
+        # O texto completo substitui o resumo cortado ou que é só um trecho dele.
+        if same_text(summary, title) or (
+            blocks and (is_truncated(summary) or excerpt_of(summary, blocks))
+        ):
+            summary = ""
+
         raw_parts: list[str] = []
-        if summary_original and summary_original.strip():
-            raw_parts.append(_clean_feed_noise(summary_original))
-        if content_text and content_text.strip():
-            for block in content_text.split("\n\n"):
-                cleaned = _clean_feed_noise(block)
-                if len(cleaned) >= 60 and (
-                    not raw_parts or cleaned[:45].lower() not in raw_parts[0].lower()
-                ):
-                    raw_parts.append(cleaned)
-                if len(" ".join(raw_parts)) >= 560:
-                    break
+        for part in [summary, *blocks]:
+            if not part or (raw_parts and part[:45].lower() in raw_parts[0].lower()):
+                continue
+            # Linha fina sem ponto final grudava na frase seguinte.
+            raw_parts.append(part if ends_sentence(part) or is_truncated(part) else part.rstrip(" ,;:-") + ".")
+            if len(" ".join(raw_parts)) >= 560:
+                break
 
         combined = _strip_em_dashes(" ".join(raw_parts)).strip()
         if not combined:
@@ -375,7 +383,7 @@ class IntelligenceEngine:
                 items.append(
                     DiscoveryItem(
                         title=story.headline,
-                        summary=story.body[:240],
+                        summary=_truncate_at_sentence(story.body, max_chars=240),
                         category_name=story.category_name,
                         source_name=primary.name,
                         source_url=primary.url,

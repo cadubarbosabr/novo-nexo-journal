@@ -3,7 +3,8 @@
 from __future__ import annotations
 
 import logging
-from datetime import datetime, timezone
+import re
+from datetime import datetime, timedelta, timezone
 from typing import Optional
 
 import httpx
@@ -76,6 +77,13 @@ COMMERCIAL_SPAM_URL_MARKERS = (
     "/shopping/",
     "/descontos/",
     "/ofertas/",
+    "/especial-publicitario/",
+    "/publieditorial",
+    "/conteudo-de-marca/",
+    "/conteudo-patrocinado",
+    "/patrocinado/",
+    "/sponsored/",
+    "/guias/melhor",
 )
 
 COMMERCIAL_SPAM_TITLE_MARKERS = (
@@ -95,6 +103,27 @@ COMMERCIAL_SPAM_TITLE_MARKERS = (
 )
 
 
+# Baixo valor para o leitor: publicidade, guia de compras, loteria, página "ao vivo", errata.
+LOW_VALUE_TITLE_PATTERNS = tuple(
+    re.compile(pattern, re.IGNORECASE)
+    for pattern in (
+        r"\b(?:modelos?|opções|produtos?|aparelhos?|itens) para comprar\b|\bguia de compras?\b|\bvale a pena comprar\b",
+        r"\bbest .{3,60} (?:deals?|to buy|you can buy)\b|\bgift guide\b|\bdeals?:",
+        r"\b(?:publieditorial|especial publicitário|conteúdo (?:patrocinado|de marca)|sponsored)\b",
+        r"\b(?:lotofácil|lotomania|quina|mega[- ]sena|mega da virada|dia de sorte|timemania|dupla sena|"
+        r"super sete|loteca|loterias?)\b|\+ ?milionária\b",
+        r"globoesporte\.com$|[–:|-] ?ao vivo$|^ao vivo\b|\bhoje ao vivo\b",
+        r"^(?:author|publisher) correction\b|^correction to\b|^(?:retraction|editorial expression of concern)\b",
+        r"\bdaily briefing\b|\bbriefing chat\b|^bem-estar #\d+|[–:-] edição do dia$",
+    )
+)
+SPONSORED_TEXT_RE = re.compile(
+    r"\b(?:this (?:article|post|content) is (?:brought to you|sponsored) by|sponsored (?:article|content|post)|"
+    r"conteúdo (?:patrocinado|publicitário)|oferecimento de)\b",
+    re.IGNORECASE,
+)
+
+
 class SourceValidator:
     """Valida hierarquia de fontes, janela temporal e acessibilidade de URLs."""
 
@@ -104,6 +133,7 @@ class SourceValidator:
         timeout_seconds: float = 4.0,
         max_http_checks: int = 30,
         exclude_undated: bool = False,
+        source_windows: Optional[dict[str, int]] = None,
         user_agent: str = "RadarUtilBot/1.0 (+local-editorial-curator)",
         logger: Optional[logging.Logger] = None,
     ) -> None:
@@ -111,6 +141,8 @@ class SourceValidator:
         self.timeout_seconds = timeout_seconds
         self.max_http_checks = max_http_checks
         self.exclude_undated = exclude_undated
+        # Horas de janela por fonte de baixo volume (a data original segue na matéria).
+        self.source_windows = source_windows or {}
         self.user_agent = user_agent
         self.logger = logger or logging.getLogger("radar_util.validator")
         self._http_checks_done = 0
@@ -196,6 +228,15 @@ class SourceValidator:
             )
             return
 
+        if any(p.search(article.title.strip()) for p in LOW_VALUE_TITLE_PATTERNS) or SPONSORED_TEXT_RE.search(
+            f"{article.summary_original or ''} {article.content_text or ''}"
+        ):
+            article.political_status = PoliticalStatus.REJECTED_LOW_QUALITY
+            article.verification_notes.append(
+                "Publicidade, guia de compras, loteria, transmissão ao vivo ou errata: sem valor de notícia."
+            )
+            return
+
         # 4. Validação de datas e janela temporal (nunca inventar data ausente)
         effective_date = article.event_date or article.published_at
         if effective_date is None:
@@ -211,7 +252,16 @@ class SourceValidator:
         else:
             if effective_date.tzinfo is None:
                 effective_date = effective_date.replace(tzinfo=timezone.utc)
-            if effective_date < period_start or effective_date > period_end:
+            window = self.source_windows.get(article.source_name)
+            if window:
+                period_start = min(period_start, period_end - timedelta(hours=window))
+            if article.published_date_only and article.event_date is None:
+                # Só o dia é conhecido: vale se qualquer parte dele estiver na janela.
+                day_start = effective_date.replace(hour=0)
+                in_window = day_start <= period_end and day_start + timedelta(days=1) > period_start
+            else:
+                in_window = period_start <= effective_date <= period_end
+            if not in_window:
                 article.political_status = PoliticalStatus.REJECTED_LOW_QUALITY
                 article.verification_notes.append(
                     f"Fora da janela temporal ({effective_date.isoformat()})."

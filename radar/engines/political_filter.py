@@ -50,6 +50,7 @@ class PoliticalFilter:
         ]
         self._ambiguous_terms = [t.strip().lower() for t in filter_config.ambiguous_review_terms if t.strip()]
         self._technical_signals = [t.strip().lower() for t in filter_config.technical_safe_signals if t.strip()]
+        self._blocked_tags = {t.strip().lower() for t in filter_config.blocked_tags if t.strip()}
         self._blocked_sections = {s.strip().lower() for s in filter_config.blocked_url_sections if s.strip()}
 
     def evaluate_deterministic(self, article: Article) -> tuple[PoliticalStatus, str]:
@@ -59,6 +60,12 @@ class PoliticalFilter:
             return (
                 PoliticalStatus.REJECTED_POLITICAL,
                 f"Filtro determinístico: seção bloqueada na URL ('/{section}/').",
+            )
+        tag = next((t for t in article.tags if t.strip().lower() in self._blocked_tags), None)
+        if tag:
+            return (
+                PoliticalStatus.REJECTED_POLITICAL,
+                f"Filtro determinístico: a própria fonte marcou como '{tag}'.",
             )
 
         text = self._combine_text(article)

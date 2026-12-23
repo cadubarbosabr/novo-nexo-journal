@@ -8,7 +8,6 @@ import re
 from datetime import datetime
 from typing import Optional
 
-from radar.collectors.article_extractor import ArticleExtractor
 from radar.collectors.rss_collector import RSSCollector
 from radar.collectors.web_search_collector import TavilyWebSearchCollector
 from radar.config import AppConfig
@@ -83,16 +82,8 @@ class ResearchEngine:
             allowed = {c.slug for c in categories}
             combined = [a for a in combined if a.category in allowed]
 
-        if net.get("extract_article_content", True) and combined:
-            extractor = ArticleExtractor(
-                timeout_seconds=float(net.get("request_timeout_seconds", 12)),
-                max_response_bytes=int(net.get("max_response_bytes", 2_097_152)),
-                respect_robots_txt=bool(net.get("respect_robots_txt", True)),
-                user_agent=str(app.get("user_agent", "RadarUtilBot/1.0")),
-                logger=self.logger,
-            )
-            extractor.enrich(combined, max_to_fetch=25)
-
+        # O texto das páginas é buscado depois da curadoria (RadarWorkflow._complete_short_texts):
+        # aqui o limite de páginas se esgotava na primeira fonte da lista.
         return combined, audits
 
     @staticmethod
@@ -112,7 +103,8 @@ class ResearchEngine:
         # por substring (ex.: "ces" em "devices" ou "expo" em "exposures").
         cat_patterns = {
             cat.slug: [
-                re.compile(rf"(?<!\w){re.escape(kw.strip().lower())}(?!\w)")
+                # O hífen conta como parte da palavra: "quarta-feira" não é uma feira.
+                re.compile(rf"(?<![\w-]){re.escape(kw.strip().lower())}(?!\w)")
                 for kw in cat.keywords
                 if kw and kw.strip()
             ]
@@ -130,7 +122,8 @@ class ResearchEngine:
             haystack = " ".join(
                 filter(
                     None,
-                    [article.title, article.summary_original or ""],
+                    # Só o começo: num texto inteiro, uma palavra solta muda a matéria de caderno.
+                    [article.title, (article.summary_original or "")[:400]],
                 )
             ).lower()
 
@@ -140,10 +133,14 @@ class ResearchEngine:
                 if not allowed_for_source or c.slug in allowed_for_source
             ] or categories
 
+            title = article.title.lower()
             best_slug = article.category if article.category in valid_slugs else "other"
             best_hits = 0
             for cat in candidate_cats:
-                hits = sum(1 for pat in cat_patterns.get(cat.slug, ()) if pat.search(haystack))
+                where = title if cat.title_keywords_only else haystack
+                hits = sum(1 for pat in cat_patterns.get(cat.slug, ()) if pat.search(where))
+                if cat.title_keywords_only:
+                    hits *= 3
                 if hits > best_hits:
                     best_hits = hits
                     best_slug = cat.slug

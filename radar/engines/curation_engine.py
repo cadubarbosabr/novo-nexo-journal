@@ -65,6 +65,10 @@ IMPACT_SIGNALS = (
 )
 
 
+# Fontes que mandam a matéria inteira no feed somavam mais palavras-chave só por serem longas.
+SCORED_TEXT_CHARS = 700
+
+
 class CurationEngine:
     """Calcula score editorial ponderado e aplica regras de aprovação/revisão/descarte."""
 
@@ -134,7 +138,8 @@ class CurationEngine:
     def _compute_breakdown(
         self, article: Article, independent_source_count: int, now: datetime
     ) -> ScoreBreakdown:
-        text = f"{article.title} {article.summary_original or ''} {(article.content_text or '')[:800]}".lower()
+        full_text = f"{article.summary_original or ''} {article.content_text or ''}".strip()
+        text = f"{article.title} {full_text[:SCORED_TEXT_CHARS]}".lower()
 
         # 1. Confiabilidade (20%)
         reliability = RELIABILITY_SCORES.get(article.source_quality, 60.0)
@@ -146,7 +151,7 @@ class CurationEngine:
         # 2. Relevância prática (25%)
         practical_hits = sum(1 for s in PRACTICAL_SIGNALS if s in text)
         practical = min(96.0, 62.0 + practical_hits * 7.0)
-        if article.content_text and len(article.content_text) >= 400:
+        if len(full_text) >= 400:
             practical = min(98.0, practical + 6.0)
 
         # 3. Impacto (25%)
@@ -161,7 +166,7 @@ class CurationEngine:
             originality = 76.0
         if article.author:
             originality = min(96.0, originality + 5.0)
-        if article.summary_original and len(article.summary_original) >= 140:
+        if len(full_text) >= 140:
             originality = min(96.0, originality + 4.0)
 
         # 5. Atualidade (10%)

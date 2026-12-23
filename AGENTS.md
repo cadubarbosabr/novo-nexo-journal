@@ -26,15 +26,16 @@ Este projeto implementa o **NOVO NEXO**, um jornal digital local em Python com i
 - `config/`:
   - `settings.yaml` — modo `local` (`use_external_apis: false`), prefixo `NOVO_NEXO`, pesos de score.
   - `categories.yaml` — 9 categorias editoriais configuráveis (incluindo `world_events`: Festas, shows, eventos esportivos, feiras e eventos culturais).
-  - `sources.yaml` — 14 feeds RSS/Atom verificados ao vivo + 1 desabilitado (`IEEE Spectrum`).
+  - `sources.yaml` — 23 feeds RSS/Atom. Opções por fonte: `pages` (páginas do feed), `window_hours` (janela própria para fontes lentas) e `fetch_article: false` (site que não permite abrir a página). O arquivo explica as fontes recusadas.
   - `political_filter.yaml` — termos e padrões determinísticos de exclusão política.
 - `radar/`:
   - `cli.py`, `config.py`, `models.py`, `database.py`, `workflow.py`, `url_utils.py`.
+  - `text_cleanup.py` (limpeza do texto dos feeds) e `translator.py` (tradução; sem tradução a matéria não é publicada).
   - `collectors/` — `rss_collector.py`, `web_search_collector.py` (desativado em modo local), `article_extractor.py`.
   - `engines/` — `research_engine.py`, `political_filter.py`, `source_validator.py`, `duplicate_detector.py`, `curation_engine.py`, `intelligence_engine.py`, `editorial_engine.py`.
   - `publishers/` — `html_generator.py`, `pdf_generator.py` (Playwright opcional).
   - `templates/newspaper.html` — template Jinja2 do jornal broadsheet.
-- `tests/` — 23 testes automatizados (`pytest`).
+- `tests/` — testes automatizados (`pytest`).
 - `data/` — banco SQLite (`novo_nexo.db`) e `latest_edition.json`.
 - `output/` — edições geradas (`NOVO_NEXO_YYYY-MM-DD.html`).
 - `logs/` — logs com redação automática de segredos.

@@ -191,6 +191,7 @@ categories:
     name: "Festas, shows, eventos esportivos, feiras e eventos culturais"
     order: 7
     enabled: true
+    title_keywords_only: true  # citar um festival no texto não faz da matéria um evento
     keywords:
       - "festival"
       - "festivals"
@@ -275,6 +276,13 @@ categories:
       - "fashion week"
       - "semana de moda"
       - "agenda cultural"
+      - "espetáculo"
+      - "concerto"
+      - "mostra de cinema"
+      - "line-up"
+      - "supercopa"
+      - "recopa"
+      - "exposições"
       - "calendário de eventos"
     search_queries:
       - "major music festivals concerts global sporting events world fairs cultural exhibitions"

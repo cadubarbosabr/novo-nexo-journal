@@ -216,6 +216,17 @@ blocked_url_sections:
   - "mundo"
   - "brasil"
 
+# Etiquetas do próprio feed que bastam para rejeitar (comparação exata, sem diferenciar maiúsculas).
+blocked_tags:
+  - "política"
+  - "politica"
+  - "politics"
+  - "policy"
+  - "governo"
+  - "eleições"
+  - "eleições 2026"
+  - "elections"
+
 # Termos ambíguos que por si sós não provam política, mas exigem revisão (NEEDS_REVIEW)
 # quando aparecem sem contexto puramente técnico ou em combinação suspeita.
 ambiguous_review_terms:

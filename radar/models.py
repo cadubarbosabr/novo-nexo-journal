@@ -60,6 +60,7 @@ def _validate_http_url(url: str) -> str:
 
 
 class CategoryConfig(BaseModel):
+    title_keywords_only: bool = False  # palavra-chave só vale no título (e pesa mais)
     slug: str
     name: str
     order: int = 100
@@ -76,6 +77,9 @@ class SourceConfig(BaseModel):
     source_type: SourceType = SourceType.RSS
     reliability: SourceQuality = SourceQuality.LEVEL_B
     enabled: bool = True
+    pages: int = Field(default=1, ge=1, le=5)  # páginas do feed (?paged=N, WordPress)
+    window_hours: Optional[int] = Field(default=None, ge=1)  # janela própria para fonte de baixo volume
+    fetch_article: bool = True  # False: usa só o texto do feed, sem abrir a página
     notes: Optional[str] = None
 
     @field_validator("url")
@@ -102,6 +106,7 @@ class Article(BaseModel):
     source_domain: str
     author: Optional[str] = None
     published_at: Optional[datetime] = None
+    published_date_only: bool = False  # a fonte informou só o dia, sem horário
     event_date: Optional[datetime] = None
     updated_at: Optional[datetime] = None
     collected_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
@@ -114,6 +119,7 @@ class Article(BaseModel):
     editorial_score: Optional[float] = Field(default=None, ge=0.0, le=100.0)
     score_breakdown: Optional[ScoreBreakdown] = None
     image_url: Optional[str] = None
+    tags: list[str] = Field(default_factory=list)
     duplicate_group: Optional[str] = None
     verification_notes: list[str] = Field(default_factory=list)
     origin_query: Optional[str] = None

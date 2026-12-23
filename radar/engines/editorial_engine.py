@@ -3,14 +3,18 @@
 from __future__ import annotations
 
 import logging
+import re
+from collections import Counter
 from datetime import datetime, timezone
 from functools import partial
 from typing import Optional
 
+import httpx
+
 from radar.config import AppConfig
 from radar.engines.intelligence_engine import IntelligenceEngine
 from radar.engines.political_filter import PoliticalFilter
-from radar.translator import PortugueseTranslator, is_portuguese
+from radar.translator import PortugueseTranslator, TranslationError, is_portuguese
 from radar.url_utils import is_safe_public_url
 from radar.models import (
     Article,
@@ -53,6 +57,7 @@ class EditorialEngine:
         cat_map = self.config.category_map()
         curation_cfg = self.config.settings.get("curation", {})
         max_per_cat = int(curation_cfg.get("max_stories_per_category", 8))
+        max_per_source = int(curation_cfg.get("max_stories_per_source", 5))
         max_headlines = int(curation_cfg.get("max_headlines", 5))
         openai_cfg = self.config.settings.get("openai", {})
         max_ai_stories = int(openai_cfg.get("max_stories_for_synthesis", 25))
@@ -61,7 +66,7 @@ class EditorialEngine:
         stories: list[PublishedStory] = []
         ai_calls = 0
 
-        for article in approved_articles:
+        for article in self._balance(approved_articles, max_per_source):
             cat_slug = article.category if article.category in cat_map else "other"
             if per_cat_counter.get(cat_slug, 0) >= max_per_cat:
                 continue
@@ -100,20 +105,26 @@ class EditorialEngine:
                 )
             else:
                 foreign = not is_portuguese(article.language)
-                headline, subtitle, body, why_it_matters, ai_synthesized = (
-                    self.intelligence._fallback_extractive(
-                        title=article.title,
-                        summary_original=article.summary_original,
-                        content_text=article.content_text,
-                        source_name=article.source_name,
-                        category_name=cat_name,
-                        translate=(
-                            partial(self.translator.translate, source_lang=article.language)
-                            if foreign
-                            else None
-                        ),
+                try:
+                    headline, subtitle, body, why_it_matters, ai_synthesized = (
+                        self.intelligence._fallback_extractive(
+                            title=article.title,
+                            summary_original=article.summary_original,
+                            content_text=article.content_text,
+                            source_name=article.source_name,
+                            category_name=cat_name,
+                            translate=(
+                                partial(self.translator.translate, source_lang=article.language)
+                                if foreign
+                                else None
+                            ),
+                        )
                     )
-                )
+                except TranslationError as exc:
+                    # Jornal só em português: sem tradução, a vaga fica para a próxima matéria.
+                    article.verification_notes.append(f"Não publicada: {exc}")
+                    self.logger.warning("Matéria '%s' não publicada: %s", article.title[:60], exc)
+                    continue
                 if foreign and not self._passes_political_recheck(article, headline, subtitle, body):
                     continue
 
@@ -140,6 +151,7 @@ class EditorialEngine:
 
         stories.sort(key=lambda s: s.editorial_score, reverse=True)
         self._backfill_missing_images(stories)
+        self._enlarge_thumbnails(stories)
         headlines = stories[:max_headlines]
 
         editorial_summary, trends, discoveries = self.intelligence.build_edition_intelligence(
@@ -163,6 +175,31 @@ class EditorialEngine:
             ai_enabled=self.intelligence.ai_available and edition_type == EditionType.REAL,
         )
 
+    @staticmethod
+    def _balance(articles: list[Article], max_per_source: int, max_per_subject: int = 2) -> list[Article]:
+        """Põe no fim da fila de cada caderno o excesso de uma mesma fonte ou de um mesmo assunto.
+
+        Nada é descartado: sem outras candidatas, o excesso ainda preenche as vagas.
+        """
+        by_source: Counter[tuple[str, str]] = Counter()
+        by_subject: Counter[tuple[str, str]] = Counter()
+        first: list[Article] = []
+        excess: list[Article] = []
+        for article in articles:
+            source = (article.category, article.source_name)
+            # Nome próprio composto no título ("Clint Eastwood") identifica o assunto.
+            subjects = {
+                (article.category, name)
+                for name in re.findall(r"[A-ZÀ-Ú][a-zà-ú]+ [A-ZÀ-Ú][a-zà-ú]+", article.title)
+            }
+            if by_source[source] >= max_per_source or any(by_subject[s] >= max_per_subject for s in subjects):
+                excess.append(article)
+                continue
+            by_source[source] += 1
+            by_subject.update(subjects)
+            first.append(article)
+        return first + excess
+
     def _passes_political_recheck(
         self, article: Article, headline: str, subtitle: str, body: str
     ) -> bool:
@@ -181,6 +218,34 @@ class EditorialEngine:
         article.verification_notes.append(f"Após a tradução: {reason}")
         self.logger.info("Matéria '%s' retirada após a tradução: %s", headline[:60], reason)
         return False
+
+    @staticmethod
+    def _larger_image_url(url: str) -> str | None:
+        """Versão grande da miniatura que alguns feeds mandam (90 a 300 px)."""
+        if "infomoney.com.br/" in url and "fit=300" in url:
+            return re.sub(r"fit=300(?:%2C|,)\d+", "fit=1200%2C1200", url)
+        if "/csz/news/tmb/" in url:  # Phys.org e Medical Xpress
+            return url.replace("/csz/news/tmb/", "/csz/news/800a/")
+        return None
+
+    def _enlarge_thumbnails(self, stories: list[PublishedStory]) -> None:
+        """Troca a miniatura só quando a versão grande responde; senão fica a que veio no feed."""
+        pending = [(s, larger) for s in stories if s.image_url and (larger := self._larger_image_url(s.image_url))]
+        if not pending:
+            return
+        failed_hosts: set[str] = set()
+        with httpx.Client(timeout=6.0, follow_redirects=True, max_redirects=3) as client:
+            for story, larger in pending:
+                host = httpx.URL(larger).host
+                if host in failed_hosts:
+                    continue
+                try:
+                    resp = client.head(larger)
+                    if resp.status_code == 200 and resp.headers.get("content-type", "").startswith("image/"):
+                        story.image_url = larger
+                except httpx.HTTPError as exc:
+                    failed_hosts.add(host)
+                    self.logger.debug("Foto maior indisponível em %s: %s", host, exc)
 
     def _backfill_missing_images(self, stories: list[PublishedStory]) -> None:
         """Busca imagem original real (og:image, twitter:image, JSON-LD, image_src) apenas para matérias aprovadas sem imagem."""

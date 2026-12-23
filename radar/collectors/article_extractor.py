@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import logging
-import re
 from typing import Optional
 from urllib.parse import urlparse
 from urllib.robotparser import RobotFileParser
@@ -12,6 +11,7 @@ import httpx
 from bs4 import BeautifulSoup
 
 from radar.models import Article
+from radar.text_cleanup import clean_blocks, join_blocks
 from radar.url_utils import is_safe_public_url
 
 
@@ -122,9 +122,9 @@ class ArticleExtractor:
                 if og_image:
                     article.image_url = og_image
 
-            extracted = self._parse_main_text(resp.text)
+            extracted = self._parse_main_text(resp.text, article.title)
             if extracted and len(extracted) >= 120:
-                article.content_text = extracted[:4000]
+                article.content_text = extracted
             else:
                 article.verification_notes.append(
                     "Texto principal curto ou inacessível; mantido resumo original."
@@ -149,7 +149,7 @@ class ArticleExtractor:
         return None
 
     @staticmethod
-    def _parse_main_text(html: str) -> str:
+    def _parse_main_text(html: str, title: str = "") -> str:
         soup = BeautifulSoup(html, "html.parser")
         for tag in soup(["script", "style", "noscript", "nav", "footer", "header", "aside", "form"]):
             tag.decompose()
@@ -158,9 +158,5 @@ class ArticleExtractor:
         if container is None:
             return ""
 
-        paragraphs = []
-        for p in container.find_all("p"):
-            text = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).strip()
-            if len(text) >= 40:
-                paragraphs.append(text)
-        return "\n\n".join(paragraphs[:20])
+        paragraphs = "".join(str(p) for p in container.find_all("p"))
+        return join_blocks(clean_blocks(paragraphs, title), 1800, "\n\n") or ""

@@ -27,6 +27,10 @@ curation:
   high_priority_score: 80
   review_min_score: 50
   max_stories_per_category: 8
+  max_stories_per_source: 5        # por caderno; o excesso só entra se sobrar vaga
+  min_story_chars: 80              # sem texto da fonte além do título, não publica
+  short_text_chars: 280            # abaixo disso, busca o texto na página da matéria
+  max_article_pages: 40
   max_headlines: 5
   title_similarity_threshold: 0.78
   content_similarity_threshold: 0.72

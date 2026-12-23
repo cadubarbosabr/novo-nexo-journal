@@ -10,6 +10,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Optional
 
+from radar.collectors.article_extractor import ArticleExtractor
 from radar.config import AppConfig, setup_logging
 from radar.database import RadarDatabase
 from radar.engines.curation_engine import CurationEngine
@@ -30,6 +31,7 @@ from radar.models import (
 )
 from radar.publishers.html_generator import HTMLGenerator
 from radar.publishers.pdf_generator import PDFGenerator
+from radar.text_cleanup import is_truncated, same_text
 
 
 PERIOD_RE = re.compile(r"^(\d+)([hd])$", re.IGNORECASE)
@@ -303,6 +305,7 @@ class RadarWorkflow:
             validate_http=bool(net_cfg.get("validate_links_http", True)) and edition_type == EditionType.REAL,
             timeout_seconds=min(8.0, float(net_cfg.get("request_timeout_seconds", 15))),
             exclude_undated=bool(cur_cfg.get("exclude_undated_items", False)),
+            source_windows={s.name: s.window_hours for s in self.config.sources if s.window_hours},
             user_agent=str(self.config.settings.get("app", {}).get("user_agent", "RadarUtilBot/1.0")),
             logger=logger,
         )
@@ -340,6 +343,12 @@ class RadarWorkflow:
             reference_time=period_end,
         )
         timings["score_editorial"] = round(time.perf_counter() - t4, 2)
+
+        # 4b. Texto da página para as escolhidas que chegaram curtas; sem texto, não publica
+        if edition_type == EditionType.REAL:
+            t4b = time.perf_counter()
+            approved_for_pub = self._complete_short_texts(approved_for_pub, political_filter, logger)
+            timings["texto_completo"] = round(time.perf_counter() - t4b, 2)
 
         # 5. Inteligência editorial + montagem da edição
         t5 = time.perf_counter()
@@ -439,6 +448,69 @@ class RadarWorkflow:
             html_path,
         )
         return edition, summary, log_file
+
+    def _complete_short_texts(
+        self,
+        approved: list[Article],
+        political_filter: PoliticalFilter,
+        logger: logging.Logger,
+    ) -> list[Article]:
+        """Busca na página o texto das finalistas curtas e retira as que seguem sem texto."""
+        net = self.config.settings.get("network", {})
+        cur = self.config.settings.get("curation", {})
+        short = int(cur.get("short_text_chars", 280))
+        minimum = int(cur.get("min_story_chars", 80))
+        per_category = int(cur.get("max_stories_per_category", 8)) + 4
+        feed_only = {s.name for s in self.config.sources if not s.fetch_article}
+
+        def feed_text(article: Article) -> str:
+            parts = (article.summary_original, article.content_text)
+            return " ".join(p for p in parts if p and not same_text(p, article.title))
+
+        finalists: list[Article] = []
+        seen: dict[str, int] = {}
+        for article in approved:  # já em ordem de nota
+            seen[article.category] = seen.get(article.category, 0) + 1
+            text = feed_text(article)
+            if (
+                seen[article.category] <= per_category
+                and article.source_name not in feed_only
+                and not article.content_text
+                and (len(text) < short or is_truncated(text))
+            ):
+                finalists.append(article)
+
+        if finalists and net.get("extract_article_content", True):
+            extractor = ArticleExtractor(
+                timeout_seconds=float(net.get("request_timeout_seconds", 12)),
+                max_response_bytes=int(net.get("max_response_bytes", 2_097_152)),
+                respect_robots_txt=bool(net.get("respect_robots_txt", True)),
+                user_agent=str(self.config.settings.get("app", {}).get("user_agent", "RadarUtilBot/1.0")),
+                logger=logger,
+            )
+            extractor.enrich(finalists, max_to_fetch=int(cur.get("max_article_pages", 40)))
+
+        finalist_ids = {article.id for article in finalists}
+        kept: list[Article] = []
+        for article in approved:
+            if article.id in finalist_ids and article.content_text:
+                # O texto novo ainda não passou pelo filtro político.
+                status, reason = political_filter.evaluate_deterministic(article)
+                if status != PoliticalStatus.APPROVED:
+                    article.political_status = status
+                    article.verification_notes.append(f"Após ler a página: {reason}")
+                    continue
+            if len(feed_text(article)) < minimum:
+                article.political_status = PoliticalStatus.REJECTED_LOW_QUALITY
+                article.verification_notes.append("A fonte não oferece texto além do título.")
+                continue
+            kept.append(article)
+        logger.info(
+            "Texto da página: %d finalistas curtas consultadas, %d matérias retiradas.",
+            len(finalists),
+            len(approved) - len(kept),
+        )
+        return kept
 
     def _filter_already_published(
         self,

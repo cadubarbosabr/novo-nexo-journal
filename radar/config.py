@@ -48,6 +48,7 @@ class PoliticalFilterConfig:
     ambiguous_review_terms: list[str] = field(default_factory=list)
     technical_safe_signals: list[str] = field(default_factory=list)
     blocked_url_sections: list[str] = field(default_factory=list)
+    blocked_tags: list[str] = field(default_factory=list)
 
 
 @dataclass
@@ -150,6 +151,7 @@ def load_config(project_root: Optional[Path] = None) -> AppConfig:
         ambiguous_review_terms=political_raw.get("ambiguous_review_terms", []),
         technical_safe_signals=political_raw.get("technical_safe_signals", []),
         blocked_url_sections=political_raw.get("blocked_url_sections", []),
+        blocked_tags=political_raw.get("blocked_tags", []),
     )
 
     app_settings = settings.get("app", {})
