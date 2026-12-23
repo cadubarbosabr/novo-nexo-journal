@@ -1,0 +1,1269 @@
+{
+  "id": "ed_20261223_084641",
+  "created_at": "2026-12-23T08:47:18.695249Z",
+  "period_start": "2026-12-22T08:46:41.849140Z",
+  "period_end": "2026-12-23T08:46:41.849140Z",
+  "timezone": "America/Sao_Paulo",
+  "stories": [
+    {
+      "id": "a6995be3e73b5a7e",
+      "headline": "NASA define lançamento de short stack do Artemis III e cobertura de teste de tanque",
+      "subtitle": "",
+      "body": "A NASA está se preparando para mais um passo em direção à missão Artemis III enquanto seu foguete SLS (Sistema de Lançamento Espacial) segue para a Plataforma de Lançamento 39B para passar por um teste de tanque no Centro Espacial Kennedy da agência, na Flórida. A agência tem como meta não antes das 6h EST de segunda-feira, 28 de dezembro, para iniciar o percurso de várias horas e aproximadamente 4 milhas",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-22T22:28:49Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-22T22:28:49Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 80.2,
+      "image_url": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d0497fda4a5510e2",
+      "headline": "Do atacante de 46 gols ao zagueiro de R$ 100 milhões, técnico do Vasco sub-20 detalha joias: \"Base talentosa\"",
+      "subtitle": "",
+      "body": "Matheus Curopos faz projeção de Andrey no profissional do Vasco O 2026 do Vasco na categoria sub-20 terminou com seis títulos, incluindo a conquista inédita do Campeonato Brasileiro e a classificação para a Libertadores após a vitória na Supercopa. O sucesso já faz o mercado internacional se interessar por alguns jovens antes mesmo de qualquer vivência no time profissional. + Lescano, do Vasco, distribui cestas básicas com funcionário do clube São os casos de Andrey Fernandes e Bruno Sales.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-23T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/do-atacante-de-46-gols-ao-zagueiro-de-r-100-milhoes-tecnico-do-vasco-sub-20-detalha-joias-base-talentosa.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.0,
+      "image_url": "https://s2-ge.glbimg.com/gpJS7kg2_WIU1btIXrNBiP3tAc0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/i/WP7n15Qo2arQeOfSRIMA/55508465237-d3bc84c3c9-h.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2ac270986fb0777a",
+      "headline": "Ataque do Fluminense teve a maior participação nos gols da equipe entre os times da Série A; veja os números",
+      "subtitle": "Comandado por Fred, Fluminense sub-20 é campeão da Copa Xerém O Fluminense viveu uma temporada de altos e baixos no setor ofensivo ao longo de 2026.",
+      "body": "O ano começou com destaque de John Kennedy, passou por um bom momento de Hulk, mas acabou com todo ataque tricolor sendo alvo de críticas devido às oscilações. Hulk, inclusive, viveu momento polêmico com a torcida após ser atingido por um copo arremessado da arquibancada, durante o duelo contra o Cruzeiro. Diante disso, o ge levantou os números para responder ao questionamento: o ataque do Fluminense foi bem ou mal em 2026? Veja detalhes abaixo.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-23T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/23/ataque-do-fluminense-teve-a-maior-participacao-nos-gols-da-equipe-entre-os-times-da-serie-a-veja-os-numeros.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.0,
+      "image_url": "https://s2-ge.glbimg.com/6G84hiw2fBgdCy2X9FAJN51GSys=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/8/Opp26DSfuQzz21rpzBlw/agif26071217563551.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "25ee2b7e3b5e3e68",
+      "headline": "Palmeiras descarta vender Vitor Roque e quer recuperar o atacante",
+      "subtitle": "Torcedores, calma! \"Palmeiras só pretende vender Giay por valor fora da curva\", diz Camila Vitor Roque enfrentou uma temporada marcada por lesões e queda de rendimento.",
+      "body": "Tanto que ele classificou 2026 como um ano de desafios no Palmeiras. O atacante de 21 anos, contudo, está nos planos do clube para 2027. O Palmeiras fez um investimento alto, de 25,5 milhões de euros (cerca de R$ 154 milhões na cotação da época) pela contratação do centroavante e descarta negociá-lo neste momento. A diretoria e comissão técnica trabalham para recuperar o camisa 9.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-23T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-descarta-vender-vitor-roque-e-quer-recuperar-atacante.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.0,
+      "image_url": "https://s2-ge.glbimg.com/dpLGGasfAMmooxcSa_xtg7AoXjM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/C/CsAvgRSgGJBxqVtBCoOA/28112026-cg-palmeiras-3058-344.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4f6f30fed55b28ca",
+      "headline": "A Idade de Ouro da NASA: histórico 2026, da Lua a Marte",
+      "subtitle": "",
+      "body": "2026 foi um ano histórico para a NASA. Enviar astronautas ao redor da Lua pela primeira vez em mais de 50 anos e trazê-los para casa em segurança durante a missão Artemis II foi apenas o começo. Este ano, a NASA também anunciou planos para construir a primeira base lunar da humanidade e lançou sua próxima geração, Nancy Grace Roman Space.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-22T20:29:55Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-22T20:29:55Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "image_url": "https://www.youtube.com/embed/Yp4uTeQWb1Y",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "61a3722411e6a7a5",
+      "headline": "Espaço na Grande Nuvem de Magalhães",
+      "subtitle": "A Grande Nuvem de Magalhães (LMC) brilha com estrelas nesta imagem capturada pelo Telescópio Espacial Nancy Grace Roman da NASA e divulgada em dezembro de 2026.",
+      "body": "A GNM, uma galáxia satélite da nossa Via Láctea, é tão grande e próxima que abrange uma área do céu duas vezes mais alta e 10 vezes mais larga do que a lua cheia cobre.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-22T15:57:10Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-22T15:57:10Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg?w=2048",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "799f722632967b8c",
+      "headline": "Província La Salle Brasil-Chile terá nova direção no ano do jubileu dos 120 anos de presença lassalista no Brasil",
+      "subtitle": "",
+      "body": "Irmão Cledes Antonio Casagrande assumirá a missão de Provincial em janeiro de 2027, para um mandato de quatro anos, dando continuidade ao trabalho educativo, pastoral e social da instituição Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-23T07:47:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/provincia-la-salle-brasil-chile-tera-nova-direcao.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-23T07:47:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/23/irmao-cledes-antonio-casagrande.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d08604ff657c3fb0",
+      "headline": "NASA cobrirá caminhadas espaciais nos EUA para corrigir problema térmico e substituir módulo de bomba",
+      "subtitle": "Nota do editor: Este comunicado foi atualizado em 12 de dezembro.",
+      "body": "22 de outubro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial nos EUA 102. A NASA fornecerá cobertura de uma série de caminhadas espaciais nos EUA para restaurar a funcionalidade de um dos dois circuitos de resfriamento externos da Estação Espacial Internacional, que ajudam a regular as temperaturas, após o desligamento de um dos circuitos",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-22T21:57:06Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-22T21:57:06Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.5,
+      "image_url": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "1aa7239c85d88413",
+      "headline": "Sport avança em acerto com volante colombiano Daniel Giraldo, do Deportivo Cali",
+      "subtitle": "",
+      "body": "Ainda sem Fábio Mathias, Sport faz pré-temporada no CT O Sport avançou pela contratação do volante Daniel Giraldo, que defendeu o Deportivo Cali, do seu país natal, ao longo da temporada 2026. Clube e jogador estão em fase final para concluir a transferência que, uma vez sacramentada, será a segunda do meio-campista com destino a um clube brasileiro. Conheça mais da trajetória do novo técnico do Sport Em 2025, Giraldo defendeu o Juventude, a sua primeira experiência a nível de Brasil.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-23T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/23/sport-avanca-em-acerto-com-volante-colombiano-daniel-giraldo-do-deportivo-cali.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.5,
+      "image_url": "https://s2-ge.glbimg.com/44cHm4vk4HtUjOmGGBVIkdWsFbA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/Y/M/WNSKTrSne5Gv9hI8DBJw/giraldo-daniel.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "6d58b239fb099c8e",
+      "headline": "Samsung lança chip Exynos 2700, cotado para o Galaxy S27",
+      "subtitle": "Processador de 2 nanômetros promete desempenho gráfico até 33% maior e traz um novo desenho para dissipar calor.",
+      "body": "Samsung lança chip Exynos 2700, cotado para o Galaxy S27",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-22T15:58:41Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/samsung-lanca-chip-exynos-2700-cotado-para-o-galaxy-s27",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-22T15:58:41Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.4,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/12/captura-de-tela-2026-12-22-115502-1060x557.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "62e3c73d20ad55cd",
+      "headline": "Joia 2027 do Atlético-MG: Índio é versátil no meio e tem grande poder de finalização; conheça",
+      "subtitle": "Meia do Atlético-MG faz gol do meio de campo na final do Mineiro Sub-20 O meio-campista Índio, de 18 anos, é a joia do Atlético-MG para 2027.",
+      "body": "O jogador já estreou pelo profissional, mas em 2026 ainda integrou o Sub-20 e foi destaque na conquista do título da Copa do Brasil da categoria. A tendência é que, no próximo ano, ele passe a estar mais presente na equipe principal com Eduardo Domínguez. + 🔍 Adicione o ge nas suas fontes favoritas do Google Natural de São Paulo, Hendel ‘Índio’ chegou ao Atlético em 2023, no Sub-15. Ele é considerado um atleta versátil, que atua nas três posições do meio de campo.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-23T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/23/joia-2027-do-atletico-mg-indio-e-versatil-no-meio-e-tem-grande-poder-de-finalizacao-conheca.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://s2-ge.glbimg.com/5toybXbUNG2eCK-VqWO7BSFP_lM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/Q/zJvbyWSxiNSc6VJ6MUkA/agif2612042316273.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "1abf2101ca0faeb8",
+      "headline": "APOD: 2026, 23 de dezembro - O cadáver desaparecido em SNR G156.2+5.7",
+      "subtitle": "",
+      "body": "APOD Science APOD APOD: 2026 23 de dezembro - O… Arquivo APOD de hoje Inscrições Pesquisar Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos! Cada dia é apresentada uma imagem ou fotografia diferente do nosso fascinante universo, juntamente com uma breve explicação escrita por um astrônomo profissional. O Desaparecido",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-23T05:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-23T05:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&h=2048&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3fa6a8b17e58d08b",
+      "headline": "De “Ščedryk” a “Carol of the Bells”, a canção natalina ucraniana que atravessa fronteiras",
+      "subtitle": "",
+      "body": "Reelaborada e tornada célebre no início do século XX pelo compositor ucraniano Leontovych, a composição tem origem numa antiga melodia popular que agora se transforma em dança, pelas mãos dos bailarinos da Ópera Nacional da Ucrânia. O espetáculo estreia no teatro de Kyiv, danificado pelos russos no início deste mês. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-23T07:33:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-carol-bells-canto-natal-scedryk-leontovych-tarasenk.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-23T07:33:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/21/prove-balletto-shchedryk-2.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9f82610e239444a3",
+      "headline": "Evangelho de 23 de dezembro",
+      "subtitle": "",
+      "body": "Dom Mário Spaki, bispo de Paranavaí, comenta o Evangelho de Lucas 1,57-66 Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-23T07:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-23-dezembro-2026-dom-mario-spaki.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-23T07:30:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/12/06/wwww.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "76e3cab7337453ea",
+      "headline": "Jovens do Rio de Janeiro vivem experiência de “Igreja em saída”",
+      "subtitle": "",
+      "body": "Entre 17 e 20 de dezembro, a Ilha de Paquetá acolheu missionários de duas arquidioceses e quatro dioceses fluminenses em dias de oração, serviço e anúncio do Evangelho. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-22T12:51:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/jovens-rio-janeiro-vivem-experiencia-igreja-saida.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-22T12:51:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/22/pajovens-paqueta.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e2519cf1ec733ad5",
+      "headline": "Quatro religiosas e 481.215 estrelas: a história esquecida do mapeamento do céu",
+      "subtitle": "Irmã Emilia Ponzoni, Irmã Regina Colombo, Irmã Concetta Finardi e Irmã Luigia Panceri.",
+      "body": "São os nomes das religiosas que, entre 1910 e 1921, contribuíram para a elaboração da “Carte du Ciel”, o projeto apoiado por Leão XIII com o qual a Igreja pretendia demonstrar a sua abertura à ciência. Quem conta esta história é o padre Alessandro Omizzolo, astrónomo do Observatório do Vaticano, que explica o papel das mulheres na ciência e o valor da conservação das antigas placas fotográficas. Leia tudo",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-22T09:53:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/projeto-sister-religiosas-observatorio-astronomico-vaticano.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-22T09:53:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/23/20160428t1148-2979-cns-vatican-letter-astronomy-sisters-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b0022ccb9021682d",
+      "headline": "Tornados nos EUA podem se tornar 30% mais frequentes até meados do século sob altas emissões",
+      "subtitle": "",
+      "body": "Um novo estudo de simulação climática descobriu que a ocorrência de tornados aumentará cerca de 30%, em média, no período de meados do século 2040-2059, com mais tempestades surgindo no sudeste dos Estados Unidos: longe do foco tradicional do Tornado Alley. O estudo, liderado pelos pesquisadores Songning Wang e Robert Trapp da Universidade de Illinois Urbana-Champaign, foi publicado na revista npj Natural Hazards.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-23T00:20:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-tornadoes-frequent-midcentury-high-emissions.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-23T00:20:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.5,
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-tornado-touching-dow.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "361fa8a3668db74f",
+      "headline": "União Corinthians x Mogi pelo NBB: horário e onde assistir ao vivo",
+      "subtitle": "",
+      "body": "Mogi Basquete vence o Caxias fora de casa pelo NBB União Corinthians e Mogi se enfrentam pelo primeiro turno da temporada regular do NBB 2026/27 nesta quarta-feira (23), às 19h30, no Ginásio Arnão, em Santa Cruz do Sul, no Rio Grande do SuO duelo terá transmissão ao vivo pelo canal do NBB no YouTube. + Confira tabela do NBB 2026/27 O União vai à quadra após vencer o São José por 85 a 77. A equipe gaúcha ocupa a oitava colocação na classificação, com sete vitórias em 14 jogos e 50% de aproveitamento.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-23T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/basquete/nbb/noticia/2026/12/23/uniao-corinthians-x-mogi-pelo-nbb-horario-e-onde-assistir-ao-vivo.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.5,
+      "image_url": "https://s2-ge.glbimg.com/VrGGfYpxcFThkq_YCDJpx8I26dI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/Q/X/kuWqnmQ8qYfsMZTSJYaw/arnao.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b26fc0405fec29b6",
+      "headline": "Grêmio inicia treinos para o Gauchão com lateral alvo do Flamengo; veja a lista",
+      "subtitle": "Aos 19 anos, Pedrinho, é uma das revelações do Grêmio O Grêmio vai iniciar o Gauchão com um time de garotos e, entre eles, jogadores que estiveram no elenco principal em 2026.",
+      "body": "O lateral-esquerdo Pedro Gabriel, envolvido em negociação com o Flamengo por Luiz Araújo, está no grupo que se apresentou nesta terça-feira, no CT de Eldorado do Sul, na região metropolitana de Porto Alegre. + Alô, torcida tricolor! O ge Grêmio está no WhatsApp! Central do Mercado: Grêmio quer reforçar o meio-campo e libera zagueiro para o Bahia Ao todo, 28 jovens começaram a preparação para o estadual, sob o comando do treinador Kauê Belmonte, do time sub-20.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-23T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/23/gremio-inicia-treinos-para-o-gauchao-com-lateral-alvo-do-flamengo-veja-a-lista.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.5,
+      "image_url": "https://s2-ge.glbimg.com/HDqAooLyU2_Y3_ZWpSPB9us-cAQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/4/y4AJkBRpGi8wZG56ZLSg/55722288532-9d75246b25-k.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "58a4ff45afb18e9e",
+      "headline": "Em alta na Ásia, Matheus Frizzo conta bastidor da saída do Coritiba e revela memória do Couto Pereira",
+      "subtitle": "Matheus Frizzo faz golaço chutando do campo de defesa Matheus Frizzo vive uma fase produtiva no futebol sul-coreano logo na primeira temporada pelo Suwon FC.",
+      "body": "Durante as férias no Paraná, o jogador revelou que acompanha de longe o Coritiba, clube pelo qual construiu uma relação especial, e aguarda a definição sobre seu futuro na Ásia. Exclusivo: Matheus Frizzo fala sobre golaço, saúde mental e sonhos Em entrevista exclusiva ao ge, Frizzo falou sobre a experiência no futebol asiático, a possibilidade de permanecer em definitivo no Suwon FC e as lembranças da passagem pelo Coxa.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-23T07:00:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pr/futebol/noticia/2026/12/23/em-alta-na-asia-matheus-frizzo-conta-bastidor-da-saida-do-coritiba-e-revela-memoria-do-couto-pereira.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T07:00:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.5,
+      "image_url": "https://s2-ge.glbimg.com/PQq9SP6gB0QpLxzXTQw5tByvG3g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/M/25FspBREAfc084KkAIow/snapinsta-ai-3848293173920221430.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "65a61fb7e3d0c971",
+      "headline": "Com a volta de Rodrigo Caio, Flamengo desenha nova comissão técnica para descentralizar poderes",
+      "subtitle": "Saídas no Flamengo? Luiza Sá e Cahê explicam postura do clube e renovação de Léo Pereira O Flamengo encaminhou o retorno de Rodrigo Caio para a comissão técnica permanente do clube.",
+      "body": "O ge já havia noticiado a possibilidade, que avançou nas últimas semanas e depende apenas da assinatura do contrato para ser anunciada. A ideia, com o retorno do ex-jogador, é concretizar um projeto de descentralizar as responsabilidades em diversas áreas do dia a dia do Ninho do Urubu. Rodrigo Caio já tinha sido contratado durante a passagem de Filipe Luís como membro da comissão permanente, mas preferiu deixar o clube após a demissão do ex-companheiro.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-23T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/23/com-a-volta-de-rodrigo-caio-flamengo-desenha-nova-comissao-tecnica-para-descentralizar-poderes.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.5,
+      "image_url": "https://s2-ge.glbimg.com/QBdsqDndKkJgwmVNANWkjVuep34=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/k/QgqTiCR6ShWJQ9pPAq5g/1773759610345-1536x1536-1.webp",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3ab3e6eafb9912a8",
+      "headline": "Sport x Piripiri: onde assistir ao vivo, horário e escalações da final da Copa Maria Bonita 2026",
+      "subtitle": "",
+      "body": "Sport vence o Sampaio Corrêa e está na final da Copa Maria Bonita Sport e Piripiri entram em campo nesta quarta-feira, às 15h30, no estádio da Ilha do Retiro, em Recife, para disputar a grande final da Copa Maria Bonita 2026. A decisão do torneio regional feminino terá transmissão ao vivo da Rede Globo. O ge também vai acompanhar a partida em tempo real; SIGA AQUI.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-23T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/noticia/2026/12/23/sport-x-piripiri-onde-assistir-ao-vivo-horario-e-escalacoes-da-final-da-copa-maria-bonita-2026.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.5,
+      "image_url": "https://s2-ge.glbimg.com/-7gBUIW-Gt_xM3U1nFdq4ahMRqc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/h/0BFzgJR468SGpOGAADBw/saveclip.app-958132833-18083624864770211-4382118286987781075-n.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d789b01b2b471cd4",
+      "headline": "Google finalmente admite que seus resumos derrubam audiência de sites (e volta atrás)",
+      "subtitle": "Informações são levantadas pelo Gemini já no resultado de busca e, segundo a própria empresa, “muito menos pessoas” têm clicado nos links originais.",
+      "body": "Post já foi apagado. Google finalmente admite que seus resumos derrubam audiência de sites (e volta atrás)",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-22T21:48:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/google-finalmente-admite-que-seus-resumos-de-ia-derrubam-acessos-a-sites",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-22T21:48:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.5,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2024/08/google-ia-capa-1-edited-2.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d2b32988da70a79d",
+      "headline": "Lotofácil hoje, concurso 3861: confira o resultado sorteado nesta 3ª feira (22)",
+      "subtitle": "",
+      "body": "As 15 dezenas sorteadas nesta terça-feira foram: 15-18-20-11-03-17-08-12-04-10-05-16-02-19-09 The post Lotofácil hoje, concurso 3861: confira o resultado sorteado nesta 3ª feira (22) appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-23T00:07:50Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3861-confira-o-resultado-sorteado-nesta-3a-feira-22",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T00:07:50Z"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7193-confira-o-resultado-sorteado-nesta-3a-feira-22",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T00:12:44Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.5,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/lotofacil.jpg?fit=300%2C169&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9563e471e4fc1ef1",
+      "headline": "IA na ciência: 5 questões existenciais, respondidas",
+      "subtitle": "O primeiro robô projetado para realizar pesquisas científicas por conta própria foi chamado Adam.",
+      "body": "Não era exatamente um andróide com folha de figueira, tinha três braços mecânicos, uma centrífuga e um cérebro de IA carregado de fatos científicos. Em meados da década de 1960, quando solicitado a estudar facetas desconhecidas da genética da levedura, Adam teve um desempenho admirável: gerou…",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-22T10:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+          "domain": "technologyreview.com",
+          "quality": "B",
+          "published_at": "2026-12-22T10:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "fb0c0266522a558d",
+      "headline": "Processo à temperatura ambiente converte o excesso de enxofre em polímeros sem catalisador",
+      "subtitle": "O enxofre, um subproduto do refino de petróleo, é excedente em aproximadamente 7 milhões de toneladas métricas a cada ano.",
+      "body": "A polimerização é uma forma viável de consumir esse excesso, mas as técnicas convencionais de reação não são ambientalmente benignas, deixando os pesquisadores em busca de uma forma ecologicamente correta de utilizar o excesso de enxofre.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-23T05:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-23T05:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/surplus-sulfur-transfo.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e195927ea526853e",
+      "headline": "Testando um conceito de estufa com energia líquida zero para uma agricultura mais sustentável",
+      "subtitle": "Ter frutas e vegetais frescos nas prateleiras dos supermercados durante o inverno acarreta um custo energético oculto.",
+      "body": "Embora as estufas permitam aos agricultores cultivar culturas sob condições controladas ao longo do ano, a manutenção de temperaturas e níveis de humidade adequados durante condições meteorológicas extremas requer frequentemente grandes quantidades de energia. No Japão, onde o aquecimento no inverno é particularmente importante para a horticultura em estufas, aproximadamente 90% das estufas aquecidas ainda dependem da queima de óleo combustível.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-23T03:40:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-23T03:40:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/testing-a-net-zero-ene.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "cc9957cb760966ea",
+      "headline": "Google corrige 16 falhas de segurança no Chrome",
+      "subtitle": "Atualização inclui correção para uma vulnerabilidade crítica e 13 graves.",
+      "body": "Nova versão também está sendo distribuída para Android. Google corrige 16 falhas de segurança no Chrome",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-22T18:40:16Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/google-corrige-16-falhas-de-seguranca-no-chrome",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-22T18:40:16Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2023/11/google-chrome-capa-1-1060x596.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f9262dcf718aa336",
+      "headline": "Constituição do Claude é atualizada: modelo deve servir aos humanos",
+      "subtitle": "Novas diretrizes estabelecem limites à atuação autônoma da IA Claude.",
+      "body": "Constituição do Claude é atualizada: modelo deve servir aos humanos",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-22T14:35:15Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/constituicao-do-claude-e-atualizada-modelo-deve-servir-aos-humanos",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-22T14:35:15Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.9,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/07/capas_anthropic-claude-7-1060x596.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "099adaf267916733",
+      "headline": "Amazon, Meli, Shopee e mais lojas têm 48 horas para derrubar anúncios",
+      "subtitle": "Marketplaces são notificados por ofertas que vão desde bacalhau de R$ 15 mil até azeites irregulares.",
+      "body": "Amazon, Meli, Shopee e mais lojas têm 48 horas para derrubar anúncios",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-23T03:32:19Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/amazon-meli-shopee-e-mais-lojas-tem-48-horas-para-derrubar-anuncios",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-23T03:32:19Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/05/capa-tbr-ecommerce-3-1060x596.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "918cdd80dd521ac3",
+      "headline": "Melhor monitor LG em 2026: 10 modelos para comprar no Brasil",
+      "subtitle": "",
+      "body": "Do painel OLED de 240 Hz ao IPS de entrada, veja o melhores monitores LG ranqueados por desempenho, construção e custo-benefício Melhor monitor LG em 2026: 10 modelos para comprar no Brasil",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-22T21:59:37Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/guias/melhor-monitor-lg",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-22T21:59:37Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/12/lg-ultrawide-34u620b-capa-1060x596.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "168a2e491d896174",
+      "headline": "Ele vendia cartões de Natal e chegou a morar no carro; hoje, tem fortuna de US$ 3 bi",
+      "subtitle": "",
+      "body": "John Paul DeJoria enfrentou adversidades antes de fundar a John Paul Mitchell Systems e criar a marca de tequila Patrón; hoje bilionário, promete doar parte de sua fortuna The post Ele vendia cartões de Natal e chegou a morar no carro; hoje, tem fortuna de US$ 3 bi appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-23T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/global/ele-vendia-cartoes-de-natal-e-chegou-a-morar-no-carro-hoje-tem-fortuna-de-us-3-bi",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/John-Paul-DeJoria-.jpg?fit=300%2C200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "5ed5d778f672321c",
+      "headline": "Irã habilita mulheres a pilotar motos. Mas elas não estão esperando permissão",
+      "subtitle": "",
+      "body": "Desde a fundação da República Islâmica, em 1979, as mulheres podem dirigir carros e veículos pesados, mas pilotar motocicletas, fica numa zona cinzenta; multas ainda são aplicadas The post Irã habilita mulheres a pilotar motos. Mas elas não estão esperando permissão appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-23T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/global/ira-habilita-mulheres-a-pilotar-motos-mas-elas-nao-estao-esperando-permissao",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Transito-em-Teera.jpg?fit=300%2C200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4467c8c86fdb1dce",
+      "headline": "Salários no mercado financeiro chegam a R$ 90 mil em 2027, sem contar bônus",
+      "subtitle": "",
+      "body": "Guia da Robert Half mostra que especialistas sem cargo de gestão podem ganhar até R$ 45,3 mil; dados, riscos e IA puxam a procura The post Salários no mercado financeiro chegam a R$ 90 mil em 2027, sem contar bônus appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-23T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/carreira/mercado-financeiro-tem-salarios-de-ate-r-90-mil-em-2027-mostra-estudo",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/08/dinheiro-armadilha-isca.jpeg?fit=300%2C206&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "814803fa15b61a1f",
+      "headline": "Brasil e EUA resolvem impasse diplomático e acertam situação de embaixadores",
+      "subtitle": "",
+      "body": "Brasil decidiu conceder \"agrément\" ao indicado americano, Daniel Perez The post Brasil e EUA resolvem impasse diplomático e acertam situação de embaixadores appeared first on InfoMoney .",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-22T23:42:51Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/brasil-e-eua-resolvem-impasse-diplomatico-e-acertam-situacao-de-embaixadores",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-22T23:42:51Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2024/07/mauro-vieira.jpg?fit=300%2C190&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e22a979976e1b0e3",
+      "headline": "A SpaceX acaba de capturar o \"Santo Graal\" dos foguetes nas planícies lamacentas do sul do Texas",
+      "subtitle": "",
+      "body": "Acontece que o Santo Graal dos foguetes não é dourado e cheio de joias. É prata e preto.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-22T22:30:19Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas",
+          "domain": "arstechnica.com",
+          "quality": "B",
+          "published_at": "2026-12-22T22:30:19Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "74a96310ca8e984f",
+      "headline": "Ajudantes incomuns: podadores de árvores de helicóptero e robôs ferroviários com motosserras",
+      "subtitle": "",
+      "body": "Quem corta melhor: os robôs japoneses de braço duplo ou os helicópteros com serras circulares?",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-22T20:54:28Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws",
+          "domain": "arstechnica.com",
+          "quality": "B",
+          "published_at": "2026-12-22T20:54:28Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "headlines": [
+    {
+      "id": "a6995be3e73b5a7e",
+      "headline": "NASA define lançamento de short stack do Artemis III e cobertura de teste de tanque",
+      "subtitle": "",
+      "body": "A NASA está se preparando para mais um passo em direção à missão Artemis III enquanto seu foguete SLS (Sistema de Lançamento Espacial) segue para a Plataforma de Lançamento 39B para passar por um teste de tanque no Centro Espacial Kennedy da agência, na Flórida. A agência tem como meta não antes das 6h EST de segunda-feira, 28 de dezembro, para iniciar o percurso de várias horas e aproximadamente 4 milhas",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-22T22:28:49Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-22T22:28:49Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 80.2,
+      "image_url": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d0497fda4a5510e2",
+      "headline": "Do atacante de 46 gols ao zagueiro de R$ 100 milhões, técnico do Vasco sub-20 detalha joias: \"Base talentosa\"",
+      "subtitle": "",
+      "body": "Matheus Curopos faz projeção de Andrey no profissional do Vasco O 2026 do Vasco na categoria sub-20 terminou com seis títulos, incluindo a conquista inédita do Campeonato Brasileiro e a classificação para a Libertadores após a vitória na Supercopa. O sucesso já faz o mercado internacional se interessar por alguns jovens antes mesmo de qualquer vivência no time profissional. + Lescano, do Vasco, distribui cestas básicas com funcionário do clube São os casos de Andrey Fernandes e Bruno Sales.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-23T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/do-atacante-de-46-gols-ao-zagueiro-de-r-100-milhoes-tecnico-do-vasco-sub-20-detalha-joias-base-talentosa.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.0,
+      "image_url": "https://s2-ge.glbimg.com/gpJS7kg2_WIU1btIXrNBiP3tAc0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/i/WP7n15Qo2arQeOfSRIMA/55508465237-d3bc84c3c9-h.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2ac270986fb0777a",
+      "headline": "Ataque do Fluminense teve a maior participação nos gols da equipe entre os times da Série A; veja os números",
+      "subtitle": "Comandado por Fred, Fluminense sub-20 é campeão da Copa Xerém O Fluminense viveu uma temporada de altos e baixos no setor ofensivo ao longo de 2026.",
+      "body": "O ano começou com destaque de John Kennedy, passou por um bom momento de Hulk, mas acabou com todo ataque tricolor sendo alvo de críticas devido às oscilações. Hulk, inclusive, viveu momento polêmico com a torcida após ser atingido por um copo arremessado da arquibancada, durante o duelo contra o Cruzeiro. Diante disso, o ge levantou os números para responder ao questionamento: o ataque do Fluminense foi bem ou mal em 2026? Veja detalhes abaixo.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-23T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/23/ataque-do-fluminense-teve-a-maior-participacao-nos-gols-da-equipe-entre-os-times-da-serie-a-veja-os-numeros.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.0,
+      "image_url": "https://s2-ge.glbimg.com/6G84hiw2fBgdCy2X9FAJN51GSys=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/8/Opp26DSfuQzz21rpzBlw/agif26071217563551.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "25ee2b7e3b5e3e68",
+      "headline": "Palmeiras descarta vender Vitor Roque e quer recuperar o atacante",
+      "subtitle": "Torcedores, calma! \"Palmeiras só pretende vender Giay por valor fora da curva\", diz Camila Vitor Roque enfrentou uma temporada marcada por lesões e queda de rendimento.",
+      "body": "Tanto que ele classificou 2026 como um ano de desafios no Palmeiras. O atacante de 21 anos, contudo, está nos planos do clube para 2027. O Palmeiras fez um investimento alto, de 25,5 milhões de euros (cerca de R$ 154 milhões na cotação da época) pela contratação do centroavante e descarta negociá-lo neste momento. A diretoria e comissão técnica trabalham para recuperar o camisa 9.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-23T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-descarta-vender-vitor-roque-e-quer-recuperar-atacante.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.0,
+      "image_url": "https://s2-ge.glbimg.com/dpLGGasfAMmooxcSa_xtg7AoXjM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/C/CsAvgRSgGJBxqVtBCoOA/28112026-cg-palmeiras-3058-344.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4f6f30fed55b28ca",
+      "headline": "A Idade de Ouro da NASA: histórico 2026, da Lua a Marte",
+      "subtitle": "",
+      "body": "2026 foi um ano histórico para a NASA. Enviar astronautas ao redor da Lua pela primeira vez em mais de 50 anos e trazê-los para casa em segurança durante a missão Artemis II foi apenas o começo. Este ano, a NASA também anunciou planos para construir a primeira base lunar da humanidade e lançou sua próxima geração, Nancy Grace Roman Space.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-22T20:29:55Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-22T20:29:55Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "image_url": "https://www.youtube.com/embed/Yp4uTeQWb1Y",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "editorial_summary": "NASA define lançamento de short stack do Artemis III e cobertura de teste de tanque (Ciência e pesquisa, score 80,2). A NASA está se preparando para mais um passo em direção à missão Artemis III enquanto seu foguete SLS (Sistema de Lançamento Espacial) segue para a Plataforma de Lançamento 39B.",
+  "trends": [],
+  "discoveries": [
+    {
+      "title": "NASA define lançamento de short stack do Artemis III e cobertura de teste de tanque",
+      "summary": "A NASA está se preparando para mais um passo em direção à missão Artemis III enquanto seu foguete SLS (Sistema de Lançamento Espacial) segue para a Plataforma de Lançamento 39B para passar por um teste de tanque no Centro Espacial Kennedy d",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage"
+    },
+    {
+      "title": "A Idade de Ouro da NASA: histórico 2026, da Lua a Marte",
+      "summary": "2026 foi um ano histórico para a NASA. Enviar astronautas ao redor da Lua pela primeira vez em mais de 50 anos e trazê-los para casa em segurança durante a missão Artemis II foi apenas o começo. Este ano, a NASA também anunciou planos para ",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars"
+    },
+    {
+      "title": "Espaço na Grande Nuvem de Magalhães",
+      "summary": "A GNM, uma galáxia satélite da nossa Via Láctea, é tão grande e próxima que abrange uma área do céu duas vezes mais alta e 10 vezes mais larga do que a lua cheia cobre.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud"
+    },
+    {
+      "title": "NASA cobrirá caminhadas espaciais nos EUA para corrigir problema térmico e substituir módulo de bomba",
+      "summary": "22 de outubro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial nos EUA 102. A NASA fornecerá cobertura de uma série de caminhadas espaciais nos EUA para restaurar a funcionalidade de um dos dois ",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module"
+    },
+    {
+      "title": "APOD: 2026, 23 de dezembro - O cadáver desaparecido em SNR G156.2+5.7",
+      "summary": "APOD Science APOD APOD: 2026 23 de dezembro - O… Arquivo APOD de hoje Inscrições Pesquisar Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos! Cada dia é apresentada uma imagem ou fotografia diferent",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7"
+    }
+  ],
+  "market_quotes": [],
+  "source_audit": [
+    {
+      "source_name": "Nature",
+      "source_type": "rss",
+      "url_or_query": "https://www.nature.com/nature.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ScienceDaily",
+      "source_type": "rss",
+      "url_or_query": "https://www.sciencedaily.com/rss/all.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "source_type": "rss",
+      "url_or_query": "https://www.technologyreview.com/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Ars Technica",
+      "source_type": "rss",
+      "url_or_query": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "The Verge",
+      "source_type": "rss",
+      "url_or_query": "https://www.theverge.com/rss/index.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Wired",
+      "source_type": "rss",
+      "url_or_query": "https://www.wired.com/feed/rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "TechCrunch",
+      "source_type": "rss",
+      "url_or_query": "https://techcrunch.com/feed/",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "NASA Breaking News",
+      "source_type": "rss",
+      "url_or_query": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Phys.org",
+      "source_type": "rss",
+      "url_or_query": "https://phys.org/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Pesquisa FAPESP",
+      "source_type": "rss",
+      "url_or_query": "https://revistapesquisa.fapesp.br/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Tecnoblog",
+      "source_type": "rss",
+      "url_or_query": "https://tecnoblog.net/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "InfoMoney",
+      "source_type": "rss",
+      "url_or_query": "https://www.infomoney.com.br/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Vatican News (Português)",
+      "source_type": "rss",
+      "url_or_query": "https://www.vaticannews.va/pt.rss.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ge (Esportes)",
+      "source_type": "rss",
+      "url_or_query": "https://ge.globo.com/rss/ge/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    }
+  ],
+  "html_path": "/home/runner/work/novo-nexo-journal/novo-nexo-journal/output/NOVO_NEXO_2026-12-23.html",
+  "pdf_path": null,
+  "edition_type": "real",
+  "ai_enabled": false,
+  "metadata": {}
+}
