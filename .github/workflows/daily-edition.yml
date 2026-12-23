@@ -18,6 +18,11 @@ on:
         required: false
         default: false
         type: boolean
+      deploy_only:
+        description: "Apenas recompilar e publicar no FTP sem coletar novamente"
+        required: false
+        default: false
+        type: boolean
   push:
     branches:
       - main
@@ -64,8 +69,16 @@ jobs:
         run: |
           TODAY=$(date +%Y-%m-%d)
           FORCE="${{ inputs.force_collect }}"
+          DEPLOY_ONLY="${{ inputs.deploy_only }}"
           PERIOD="${{ inputs.period || '24h' }}"
           TARGET="editions/${TODAY}.json"
+
+          if [ "$DEPLOY_ONLY" = "true" ]; then
+            echo "Modo deploy_only ativo: pulando coleta e commit, executando build e deploy FTP."
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "skip_commit=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
 
           if [ -f "$TARGET" ] && [ "$FORCE" != "true" ]; then
             echo "Edição ${TARGET} já existe. Pulando coleta, commit e deploy FTP."
@@ -77,6 +90,7 @@ jobs:
           python main.py generate --period "$PERIOD"
           cp data/latest_edition.json "$TARGET"
           echo "skip=false" >> "$GITHUB_OUTPUT"
+          echo "skip_commit=false" >> "$GITHUB_OUTPUT"
           echo "Edição salva em $TARGET"
 
       - name: Montar site estático (Atlas Broadsheet)
@@ -84,7 +98,7 @@ jobs:
         run: python scripts/build_pages.py
 
       - name: Salvar histórico em editions/ (evita pausa de 60 dias do cron)
-        if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && steps.collect.outputs.skip != 'true'
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && steps.collect.outputs.skip != 'true' && steps.collect.outputs.skip_commit != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
