@@ -46,6 +46,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       TZ: America/Sao_Paulo
+      SITE_URL: https://novonexo.cadubarbosa.com.br
     steps:
       - name: Checkout do repositório
         uses: actions/checkout@v4
@@ -81,8 +82,18 @@ jobs:
           fi
 
           if [ -f "$TARGET" ] && [ "$FORCE" != "true" ]; then
-            echo "Edição ${TARGET} já existe. Pulando coleta, commit e deploy SSH/rsync."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
+            # O arquivo no repositório só prova que a coleta terminou. O marcador no site é
+            # gravado depois do rsync: se não bater com a edição de hoje, o deploy falhou.
+            LOCAL_SHA=$(sha256sum "$TARGET" | cut -d' ' -f1)
+            LIVE_SHA=$(curl -fsSL --max-time 30 "${SITE_URL}/ultima-publicacao.txt?t=$(date +%s)" | tr -d '[:space:]' || true)
+            if [ "$LIVE_SHA" = "$LOCAL_SHA" ]; then
+              echo "Edição ${TARGET} já está no ar. Pulando coleta, commit e deploy SSH/rsync."
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "Edição ${TARGET} já foi coletada, mas não está confirmada no ar. Republicando sem coletar de novo."
+              echo "skip=false" >> "$GITHUB_OUTPUT"
+              echo "skip_commit=true" >> "$GITHUB_OUTPUT"
+            fi
             exit 0
           fi
 
@@ -162,5 +173,12 @@ jobs:
 
           echo "Publicando em ${REMOTE_PATH}/ via rsync sobre SSH..."
           rsync -avz --exclude='.nojekyll' -e "ssh $SSH_OPTS" site/ "${SSH_USER}@${SSH_HOST}:${REMOTE_PATH}/"
+
+          # Marcador enviado só depois do rsync completo: confirma qual edição está no ar.
+          MARKER="$(mktemp)"
+          trap 'rm -f "$KEY_FILE" "$KNOWN_HOSTS" "$MARKER"' EXIT
+          sha256sum site/data/latest_edition.json | cut -d' ' -f1 > "$MARKER"
+          chmod 644 "$MARKER"
+          rsync -azc -e "ssh $SSH_OPTS" "$MARKER" "${SSH_USER}@${SSH_HOST}:${REMOTE_PATH}/ultima-publicacao.txt"
           echo "Deploy SSH/rsync finalizado em ${REMOTE_PATH}/"
 
