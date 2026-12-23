@@ -13,9 +13,18 @@ function getInitialFontScale() {
   return 1;
 }
 
+function getInitialDarkMode() {
+  try {
+    return window.localStorage.getItem('novo-nexo-theme') === 'dark';
+  } catch {
+    return false;
+  }
+}
+
 export default function App() {
   const [edition] = useState(() => loadEditionData());
   const [fontScale, setFontScale] = useState(getInitialFontScale);
+  const [darkMode, setDarkMode] = useState(getInitialDarkMode);
   const [selectedStory, setSelectedStory] = useState(null);
 
   const stories = edition.stories || [];
@@ -31,6 +40,15 @@ export default function App() {
   }, [fontScale]);
 
   useEffect(() => {
+    document.documentElement.classList.toggle('dark', darkMode);
+    try {
+      window.localStorage.setItem('novo-nexo-theme', darkMode ? 'dark' : 'light');
+    } catch {
+      // ignora se storage estiver indisponível
+    }
+  }, [darkMode]);
+
+  useEffect(() => {
     const dateLabel = formatDateBR(edition.created_at, timezone);
     const demoSuffix = edition.edition_type === 'demo' ? ' (EDIÇÃO DE DEMONSTRAÇÃO)' : '';
     document.title = `NOVO NEXO | ${dateLabel}${demoSuffix}`;
@@ -43,18 +61,24 @@ export default function App() {
 
   return (
     <>
-      <AtlasBroadsheet
-        edition={edition}
-        fontScale={fontScale}
-        onDecreaseFont={handleDecreaseFont}
-        onIncreaseFont={handleIncreaseFont}
-        onOpenStory={setSelectedStory}
-      />
+      {/* inert: com a leitura aberta, o Tab não passeia pela página de trás */}
+      <div inert={Boolean(selectedStory)}>
+        <AtlasBroadsheet
+          edition={edition}
+          fontScale={fontScale}
+          onDecreaseFont={handleDecreaseFont}
+          onIncreaseFont={handleIncreaseFont}
+          darkMode={darkMode}
+          onToggleDarkMode={() => setDarkMode((prev) => !prev)}
+          onOpenStory={setSelectedStory}
+        />
+      </div>
 
       <StoryReaderModal
         story={selectedStory}
         stories={stories}
         timezone={timezone}
+        darkMode={darkMode}
         fontScale={fontScale}
         onDecreaseFont={handleDecreaseFont}
         onIncreaseFont={handleIncreaseFont}

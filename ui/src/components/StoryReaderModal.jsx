@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useRef } from 'react';
 import {
   X,
   ArrowLeft,
@@ -25,6 +25,7 @@ export default function StoryReaderModal({
   story,
   stories,
   timezone,
+  darkMode,
   fontScale,
   onDecreaseFont,
   onIncreaseFont,
@@ -53,9 +54,21 @@ export default function StoryReaderModal({
     };
   }, [story, prevStory, nextStory, onClose, onSelectStory]);
 
+  // Leva o foco do teclado para a leitura e o devolve à matéria de origem ao fechar
+  const panelRef = useRef(null);
+  const isOpen = Boolean(story);
+  useEffect(() => {
+    if (!isOpen) return;
+    const opener = document.activeElement;
+    panelRef.current?.focus();
+    return () => {
+      requestAnimationFrame(() => opener?.focus?.({ preventScroll: true }));
+    };
+  }, [isOpen]);
+
   if (!story) return null;
 
-  const cat = getCategoryPalette(story.category);
+  const cat = getCategoryPalette(story.category, darkMode ? 'dark' : 'light');
   const readMin = estimateReadMinutes(story);
 
   return (
@@ -67,7 +80,9 @@ export default function StoryReaderModal({
       aria-label={story.headline}
     >
       <div
-        className="relative h-full w-full sm:max-w-2xl overflow-y-auto overscroll-contain bg-[#faf6ee] text-[#141413] sm:border-l-2 sm:border-[#1a222d] shadow-2xl animate-drawer-in"
+        ref={panelRef}
+        tabIndex={-1}
+        className="relative outline-none h-full w-full sm:max-w-2xl overflow-y-auto overscroll-contain bg-[#faf6ee] text-[#141413] sm:border-l-2 sm:border-[#1a222d] shadow-2xl animate-drawer-in"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Barra superior fixa: tela cheia no mobile com botão Voltar; drawer no desktop */}
@@ -89,7 +104,7 @@ export default function StoryReaderModal({
               style={{ backgroundColor: cat.accent }}
             />
             <span
-              className="text-[11px] sm:text-xs font-editorial-sans font-semibold uppercase tracking-[0.12em] truncate"
+              className="text-[0.75rem] sm:text-xs font-editorial-sans font-semibold uppercase tracking-[0.12em] truncate"
               style={{ color: cat.accent }}
             >
               {story.category_name || cat.label}
@@ -108,7 +123,7 @@ export default function StoryReaderModal({
               >
                 <Minus className="w-3.5 h-3.5" />
               </button>
-              <span className="text-[10px] font-editorial-mono w-9 text-center text-[#4a453d]">
+              <span className="text-[0.75rem] font-editorial-mono w-9 text-center text-[#4a453d]">
                 {Math.round(fontScale * 100)}%
               </span>
               <button
@@ -139,7 +154,7 @@ export default function StoryReaderModal({
           className="px-5 sm:px-10 py-6 sm:py-10"
           style={{ paddingBottom: 'max(2.5rem, calc(1.5rem + env(safe-area-inset-bottom)))' }}
         >
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-2 mb-4 sm:mb-5 text-[11px] sm:text-xs font-editorial-sans">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2 mb-4 sm:mb-5 text-[0.75rem] sm:text-xs font-editorial-sans">
             <span className="inline-flex items-center gap-1.5 text-[#666055]">
               <Calendar className="w-3.5 h-3.5 shrink-0" />
               {story.published_at
@@ -163,12 +178,12 @@ export default function StoryReaderModal({
             </p>
           )}
 
-          <StoryMedia story={story} aspect="aspect-[16/9]" className="mb-6" />
+          <StoryMedia story={story} darkMode={darkMode} aspect="aspect-[16/9]" className="mb-6" />
 
           {/* Bloco Fato */}
           <div className="mb-6 sm:mb-7">
             <div
-              className="text-[11px] font-editorial-sans font-bold uppercase tracking-[0.14em] mb-2.5"
+              className="text-[0.75rem] font-editorial-sans font-bold uppercase tracking-[0.14em] mb-2.5"
               style={{ color: cat.accent }}
             >
               Fato e contexto
@@ -191,7 +206,7 @@ export default function StoryReaderModal({
               }}
             >
               <div
-                className="text-[11px] font-editorial-sans font-bold uppercase tracking-[0.14em] mb-1.5"
+                className="text-[0.75rem] font-editorial-sans font-bold uppercase tracking-[0.14em] mb-1.5"
                 style={{ color: cat.accent }}
               >
                 Por que importa
@@ -204,7 +219,7 @@ export default function StoryReaderModal({
 
           {/* Fontes verificadas */}
           <div className="pt-5 border-t border-[#d6cfc2]">
-            <div className="text-[11px] font-editorial-sans font-bold uppercase tracking-[0.14em] mb-3 text-[#666055]">
+            <div className="text-[0.75rem] font-editorial-sans font-bold uppercase tracking-[0.14em] mb-3 text-[#666055]">
               Fontes verificadas ({story.sources?.length || 0})
             </div>
             <div className="space-y-2.5">
@@ -253,7 +268,7 @@ export default function StoryReaderModal({
                 onClick={() => onSelectStory(prevStory)}
                 className="text-left p-3.5 min-h-[52px] border border-[#d6cfc2] hover:bg-black/4 active:bg-black/8 transition-colors cursor-pointer"
               >
-                <div className="flex items-center gap-1 text-[10px] font-editorial-sans uppercase tracking-[0.12em] mb-1 text-[#666055]">
+                <div className="flex items-center gap-1 text-[0.75rem] font-editorial-sans uppercase tracking-[0.12em] mb-1 text-[#666055]">
                   <ChevronLeft className="w-3.5 h-3.5" />
                   Anterior
                 </div>
@@ -271,7 +286,7 @@ export default function StoryReaderModal({
                 onClick={() => onSelectStory(nextStory)}
                 className="text-left sm:text-right p-3.5 min-h-[52px] border border-[#d6cfc2] hover:bg-black/4 active:bg-black/8 transition-colors cursor-pointer"
               >
-                <div className="flex items-center sm:justify-end gap-1 text-[10px] font-editorial-sans uppercase tracking-[0.12em] mb-1 text-[#666055]">
+                <div className="flex items-center sm:justify-end gap-1 text-[0.75rem] font-editorial-sans uppercase tracking-[0.12em] mb-1 text-[#666055]">
                   Próxima
                   <ChevronRight className="w-3.5 h-3.5" />
                 </div>

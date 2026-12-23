@@ -137,7 +137,8 @@ export function loadEditionData() {
     throw new Error('Bloco de dados #novo-nexo-edition-data não encontrado.');
   }
   const raw = el.textContent?.trim() || '{}';
-  if (!raw || raw === '__EDITION_JSON__') {
+  // Não repetir o marcador inteiro aqui: o gerador troca todas as ocorrências pelo JSON.
+  if (!raw || raw.startsWith('__EDITION_')) {
     return { stories: [], headlines: [], discoveries: [], trends: [] };
   }
   return JSON.parse(raw);

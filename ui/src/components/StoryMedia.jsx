@@ -10,12 +10,13 @@ import { getCategoryPalette } from '../data/edition';
  */
 export default function StoryMedia({
   story,
+  darkMode = false,
   aspect = 'aspect-[16/10]',
   onClick,
   className = '',
 }) {
   const [failed, setFailed] = useState(false);
-  const pal = getCategoryPalette(story.category);
+  const pal = getCategoryPalette(story.category, darkMode ? 'dark' : 'light');
   const hasRealImage = Boolean(story.image_url) && !failed;
   const sourceName = story.sources?.[0]?.name || 'Novo Nexo';
   const shortCat = pal.short || story.category_name || 'Caderno';
@@ -40,7 +41,7 @@ export default function StoryMedia({
   return (
     <div
       onClick={onClick}
-      className={`mb-2 inline-flex items-center gap-1.5 text-[10px] font-editorial-sans uppercase tracking-[0.14em] text-[#756e62] ${onClick ? 'cursor-pointer' : ''}`}
+      className={`mb-2 inline-flex items-center gap-1.5 text-[0.75rem] font-editorial-sans uppercase tracking-[0.14em] text-[#6b655a] ${onClick ? 'cursor-pointer' : ''}`}
     >
       <span
         className="w-1.5 h-1.5 rounded-full shrink-0"

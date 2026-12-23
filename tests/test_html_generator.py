@@ -181,3 +181,22 @@ def test_atlas_broadsheet_offline_html_injection_and_safety(tmp_path: Path) -> N
     assert payload["id"] == "atlas_test_1"
     assert len(payload["stories"]) == 1
     assert payload["stories"][0]["sources"][0]["name"] == "Nature"
+
+
+def test_atlas_embeds_edition_data_only_once() -> None:
+    """O marcador repetido no código colocava o JSON dentro do script: 1 crase no texto apagava a página."""
+    cfg = load_config(Path(__file__).resolve().parent.parent)
+    now = datetime(2026, 12, 17, 12, 0, 0, tzinfo=timezone.utc)
+    story = _sample_story().model_copy(update={"body": "Use o comando `npm install` para testar."})
+    edition = Edition(
+        id="ed_crase",
+        created_at=now,
+        period_start=now - timedelta(hours=24),
+        period_end=now,
+        timezone="America/Sao_Paulo",
+        stories=[story],
+        editorial_summary="Resumo factual de teste.",
+        edition_type=EditionType.REAL,
+    )
+    html = HTMLGenerator(layout="atlas").render_html(edition, cfg.categories)
+    assert html.count("`npm install`") == 1

@@ -78,6 +78,15 @@ body {
   filter: grayscale(0%) contrast(1.02) brightness(1) sepia(0);
 }
 
+/* Contorno visível para quem navega pelo teclado */
+:focus-visible {
+  outline: 2px solid #935a12;
+  outline-offset: 3px;
+}
+html.dark :focus-visible {
+  outline-color: #e7b05f;
+}
+
 @keyframes drawerIn {
   from {
     opacity: 0;
@@ -165,7 +174,9 @@ html.dark .text-\[\#1d1c19\],
 html.dark .text-\[\#21201c\],
 html.dark .text-\[\#262420\],
 html.dark .text-\[\#2a2824\],
-html.dark .text-\[\#2c2a26\] {
+html.dark .text-\[\#2c2a26\],
+html.dark .text-\[\#2b2926\],
+html.dark .hover\:text-\[\#141413\]:hover {
   color: #efe8da !important;
 }
 html.dark .text-\[\#3a3731\],
@@ -176,6 +187,7 @@ html.dark .text-\[\#4f4a42\],
 html.dark .text-\[\#524d45\] {
   color: #d0c6b4 !important;
 }
+html.dark .text-\[\#565047\],
 html.dark .text-\[\#5c564c\],
 html.dark .text-\[\#666055\],
 html.dark .text-\[\#6b655a\],
@@ -186,7 +198,8 @@ html.dark .text-\[\#756e62\],
 html.dark .text-\[\#847c6e\] {
   color: #aca18f !important;
 }
-html.dark .text-\[\#1b2a41\] {
+html.dark .text-\[\#1b2a41\],
+html.dark .hover\:text-\[\#1b2a41\]:hover {
   color: #a9c6e8 !important;
 }
 html.dark .border-\[\#1b2a41\] {
@@ -207,8 +220,12 @@ html.dark .border-\[\#ddd6c8\],
 html.dark .border-\[\#e2dbce\] {
   border-color: #3a342c !important;
 }
-html.dark .divide-\[\#d6cfc2\] > :not(:first-child) {
+html.dark .divide-\[\#d6cfc2\] > *,
+html.dark .divide-\[\#ddd6c8\] > * {
   border-color: #3a342c !important;
+}
+html.dark .divide-\[\#141413\] > * {
+  border-color: #544c40 !important;
 }
 
 /* Botões e destaques da fonte principal no escuro */

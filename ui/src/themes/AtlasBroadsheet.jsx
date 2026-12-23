@@ -28,7 +28,7 @@ import {
   fixHeadlineBreaks,
 } from '../data/edition';
 
-function Sparkline({ points, positive, slug }) {
+function Sparkline({ points, positive, slug, darkMode }) {
   if (!Array.isArray(points) || points.length < 2) return null;
   const w = 104;
   const h = 32;
@@ -42,18 +42,18 @@ function Sparkline({ points, positive, slug }) {
   });
   const linePath = `M${coords.join(' L')}`;
   const areaPath = `${linePath} L${w},${h} L0,${h} Z`;
-  const stroke = positive ? '#1b6352' : '#a6232b';
+  const stroke = darkMode ? (positive ? '#5fd3ac' : '#ee7f86') : positive ? '#1b6352' : '#a6232b';
   const fill = positive ? 'rgba(27, 99, 82, 0.14)' : 'rgba(166, 35, 43, 0.14)';
   return (
     <svg
       viewBox={`0 0 ${w} ${h}`}
-      className="w-full h-8 overflow-visible"
+      className="block w-full h-full"
       preserveAspectRatio="none"
       aria-hidden="true"
       data-spark={slug}
     >
       <path d={areaPath} fill={fill} />
-      <path d={linePath} fill="none" stroke={stroke} strokeWidth="1.6" strokeLinejoin="round" strokeLinecap="round" />
+      <path d={linePath} fill="none" stroke={stroke} strokeWidth="1.6" vectorEffect="non-scaling-stroke" strokeLinejoin="round" strokeLinecap="round" />
     </svg>
   );
 }
@@ -63,6 +63,8 @@ export default function AtlasBroadsheet({
   fontScale,
   onDecreaseFont,
   onIncreaseFont,
+  darkMode,
+  onToggleDarkMode,
   onOpenStory,
 }) {
   const [activeCategory, setActiveCategory] = useState('all');
@@ -71,25 +73,7 @@ export default function AtlasBroadsheet({
   const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
   const [scrollProgress, setScrollProgress] = useState(0);
   const [showBackToTop, setShowBackToTop] = useState(false);
-  const [darkMode, setDarkMode] = useState(() => {
-    try {
-      const saved = window.localStorage.getItem('novo-nexo-theme');
-      if (saved === 'dark') return true;
-      if (saved === 'light') return false;
-    } catch {
-      // ignora se storage estiver indisponível
-    }
-    return false;
-  });
-
-  useEffect(() => {
-    document.documentElement.classList.toggle('dark', darkMode);
-    try {
-      window.localStorage.setItem('novo-nexo-theme', darkMode ? 'dark' : 'light');
-    } catch {
-      // ignora se storage estiver indisponível
-    }
-  }, [darkMode]);
+  const paletteFor = (slug) => getCategoryPalette(slug, darkMode ? 'dark' : 'light');
 
   const tz = edition.timezone || 'America/Sao_Paulo';
   const longDate = formatLongDateBR(edition.created_at, tz);
@@ -177,7 +161,7 @@ export default function AtlasBroadsheet({
 
       {/* Faixa superior institucional (desktop) */}
       <div className="hidden md:block border-b border-[#cbc2af] bg-[#efe9dc]">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-2 flex items-center justify-between gap-4 text-[11px] font-editorial-sans tracking-[0.06em] uppercase text-[#565047]">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-2 flex items-center justify-between gap-4 text-[0.75rem] font-editorial-sans tracking-[0.06em] uppercase text-[#565047]">
           <div className="flex items-center gap-3">
             <span className="font-semibold text-[#1b2a41]">{longDate}</span>
             <span className="text-[#a89f8e]">|</span>
@@ -198,7 +182,7 @@ export default function AtlasBroadsheet({
                       ? `./${selected}.html`
                       : `./editions/${selected}.html`;
                   }}
-                  className="bg-[#faf6ee] border border-[#c8bfad] px-2 h-6 text-[10px] font-editorial-sans font-semibold normal-case tracking-normal text-[#141413] focus:outline-none focus:border-[#141413] cursor-pointer"
+                  className="bg-[#faf6ee] border border-[#c8bfad] px-2 h-6 text-[0.75rem] font-editorial-sans font-semibold normal-case tracking-normal text-[#141413] focus:outline-none focus:border-[#141413] cursor-pointer"
                 >
                   {edition.metadata.archive.map((item, i) => (
                     <option key={item.date} value={item.date}>
@@ -217,7 +201,7 @@ export default function AtlasBroadsheet({
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Buscar na edição..."
                 aria-label="Buscar matérias nesta edição"
-                className="w-full bg-[#faf6ee] border border-[#c8bfad] pl-6 pr-6 h-6 text-[10.5px] font-editorial-sans normal-case tracking-normal text-[#141413] placeholder:text-[#847c6e] focus:outline-none focus:border-[#141413]"
+                className="w-full bg-[#faf6ee] border border-[#c8bfad] pl-6 pr-6 h-6 text-[0.75rem] font-editorial-sans normal-case tracking-normal text-[#141413] placeholder:text-[#847c6e] focus:outline-none focus:border-[#141413]"
               />
               {query && (
                 <button
@@ -242,7 +226,7 @@ export default function AtlasBroadsheet({
               >
                 <Minus className="w-3 h-3" />
               </button>
-              <span className="font-editorial-mono text-[10px] w-8 text-center">
+              <span className="font-editorial-mono text-[0.75rem] w-8 text-center">
                 {Math.round(fontScale * 100)}%
               </span>
               <button
@@ -267,10 +251,10 @@ export default function AtlasBroadsheet({
               <button
                 type="button"
                 id="btn-theme-toggle"
-                onClick={() => setDarkMode((prev) => !prev)}
+                onClick={onToggleDarkMode}
                 aria-label={darkMode ? 'Ativar modo claro' : 'Ativar modo escuro'}
                 title={darkMode ? 'Modo claro' : 'Modo escuro'}
-                className="inline-flex items-center gap-1 h-6 px-2 hover:bg-black/8 rounded cursor-pointer ml-1 text-[10px] font-editorial-sans font-semibold"
+                className="inline-flex items-center gap-1 h-6 px-2 hover:bg-black/8 rounded cursor-pointer ml-1 text-[0.75rem] font-editorial-sans font-semibold"
               >
                 {darkMode ? <Sun className="w-3 h-3" /> : <Moon className="w-3 h-3" />}
                 <span>{darkMode ? 'Claro' : 'Escuro'}</span>
@@ -313,7 +297,7 @@ export default function AtlasBroadsheet({
           <div className="flex items-center gap-0.5 -mr-2">
             <button
               type="button"
-              onClick={() => setDarkMode((prev) => !prev)}
+              onClick={onToggleDarkMode}
               aria-label={darkMode ? 'Ativar modo claro' : 'Ativar modo escuro'}
               className="w-10 h-10 inline-flex items-center justify-center rounded-full active:bg-black/10 text-[#141413] cursor-pointer"
             >
@@ -365,26 +349,29 @@ export default function AtlasBroadsheet({
           <div className="text-center">
             <div className="flex items-center justify-center gap-2 sm:gap-3 mb-1.5 md:mb-2">
               <span className="h-px w-6 sm:w-16 bg-[#9c9280]" />
-              <span className="text-[10px] sm:text-[11px] font-editorial-sans uppercase tracking-[0.2em] sm:tracking-[0.26em] text-[#666055] font-semibold">
+              <span className="text-[0.75rem] sm:text-[0.75rem] font-editorial-sans uppercase tracking-[0.12em] sm:tracking-[0.26em] text-[#666055] font-semibold">
                 Curadoria Factual Sem Política
               </span>
               <span className="h-px w-6 sm:w-16 bg-[#9c9280]" />
             </div>
-            <h1
-              onClick={() => {
-                if (window.location.pathname.includes('/editions/')) {
-                  window.location.href = '../index.html';
-                } else {
-                  handleSelectCategory('all');
-                  window.scrollTo({ top: 0, behavior: 'smooth' });
-                }
-              }}
-              title="Ir para a edição atual"
-              className="hidden md:block font-editorial-display text-6xl lg:text-7xl font-bold tracking-[0.06em] leading-none text-[#141413] cursor-pointer hover:opacity-80 transition-opacity"
-            >
-              NOVO NEXO
+            <h1 className="hidden md:block font-editorial-display text-6xl lg:text-7xl font-bold tracking-[0.06em] leading-none text-[#141413]">
+              <button
+                type="button"
+                onClick={() => {
+                  if (window.location.pathname.includes('/editions/')) {
+                    window.location.href = '../index.html';
+                  } else {
+                    handleSelectCategory('all');
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                  }
+                }}
+                title="Ir para a edição atual"
+                className="tracking-[0.06em] cursor-pointer hover:opacity-80 transition-opacity"
+              >
+                NOVO NEXO
+              </button>
             </h1>
-            <div className="md:hidden text-[11px] font-editorial-sans font-semibold uppercase tracking-[0.1em] text-[#1b2a41] mb-1">
+            <div className="md:hidden text-[0.75rem] font-editorial-sans font-semibold uppercase tracking-[0.1em] text-[#1b2a41] mb-1">
               {longDate} · {allStories.length} matérias
             </div>
             <p className="mt-1.5 md:mt-2.5 text-xs sm:text-sm font-editorial-serif italic text-[#4d4840] max-w-xl mx-auto">
@@ -412,7 +399,7 @@ export default function AtlasBroadsheet({
               Capa ({allStories.length})
             </button>
             {sections.map((sec) => {
-              const pal = getCategoryPalette(sec.slug, darkMode ? 'dark' : 'light');
+              const pal = paletteFor(sec.slug);
               const active = activeCategory === sec.slug;
               return (
                 <button
@@ -437,7 +424,7 @@ export default function AtlasBroadsheet({
               );
             })}
             {hasRadar && (() => {
-              const radarPal = getCategoryPalette('radar', darkMode ? 'dark' : 'light');
+              const radarPal = paletteFor('radar');
               return (
                 <a
                   href="#atlas-radar"
@@ -471,7 +458,7 @@ export default function AtlasBroadsheet({
             aria-label="Portfólio financeiro (Yahoo Finance)"
             className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-4"
           >
-            <div className="border-b border-[#cbc2af] pb-3.5 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-1.5">
+            <div className="-mx-4 px-4 sm:-mx-6 sm:px-6 md:mx-0 md:px-0 border-b border-[#cbc2af] pb-3.5 flex overflow-x-auto no-scrollbar md:grid md:grid-cols-4 lg:grid-cols-6 gap-1.5">
               {headerQuotes.map((q) => {
                 const up = q.change_pct > 0;
                 const down = q.change_pct < 0;
@@ -483,31 +470,29 @@ export default function AtlasBroadsheet({
                     href={q.url || 'https://finance.yahoo.com/'}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group px-2.5 py-2 bg-[#faf6ee] border border-[#cbc2af] border-t-2 hover:border-[#935a12] transition-colors flex flex-col justify-between gap-1 min-w-0"
+                    className="group w-[10.5rem] shrink-0 md:w-auto px-2.5 py-2 bg-[#faf6ee] border border-[#cbc2af] border-t-2 hover:border-[#935a12] transition-colors flex flex-col justify-between gap-1 min-w-0"
                     style={{
                       borderTopColor: up ? '#1b6352' : down ? '#a6232b' : '#935a12',
                     }}
                   >
-                    <div className="flex items-center justify-between gap-1 min-w-0">
-                      <span className="text-[9.5px] font-editorial-sans font-bold uppercase tracking-[0.06em] text-[#141413] truncate group-hover:text-[#935a12]">
-                        {q.label.replace(/\s*\([^)]*\)/, '')}
-                      </span>
+                    <div className="text-[0.75rem] font-editorial-sans font-bold uppercase tracking-[0.06em] text-[#141413] truncate group-hover:text-[#935a12]">
+                      {q.label.replace(/\s*\([^)]*\)/, '')}
+                    </div>
+                    {Array.isArray(q.sparkline) && q.sparkline.length >= 2 && (
+                      <div className="h-6">
+                        <Sparkline points={q.sparkline} positive={q.change_pct >= 0} slug={q.slug} darkMode={darkMode} />
+                      </div>
+                    )}
+                    <div className="flex items-baseline justify-between gap-1.5 min-w-0 text-[0.75rem] font-editorial-mono tabular-nums">
+                      <span className="font-bold text-[#141413] truncate">{q.value}</span>
                       <span
                         className={[
-                          'text-[9px] font-editorial-mono font-semibold tabular-nums shrink-0',
+                          'font-semibold shrink-0',
                           up ? 'text-[#1b6352]' : down ? 'text-[#a6232b]' : 'text-[#666055]',
                         ].join(' ')}
                       >
                         {up ? '▲' : down ? '▼' : '•'} {pctStr}
                       </span>
-                    </div>
-                    {Array.isArray(q.sparkline) && q.sparkline.length >= 2 && (
-                      <div className="h-5 overflow-hidden">
-                        <Sparkline points={q.sparkline} positive={q.change_pct >= 0} slug={q.slug} />
-                      </div>
-                    )}
-                    <div className="text-[11.5px] font-editorial-mono font-bold text-[#141413] tabular-nums truncate leading-none">
-                      {q.value}
                     </div>
                   </a>
                 );
@@ -535,7 +520,7 @@ export default function AtlasBroadsheet({
               <section aria-label="Primeira página" className="pb-8 md:pb-10 border-b-[2px] md:border-b-[3px] border-[#141413]">
                 {(leadStory || edition.editorial_summary) && (
                   <div className="mb-6 md:mb-7 py-3.5 px-4 sm:px-5 bg-[#faf6ee] border-y border-[#cbc2af] flex flex-col md:flex-row md:items-baseline gap-1.5 md:gap-5">
-                    <span className="text-[10px] font-editorial-sans font-bold uppercase tracking-[0.2em] text-[#8b1e24] shrink-0">
+                    <span className="text-[0.75rem] font-editorial-sans font-bold uppercase tracking-[0.2em] text-[#8b1e24] shrink-0">
                       Destaque dessa edição
                     </span>
                     {leadStory ? (
@@ -547,8 +532,8 @@ export default function AtlasBroadsheet({
                         <strong className="font-semibold text-[#141413]">
                           {fixHeadlineBreaks(leadStory.headline)}
                         </strong>
-                        <span className="ml-2 font-editorial-sans text-[10px] uppercase tracking-[0.12em] text-[#6e675b]">
-                          {leadStory.category_name || getCategoryPalette(leadStory.category).label}
+                        <span className="block sm:inline sm:ml-2 font-editorial-sans text-[0.75rem] uppercase tracking-[0.12em] text-[#6e675b]">
+                          {leadStory.category_name || paletteFor(leadStory.category).label}
                         </span>
                         {(leadStory.subtitle || leadStory.why_it_matters) && (
                           <span className="block text-[0.88rem] text-[#4d4840] mt-0.5">
@@ -568,10 +553,10 @@ export default function AtlasBroadsheet({
                   {/* Manchete principal */}
                   <article className="lg:col-span-7 lg:pr-9 lg:border-r border-[#cbc2af]">
                     {(() => {
-                      const pal = getCategoryPalette(leadStory.category);
+                      const pal = paletteFor(leadStory.category);
                       return (
                         <>
-                          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 mb-2.5 sm:mb-3 text-[11px] font-editorial-sans">
+                          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 mb-2.5 sm:mb-3 text-[0.75rem] font-editorial-sans">
                             <span
                               className="font-bold uppercase tracking-[0.15em]"
                               style={{ color: pal.accent }}
@@ -580,11 +565,10 @@ export default function AtlasBroadsheet({
                             </span>
                           </div>
 
-                          <h2
-                            onClick={() => onOpenStory(leadStory)}
-                            className="font-editorial-display text-[1.8rem] sm:text-[2.3rem] lg:text-[2.65rem] font-bold leading-[1.12] sm:leading-[1.09] tracking-[-0.015em] text-[#141413] hover:text-[#1b2a41] transition-colors cursor-pointer mb-3.5 sm:mb-4 text-balance break-words"
-                          >
-                            {fixHeadlineBreaks(leadStory.headline)}
+                          <h2 className="font-editorial-display text-[1.8rem] sm:text-[2.3rem] lg:text-[2.65rem] font-bold leading-[1.12] sm:leading-[1.09] tracking-[-0.015em] text-[#141413] hover:text-[#1b2a41] transition-colors mb-3.5 sm:mb-4 break-words">
+                            <button type="button" onClick={() => onOpenStory(leadStory)} className="text-left text-balance cursor-pointer">
+                              {fixHeadlineBreaks(leadStory.headline)}
+                            </button>
                           </h2>
 
                           {leadStory.subtitle && (
@@ -595,6 +579,7 @@ export default function AtlasBroadsheet({
 
                           <StoryMedia
                             story={leadStory}
+                            darkMode={darkMode}
                             aspect="aspect-[16/9]"
                             onClick={() => onOpenStory(leadStory)}
                             className="mb-5"
@@ -610,7 +595,7 @@ export default function AtlasBroadsheet({
                               style={{ backgroundColor: pal.bg, borderLeftColor: pal.accent }}
                             >
                               <div
-                                className="text-[10px] font-editorial-sans font-bold uppercase tracking-[0.18em] mb-1.5"
+                                className="text-[0.75rem] font-editorial-sans font-bold uppercase tracking-[0.18em] mb-1.5"
                                 style={{ color: pal.accent }}
                               >
                                 Por que importa
@@ -630,7 +615,7 @@ export default function AtlasBroadsheet({
                                   target="_blank"
                                   rel="noopener noreferrer"
                                   className={[
-                                    'inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[38px] font-bold uppercase tracking-[0.08em] text-[11px] transition-colors',
+                                    'inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[38px] font-bold uppercase tracking-[0.08em] text-[0.75rem] transition-colors',
                                     i === 0
                                       ? 'bg-[#1b2a41] text-[#faf6ee] hover:bg-[#141413]'
                                       : 'border border-[#1b2a41]/35 bg-[#faf6ee] text-[#1b2a41] hover:bg-[#1b2a41] hover:text-[#faf6ee]',
@@ -639,7 +624,7 @@ export default function AtlasBroadsheet({
                                   <span>{i === 0 ? `Ler na fonte: ${src.name}` : src.name}</span>
                                   <span
                                     className={[
-                                      'text-[10px] font-editorial-mono',
+                                      'text-[0.75rem] font-editorial-mono',
                                       i === 0 ? 'text-[#d8d0bf]' : 'text-[#6e675a]',
                                     ].join(' ')}
                                   >
@@ -653,7 +638,7 @@ export default function AtlasBroadsheet({
                             <button
                               type="button"
                               onClick={() => onOpenStory(leadStory)}
-                              className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.12em] text-[#141413] border-b border-[#141413] py-1 hover:opacity-70 cursor-pointer"
+                              className="inline-flex items-center gap-1.5 text-[0.75rem] font-bold uppercase tracking-[0.12em] text-[#141413] border-b border-[#141413] py-1 hover:opacity-70 cursor-pointer"
                             >
                               Abrir leitura completa
                               <Clock className="w-3 h-3" />
@@ -667,17 +652,17 @@ export default function AtlasBroadsheet({
                   {/* Destaques numerados */}
                   <aside className="lg:col-span-5 lg:pl-9 flex flex-col pt-2 lg:pt-0 border-t lg:border-t-0 border-[#141413]">
                     <div className="flex items-center justify-between border-b border-[#141413] pb-2 mb-4 sm:mb-5">
-                      <span className="text-[11px] font-editorial-sans font-bold uppercase tracking-[0.18em] text-[#141413]">
+                      <span className="text-[0.75rem] font-editorial-sans font-bold uppercase tracking-[0.18em] text-[#141413]">
                         Destaques do dia
                       </span>
-                      <span className="text-[11px] font-editorial-mono text-[#666055]">
+                      <span className="text-[0.75rem] font-editorial-mono text-[#666055]">
                         01 a 0{secondaryHeadlines.length}
                       </span>
                     </div>
 
                     <div className="divide-y divide-[#d6cfc2] flex-1">
                       {secondaryHeadlines.map((story, idx) => {
-                        const pal = getCategoryPalette(story.category);
+                        const pal = paletteFor(story.category);
                         return (
                           <article
                             key={story.id}
@@ -693,18 +678,21 @@ export default function AtlasBroadsheet({
                               </span>
                               <div className="min-w-0">
                                 <div
-                                  className="text-[10px] font-editorial-sans font-bold uppercase tracking-[0.14em] mb-1"
+                                  className="text-[0.75rem] font-editorial-sans font-bold uppercase tracking-[0.14em] mb-1"
                                   style={{ color: pal.accent }}
                                 >
                                   {story.category_name || pal.label}
                                 </div>
-                                <h3 className="font-editorial-display text-[1.12rem] sm:text-[1.16rem] font-bold leading-[1.24] text-[#141413] group-hover:underline decoration-1 underline-offset-4 mb-1.5 text-balance break-words">
-                                  {fixHeadlineBreaks(story.headline)}
+                                <h3 className="font-editorial-display text-[1.12rem] sm:text-[1.16rem] font-bold leading-[1.24] text-[#141413] group-hover:underline decoration-1 underline-offset-4 mb-1.5 break-words">
+                                  {/* O clique sobe para o <article>, que abre a leitura */}
+                                  <button type="button" className="text-left text-balance cursor-pointer">
+                                    {fixHeadlineBreaks(story.headline)}
+                                  </button>
                                 </h3>
                                 <p className="font-editorial-serif text-[0.88rem] leading-relaxed text-[#4f4a42] line-clamp-2 mb-2">
                                   {story.subtitle || story.body}
                                 </p>
-                                <div className="flex flex-wrap items-center gap-2 text-[11px] font-editorial-sans text-[#6b655a]">
+                                <div className="flex flex-wrap items-center gap-2 text-[0.75rem] font-editorial-sans text-[#6b655a]">
                                   <span>{(story.sources || []).map((s) => s.name).join(', ')}</span>
                                   <span>·</span>
                                   <span>{estimateReadMinutes(story)} min</span>
@@ -743,7 +731,7 @@ export default function AtlasBroadsheet({
             {/* CADERNOS */}
             <div className="divide-y-[2px] divide-[#141413]">
               {filteredSections.map((sec) => {
-                const pal = getCategoryPalette(sec.slug);
+                const pal = paletteFor(sec.slug);
                 const hasFolhinha = sec.slug === 'catholic' && Boolean(edition.metadata?.folhinha_catolica);
                 return (
                   <section key={sec.slug} id={`sec-${sec.slug}`} className="py-8 sm:py-10">
@@ -760,13 +748,13 @@ export default function AtlasBroadsheet({
                           {sec.name}
                         </h2>
                       </div>
-                      <span className="text-[10px] sm:text-[11px] font-editorial-mono uppercase tracking-[0.12em] text-[#666055] shrink-0">
+                      <span className="text-[0.75rem] sm:text-[0.75rem] font-editorial-mono uppercase tracking-[0.12em] text-[#666055] shrink-0">
                         {sec.stories.length} {sec.stories.length === 1 ? 'registro' : 'registros'}
                       </span>
                     </div>
 
                     <div className={hasFolhinha ? 'flex flex-col lg:flex-row gap-8 items-start' : ''}>
-                      {hasFolhinha && <FolhinhaCatolica data={edition.metadata.folhinha_catolica} />}
+                      {hasFolhinha && <FolhinhaCatolica data={edition.metadata.folhinha_catolica} darkMode={darkMode} />}
                       <div
                         className={
                           hasFolhinha
@@ -784,7 +772,7 @@ export default function AtlasBroadsheet({
                               isBorderLeftLg ? 'lg:border-l lg:border-[#d6cfc2] lg:pl-8' : '',
                             ].join(' ')}
                           >
-                            <div className="flex items-center justify-end gap-2 mb-2 text-[10px] font-editorial-sans">
+                            <div className="flex items-center justify-end gap-2 mb-2 text-[0.75rem] font-editorial-sans">
                               <span className="font-editorial-mono text-[#736c5f]">
                                 {story.published_at ? formatDateBR(story.published_at, tz) : 'S/ data'}
                               </span>
@@ -792,16 +780,16 @@ export default function AtlasBroadsheet({
 
                             <StoryMedia
                               story={story}
+                              darkMode={darkMode}
                               aspect="aspect-[16/10]"
                               onClick={() => onOpenStory(story)}
                               className="mb-3"
                             />
 
-                            <h3
-                              onClick={() => onOpenStory(story)}
-                              className="font-editorial-display text-[1.24rem] sm:text-[1.28rem] font-bold leading-[1.23] text-[#141413] group-hover:underline decoration-1 underline-offset-4 cursor-pointer mb-2.5 text-balance break-words"
-                            >
-                              {fixHeadlineBreaks(story.headline)}
+                            <h3 className="font-editorial-display text-[1.24rem] sm:text-[1.28rem] font-bold leading-[1.23] text-[#141413] group-hover:underline decoration-1 underline-offset-4 mb-2.5 break-words">
+                              <button type="button" onClick={() => onOpenStory(story)} className="text-left text-balance cursor-pointer">
+                                {fixHeadlineBreaks(story.headline)}
+                              </button>
                             </h3>
 
                             <p className="font-editorial-serif text-[0.92rem] leading-[1.62] text-[#3c3832] mb-3.5 line-clamp-4 flex-1">
@@ -814,7 +802,7 @@ export default function AtlasBroadsheet({
                                 style={{ borderLeftColor: pal.accent, backgroundColor: pal.bg }}
                               >
                                 <span
-                                  className="font-bold uppercase tracking-[0.06em] text-[10px] mr-1.5"
+                                  className="font-bold uppercase tracking-[0.06em] text-[0.75rem] mr-1.5"
                                   style={{ color: pal.accent }}
                                 >
                                   Impacto:
@@ -823,7 +811,7 @@ export default function AtlasBroadsheet({
                               </div>
                             )}
 
-                            <div className="mt-auto pt-3 border-t border-[#ddd6c8] flex items-center justify-between gap-2.5 text-[11px] font-editorial-sans">
+                            <div className="mt-auto pt-3 border-t border-[#ddd6c8] flex items-center justify-between gap-2.5 text-[0.75rem] font-editorial-sans">
                               <div className="flex flex-wrap items-center gap-1.5 min-w-0">
                                 {(story.sources || []).slice(0, 2).map((src, sIdx) => (
                                   <a
@@ -846,7 +834,7 @@ export default function AtlasBroadsheet({
                               <button
                                 type="button"
                                 onClick={() => onOpenStory(story)}
-                                className="shrink-0 font-bold uppercase tracking-[0.1em] text-[10px] text-[#141413] hover:opacity-65 cursor-pointer py-1.5 px-1"
+                                className="shrink-0 font-bold uppercase tracking-[0.1em] text-[0.75rem] text-[#141413] hover:opacity-65 cursor-pointer py-1.5 px-1"
                               >
                                 Resumo →
                               </button>
@@ -900,7 +888,7 @@ export default function AtlasBroadsheet({
                       </div>
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                         {edition.discoveries.map((disc, idx) => {
-                          const pal = getCategoryPalette(disc.category);
+                          const pal = paletteFor(disc.category);
                           return (
                             <div
                               key={idx}
@@ -908,7 +896,7 @@ export default function AtlasBroadsheet({
                               style={{ borderLeftColor: pal.accent }}
                             >
                               <div
-                                className="text-[10px] font-editorial-sans font-bold uppercase tracking-[0.14em] mb-1"
+                                className="text-[0.75rem] font-editorial-sans font-bold uppercase tracking-[0.14em] mb-1"
                                 style={{ color: pal.accent }}
                               >
                                 {disc.category_name || pal.label}
@@ -924,7 +912,7 @@ export default function AtlasBroadsheet({
                                   href={disc.source_url}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[32px] text-[11px] font-editorial-sans font-bold border border-[#1b2a41] text-[#1b2a41] hover:bg-[#1b2a41] hover:text-[#faf6ee] transition-colors"
+                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[32px] text-[0.75rem] font-editorial-sans font-bold border border-[#1b2a41] text-[#1b2a41] hover:bg-[#1b2a41] hover:text-[#faf6ee] transition-colors"
                                 >
                                   <span>Ler na fonte: {disc.source_name}</span>
                                   <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
@@ -953,7 +941,7 @@ export default function AtlasBroadsheet({
                             </h3>
                             <dl className="space-y-2.5 text-[0.89rem] leading-relaxed">
                               <div>
-                                <dt className="inline font-editorial-sans font-bold uppercase text-[10px] tracking-[0.12em] text-[#1b6352] mr-2">
+                                <dt className="inline font-editorial-sans font-bold uppercase text-[0.75rem] tracking-[0.12em] text-[#1b6352] mr-2">
                                   Fato:
                                 </dt>
                                 <dd className="inline font-editorial-serif text-[#2a2824]">
@@ -961,7 +949,7 @@ export default function AtlasBroadsheet({
                                 </dd>
                               </div>
                               <div>
-                                <dt className="inline font-editorial-sans font-bold uppercase text-[10px] tracking-[0.12em] text-[#184e77] mr-2">
+                                <dt className="inline font-editorial-sans font-bold uppercase text-[0.75rem] tracking-[0.12em] text-[#184e77] mr-2">
                                   Análise:
                                 </dt>
                                 <dd className="inline font-editorial-serif text-[#2a2824]">
@@ -969,7 +957,7 @@ export default function AtlasBroadsheet({
                                 </dd>
                               </div>
                               <div className="pt-2 border-t border-[#e2dbce]">
-                                <dt className="inline font-editorial-sans font-bold uppercase text-[10px] tracking-[0.12em] text-[#935a12] mr-2">
+                                <dt className="inline font-editorial-sans font-bold uppercase text-[0.75rem] tracking-[0.12em] text-[#935a12] mr-2">
                                   Implicação prática:
                                 </dt>
                                 <dd className="inline font-editorial-serif text-[#2a2824]">
@@ -989,7 +977,7 @@ export default function AtlasBroadsheet({
         )}
 
         {/* Rodapé limpo (sem página de expediente) */}
-        <footer className="mt-8 pt-5 border-t border-[#cbc2af] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-[11px] font-editorial-sans text-[#666055]">
+        <footer className="mt-8 pt-5 border-t border-[#cbc2af] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-[0.75rem] font-editorial-sans text-[#666055]">
           <span className="font-semibold tracking-[0.12em] uppercase text-[#141413]">
             Novo Nexo · {formatDateBR(edition.created_at, tz)}
           </span>
@@ -1032,7 +1020,7 @@ export default function AtlasBroadsheet({
             >
               <Minus className="w-3.5 h-3.5" />
             </button>
-            <span className="text-[11px] font-editorial-mono w-9 text-center">
+            <span className="text-[0.75rem] font-editorial-mono w-9 text-center">
               {Math.round(fontScale * 100)}%
             </span>
             <button
@@ -1092,7 +1080,7 @@ export default function AtlasBroadsheet({
                 <div className="font-editorial-display text-xl font-bold tracking-[0.06em]">
                   NOVO NEXO
                 </div>
-                <div className="text-[11px] font-editorial-sans text-[#666055]">
+                <div className="text-[0.75rem] font-editorial-sans text-[#666055]">
                   {longDate}
                 </div>
               </div>
@@ -1109,7 +1097,7 @@ export default function AtlasBroadsheet({
             {Array.isArray(edition.metadata?.archive) && edition.metadata.archive.length > 0 && (
               <div className="px-4 py-3 border-b border-[#cbc2af] bg-[#f5f0e6]">
                 <label className="block">
-                  <span className="block text-[10px] font-editorial-sans font-bold uppercase tracking-[0.14em] text-[#666055] mb-1.5">
+                  <span className="block text-[0.75rem] font-editorial-sans font-bold uppercase tracking-[0.14em] text-[#666055] mb-1.5">
                     Edições anteriores
                   </span>
                   <select
@@ -1151,7 +1139,7 @@ export default function AtlasBroadsheet({
               </button>
 
               {sections.map((sec) => {
-                const pal = getCategoryPalette(sec.slug);
+                const pal = paletteFor(sec.slug);
                 const active = activeCategory === sec.slug;
                 return (
                   <button
@@ -1162,7 +1150,7 @@ export default function AtlasBroadsheet({
                       'w-full flex items-center justify-between px-3 py-3 text-left text-sm font-editorial-sans rounded transition-colors cursor-pointer',
                       active ? 'bg-black/8 font-semibold' : 'active:bg-black/6',
                     ].join(' ')}
-                    style={{ color: active ? pal.accent : '#1f1d1a' }}
+                    style={{ color: active ? pal.accent : darkMode ? '#efe8da' : '#1f1d1a' }}
                   >
                     <span className="flex items-center gap-2.5 min-w-0">
                       <span
@@ -1195,7 +1183,7 @@ export default function AtlasBroadsheet({
               )}
             </nav>
 
-            <div className="px-5 pt-3 border-t border-[#d6cfc2] flex items-center justify-between text-[11px] font-editorial-sans text-[#666055]">
+            <div className="px-5 pt-3 border-t border-[#d6cfc2] flex items-center justify-between text-[0.75rem] font-editorial-sans text-[#666055]">
               <span className="inline-flex items-center gap-1.5 text-[#1b6352] font-semibold">
                 <ShieldCheck className="w-3.5 h-3.5" />
                 Sem política
