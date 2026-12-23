@@ -19,7 +19,7 @@ on:
         default: false
         type: boolean
       deploy_only:
-        description: "Apenas recompilar e publicar no FTP sem coletar novamente"
+        description: "Apenas recompilar e publicar via SSH/rsync sem coletar novamente"
         required: false
         default: false
         type: boolean
@@ -74,14 +74,14 @@ jobs:
           TARGET="editions/${TODAY}.json"
 
           if [ "$DEPLOY_ONLY" = "true" ]; then
-            echo "Modo deploy_only ativo: pulando coleta e commit, executando build e deploy FTP."
+            echo "Modo deploy_only ativo: pulando coleta e commit, executando build e deploy SSH/rsync."
             echo "skip=false" >> "$GITHUB_OUTPUT"
             echo "skip_commit=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
           if [ -f "$TARGET" ] && [ "$FORCE" != "true" ]; then
-            echo "Edição ${TARGET} já existe. Pulando coleta, commit e deploy FTP."
+            echo "Edição ${TARGET} já existe. Pulando coleta, commit e deploy SSH/rsync."
             echo "skip=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
