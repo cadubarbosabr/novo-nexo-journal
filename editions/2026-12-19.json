@@ -6,32 +6,6 @@
   "timezone": "America/Sao_Paulo",
   "stories": [
     {
-      "id": "c30e1b9b15ec09af",
-      "headline": "2027: a nova (des)ordem mundial e os velhos desafios",
-      "subtitle": "O mundo chega a 2027 com instrumentos extraordinários para enfrentar seus problemas e uma inquietante incapacidade política de fazê-lo.",
-      "body": "Nunca dispusemos de tantos conhecimentos científicos, recursos tecnológicos e possibilidades de comunicação. Tampouco parece faltar dinheiro quando se trata de financiar guerras, disputar mercados ou produzir novas gerações de máquinas inteligentes. Para outras finalidades, contudo, os recursos parecem sempre escassos. Leia tudo",
-      "why_it_matters": "",
-      "category": "catholic",
-      "category_name": "Religião católica",
-      "published_at": "2026-12-19T07:37:13Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "Vatican News (Português)",
-          "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/2027-nova-des-ordem-mundial-velhos-desafios.html",
-          "domain": "vaticannews.va",
-          "quality": "A",
-          "published_at": "2026-12-19T07:37:13Z"
-        }
-      ],
-      "confidence_level": "média",
-      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
-      "editorial_score": 80.4,
-      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/10/12/Youth-4-Climate-2023-giovani-ambiente-manifestazione-proteste.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
       "id": "2c3d4d2c26da17cf",
       "headline": "River Plate goleia Belgrano e é campeão na Argentina com golaço de ex-Botafogo e confusão; vídeo",
       "subtitle": "River Plate 4 x 0 Belgrano | Melhores Momentos | Trofeo de Campeones 2026 O River Plate fechou o ano de 2026 com chave de ouro e levantou sua segunda taça num intervalo de sete dias.",
@@ -1053,32 +1027,6 @@
       "is_demo": false
     },
     {
-      "id": "755d27fb3e466fa3",
-      "headline": "CNI, CNC, CNA e CNT: Adiamento da tributária contribui para transição mais segura",
-      "subtitle": "",
-      "body": "Na avaliação das entidades, a decisão anunciada hoje pela Fazenda contribui para mitigar riscos e evitar prejuízos às atividades produtivas já nos primeiros dias de 2027 The post CNI, CNC, CNA e CNT: Adiamento da tributária contribui para transição mais segura appeared first on InfoMoney .",
-      "why_it_matters": "",
-      "category": "markets",
-      "category_name": "Mercados e negócios",
-      "published_at": "2026-12-19T21:25:00Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/cni-cnc-cna-e-cnt-adiamento-da-tributaria-contribui-para-transicao-mais-segura",
-          "domain": "infomoney.com.br",
-          "quality": "B",
-          "published_at": "2026-12-19T21:25:00Z"
-        }
-      ],
-      "confidence_level": "limitada",
-      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
-      "editorial_score": 73.7,
-      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/09/Industria.jpg?fit=300%2C200&quality=70&strip=all",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
       "id": "a4efaf03386fb80b",
       "headline": "Revisão: Com Dune Parte III, temos uma trilogia de ficção científica para sempre",
       "subtitle": "",
@@ -1158,32 +1106,6 @@
     }
   ],
   "headlines": [
-    {
-      "id": "c30e1b9b15ec09af",
-      "headline": "2027: a nova (des)ordem mundial e os velhos desafios",
-      "subtitle": "O mundo chega a 2027 com instrumentos extraordinários para enfrentar seus problemas e uma inquietante incapacidade política de fazê-lo.",
-      "body": "Nunca dispusemos de tantos conhecimentos científicos, recursos tecnológicos e possibilidades de comunicação. Tampouco parece faltar dinheiro quando se trata de financiar guerras, disputar mercados ou produzir novas gerações de máquinas inteligentes. Para outras finalidades, contudo, os recursos parecem sempre escassos. Leia tudo",
-      "why_it_matters": "",
-      "category": "catholic",
-      "category_name": "Religião católica",
-      "published_at": "2026-12-19T07:37:13Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "Vatican News (Português)",
-          "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/2027-nova-des-ordem-mundial-velhos-desafios.html",
-          "domain": "vaticannews.va",
-          "quality": "A",
-          "published_at": "2026-12-19T07:37:13Z"
-        }
-      ],
-      "confidence_level": "média",
-      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
-      "editorial_score": 80.4,
-      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/10/12/Youth-4-Climate-2023-giovani-ambiente-manifestazione-proteste.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
     {
       "id": "2c3d4d2c26da17cf",
       "headline": "River Plate goleia Belgrano e é campeão na Argentina com golaço de ex-Botafogo e confusão; vídeo",
@@ -1287,9 +1209,35 @@
       "image_url": "https://s2-ge.glbimg.com/wJDzWoUIwsvxP6wBxtqf5Bpwjdw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/u/mtmCpSQC249IhdjbZnfQ/gemini-generated-image-aefd9f0e50244578.jpeg",
       "ai_synthesized": false,
       "is_demo": false
+    },
+    {
+      "id": "8fdbab32b3bcf7fc",
+      "headline": "Medina recebe troféu do tetra mundial ao som de \"o campeão voltou\" e se emociona; assista",
+      "subtitle": "",
+      "body": "\"O campeão voltou!\", canta torcida após título de Gabriel Medina na WSL Quase seis horas depois de assegurar o tetracampeonato mundial de surfe, Gabriel Medina levantou, na noite deste sábado (tarde no horário do Havaí), o troféu de 2026 da WSL. Ele foi bastante saudado, aos gritos de \"o campeão voltou\", pelo público brasileiro que vibrava sem parar na areia da Praia de Pipeline, no Havaí.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-20T00:36:31Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/surfe/wsl/noticia/2026/12/19/gabriel-medina-recebe-trofeu-do-tetra-mundial-ao-som-de-o-campeao-voltou-e-se-emociona-no-havai-assista.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T00:36:31Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.0,
+      "image_url": "https://s2-ge.glbimg.com/Omv0z6kgELASi-H9tslBLDqQF1c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/N/CikSBVQqqaPukTBUq9Qw/gabriel-medina-26pipect-m3a9549-tony-heff.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
     }
   ],
-  "editorial_summary": "2027: a nova (des)ordem mundial e os velhos desafios (Religião católica, score 80,4). O mundo chega a 2027 com instrumentos extraordinários para enfrentar seus problemas e uma inquietante incapacidade política de fazê-lo.",
+  "editorial_summary": "River Plate goleia Belgrano e é campeão na Argentina com golaço de ex-Botafogo e confusão; vídeo (Esportes e entretenimento, score 80,2). River Plate 4 x 0 Belgrano | Melhores Momentos | Trofeo de Campeones 2026 O River Plate fechou o ano de 2026 com chave de ouro e levantou sua segunda taça num intervalo de sete dias.",
   "trends": [],
   "discoveries": [
     {

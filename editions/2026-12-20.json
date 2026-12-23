@@ -6,32 +6,6 @@
   "timezone": "America/Sao_Paulo",
   "stories": [
     {
-      "id": "c248e01193a877e6",
-      "headline": "Ucrânia: igreja destruída em Zaporizhzhia. Espera pela trégua de Natal",
-      "subtitle": "Um drone russo atingiu o templo ortodoxo na ilha de Khortytsia, no sudeste do país.",
-      "body": "Zelensky espera que haja novas trocas de prisioneiros durante as festas de Natal. Enquanto isso, os bombardeios continuam. Segundo a Organização Internacional para as Migrações, 750 mil ucranianos estão avaliando a possibilidade de deixar o país. Leia tudo",
-      "why_it_matters": "",
-      "category": "catholic",
-      "category_name": "Religião católica",
-      "published_at": "2026-12-20T08:43:00Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "Vatican News (Português)",
-          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-igreja-destruida-zaporizhzhia-espera-tregua.html",
-          "domain": "vaticannews.va",
-          "quality": "A",
-          "published_at": "2026-12-20T08:43:00Z"
-        }
-      ],
-      "confidence_level": "média",
-      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
-      "editorial_score": 79.5,
-      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/18/12/1797591752307.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
       "id": "e03cbb2a82fd5a94",
       "headline": "Oscar Schmidt dá nome a novo complexo de basquete e arte urbana em São Paulo",
       "subtitle": "",
@@ -236,32 +210,6 @@
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
       "editorial_score": 77.7,
       "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/20/12/1797765434689.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
-      "id": "de391af1b887396a",
-      "headline": "Papa, esperança na trégua natalina entre a Rússia e a Ucrânia",
-      "subtitle": "",
-      "body": "Durante a saudação aos fiéis reunidos na Praça São Pedro para a oração do Angelus deste domingo, a esperança pelo fim das hostilidades entre Rússia e Ucrânia nas festas de Natal, o apreço pela libertação de prisioneiros em Cuba e o pedido de proteção a migrantes no Mediterrâneo. Leia tudo",
-      "why_it_matters": "",
-      "category": "catholic",
-      "category_name": "Religião católica",
-      "published_at": "2026-12-20T11:33:00Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "Vatican News (Português)",
-          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-esperanca-tregua-natalina-russia-ucrania.html",
-          "domain": "vaticannews.va",
-          "quality": "A",
-          "published_at": "2026-12-20T11:33:00Z"
-        }
-      ],
-      "confidence_level": "média",
-      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
-      "editorial_score": 77.7,
-      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-angelus/1797763911655.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -826,32 +774,6 @@
       "is_demo": false
     },
     {
-      "id": "b380bf147ce19803",
-      "headline": "Irã proíbe venda de GTA 6 por violência, nudez e “relacionamentos não convencionais”",
-      "subtitle": "",
-      "body": "Decisão atinge varejistas físicos e plataformas online do país, mas presença do jogo em lojas digitais internacionais pode dificultar a aplicação da medida The post Irã proíbe venda de GTA 6 por violência, nudez e “relacionamentos não convencionais” appeared first on InfoMoney .",
-      "why_it_matters": "",
-      "category": "markets",
-      "category_name": "Mercados e negócios",
-      "published_at": "2026-12-20T14:17:00Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/ira-proibe-venda-de-gta-6-por-violencia-nudez-e-relacionamentos-nao-convencionais",
-          "domain": "infomoney.com.br",
-          "quality": "B",
-          "published_at": "2026-12-20T14:17:00Z"
-        }
-      ],
-      "confidence_level": "limitada",
-      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
-      "editorial_score": 73.7,
-      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-19T093141Z_1928277512_RC2VQOABLLWO_RTRMADP_3_GAMING-GTA-VI-THAILAND.jpg?fit=300%2C200&quality=70&strip=all",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
       "id": "2dd21f8e7233b922",
       "headline": "As melhores ofertas da AT&T para iPhone: trocas, planos e modelos de iPhone",
       "subtitle": "",
@@ -958,32 +880,6 @@
   ],
   "headlines": [
     {
-      "id": "c248e01193a877e6",
-      "headline": "Ucrânia: igreja destruída em Zaporizhzhia. Espera pela trégua de Natal",
-      "subtitle": "Um drone russo atingiu o templo ortodoxo na ilha de Khortytsia, no sudeste do país.",
-      "body": "Zelensky espera que haja novas trocas de prisioneiros durante as festas de Natal. Enquanto isso, os bombardeios continuam. Segundo a Organização Internacional para as Migrações, 750 mil ucranianos estão avaliando a possibilidade de deixar o país. Leia tudo",
-      "why_it_matters": "",
-      "category": "catholic",
-      "category_name": "Religião católica",
-      "published_at": "2026-12-20T08:43:00Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "Vatican News (Português)",
-          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-igreja-destruida-zaporizhzhia-espera-tregua.html",
-          "domain": "vaticannews.va",
-          "quality": "A",
-          "published_at": "2026-12-20T08:43:00Z"
-        }
-      ],
-      "confidence_level": "média",
-      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
-      "editorial_score": 79.5,
-      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/18/12/1797591752307.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
       "id": "e03cbb2a82fd5a94",
       "headline": "Oscar Schmidt dá nome a novo complexo de basquete e arte urbana em São Paulo",
       "subtitle": "",
@@ -1086,9 +982,35 @@
       "image_url": "https://s2-ge.glbimg.com/DSWh6YYxChuC8NKzpSFwpUEy4oo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/X/3vs8vaRY6SObZ2Qy9ikA/novo-projeto-1-.png",
       "ai_synthesized": false,
       "is_demo": false
+    },
+    {
+      "id": "4d75b8335668b6d2",
+      "headline": "Fluminense acerta renovação de cinco jogadoras do futebol feminino",
+      "subtitle": "",
+      "body": "Hulk e Fluminense fazem acordo para diluir salários do jogador Depois de conquistar dois títulos inéditos ao longo de 2026 : o da Copa Rio e o Campeonato Carioca :, o Fluminense já iniciou o planejamento para a próxima temporada do futebol feminino e acertou a renovação de cinco nomes do elenco.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-20T15:00:22Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/20/fluminense-acerta-renovacao-de-cinco-jogadoras-do-futebol-feminino.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-20T15:00:22Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.0,
+      "image_url": "https://s2-ge.glbimg.com/AoX0x2QbfaeBtnftsg6VHdMV1-Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/R/BvWAFsTCAST81fHnkk8g/hzq87lix0aaidpe.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
     }
   ],
-  "editorial_summary": "Ucrânia: igreja destruída em Zaporizhzhia. Espera pela trégua de Natal (Religião católica, score 79,5). Um drone russo atingiu o templo ortodoxo na ilha de Khortytsia, no sudeste do país.",
+  "editorial_summary": "Oscar Schmidt dá nome a novo complexo de basquete e arte urbana em São Paulo (Esportes e entretenimento, score 78,5). Memória MG homenageia Oscar Schmidt A cidade de Diadema, na Grande São Paulo, vai inaugurar, no dia 9 de janeiro de 2027, um complexo esportivo e cultural em homenagem a Oscar.",
   "trends": [],
   "discoveries": [
     {

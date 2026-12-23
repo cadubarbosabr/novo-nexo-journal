@@ -578,32 +578,6 @@
       "is_demo": false
     },
     {
-      "id": "bdc5d57208e6a8e1",
-      "headline": "BC vai limitar transferências com dinheiro recebido à noite",
-      "subtitle": "Novas regras estabelecem teto de R$ 7 mil para pessoas físicas e R$ 30 mil para empresas.",
-      "body": "Medida passa a valer em 1º de março de 2027. BC vai limitar transferências com dinheiro recebido à noite",
-      "why_it_matters": "",
-      "category": "technology",
-      "category_name": "Tecnologia e inteligência artificial",
-      "published_at": "2026-12-21T14:58:24Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/bc-vai-limitar-transferencias-com-dinheiro-recebido-a-noite",
-          "domain": "tecnoblog.net",
-          "quality": "B",
-          "published_at": "2026-12-21T14:58:24Z"
-        }
-      ],
-      "confidence_level": "limitada",
-      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
-      "editorial_score": 75.5,
-      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2021/04/pix-limite-nubank-1060x596.jpg",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
       "id": "e346b3f1adc35f3e",
       "headline": "Muse vai compartilhar seus interesses com Instagram e Facebook",
       "subtitle": "Novo conector usa interesses identificados pela IA para personalizar anúncios nas redes da Meta.",
@@ -626,58 +600,6 @@
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 75.5,
       "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-tbr-muse.jpg",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
-      "id": "040057c932245b04",
-      "headline": "Faleiro assume Itamaraty com desafios de tensão com EUA e crise no Mercosul",
-      "subtitle": "",
-      "body": "No entorno regional, as incertezas sobre os rumos da Venezuela também exigirão atenção especial do novo chanceler The post Faleiro assume Itamaraty com desafios de tensão com EUA e crise no Mercosul appeared first on InfoMoney .",
-      "why_it_matters": "",
-      "category": "markets",
-      "category_name": "Mercados e negócios",
-      "published_at": "2026-12-21T15:26:41Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/faleiro-assume-itamaraty-com-desafios-de-tensao-com-eua-e-crise-no-mercosul",
-          "domain": "infomoney.com.br",
-          "quality": "B",
-          "published_at": "2026-12-21T15:26:41Z"
-        }
-      ],
-      "confidence_level": "limitada",
-      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
-      "editorial_score": 75.5,
-      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2025/01/itamaraty.jpg?fit=300%2C179&quality=70&strip=all",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
-      "id": "5a6b8a67074bf7ff",
-      "headline": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-      "subtitle": "",
-      "body": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
-      "why_it_matters": "",
-      "category": "technology",
-      "category_name": "Tecnologia e inteligência artificial",
-      "published_at": "2026-12-21T14:56:40Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data",
-          "domain": "techcrunch.com",
-          "quality": "B",
-          "published_at": "2026-12-21T14:56:40Z"
-        }
-      ],
-      "confidence_level": "limitada",
-      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
-      "editorial_score": 74.9,
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/att-building-549322663.jpg?resize=1200,799",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -1016,32 +938,6 @@
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 73.7,
       "image_url": "https://www.infomoney.com.br/wp-content/uploads/2019/06/verao.jpg?fit=300%2C200&quality=70&strip=all",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
-      "id": "ac97d8643bce4673",
-      "headline": "Sesc e Senac estimam perda de R$ 589 mi com ajuste fiscal e vão reduzir serviços",
-      "subtitle": "",
-      "body": "Projeto aprovado no Congresso dobra parcela da Receita na arrecadação pelo Sistema S; Sesc e Senac dizem que haverá redução dos serviços em 664 unidades em todo o país The post Sesc e Senac estimam perda de R$ 589 mi com ajuste fiscal e vão reduzir serviços appeared first on InfoMoney .",
-      "why_it_matters": "",
-      "category": "markets",
-      "category_name": "Mercados e negócios",
-      "published_at": "2026-12-21T14:42:05Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/sesc-e-senac-estimam-perda-de-r-589-mi-com-ajuste-fiscal-e-vao-reduzir-servicos",
-          "domain": "infomoney.com.br",
-          "quality": "B",
-          "published_at": "2026-12-21T14:42:05Z"
-        }
-      ],
-      "confidence_level": "limitada",
-      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
-      "editorial_score": 73.7,
-      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Senac-Sao-Paulo.jpg?fit=300%2C240&quality=70&strip=all",
       "ai_synthesized": false,
       "is_demo": false
     },

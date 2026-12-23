@@ -396,32 +396,6 @@
       "is_demo": false
     },
     {
-      "id": "d79f36c27af14414",
-      "headline": "ONU denuncia mortes de civis e ataques a equipes humanitárias na Ucrânia",
-      "subtitle": "Combates nas regiões de Donetsk e Zaporizhzhia provocaram vítimas, danos a residências e infraestruturas essenciais.",
-      "body": "Apagões ainda atingem áreas de sete regiões do país, enquanto aumenta o risco para os trabalhadores humanitários. Leia tudo",
-      "why_it_matters": "",
-      "category": "catholic",
-      "category_name": "Religião católica",
-      "published_at": "2026-12-22T08:17:00Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "Vatican News (Português)",
-          "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-onu-denuncia-mortes-civis-ataques-equipes-humanitarias.html",
-          "domain": "vaticannews.va",
-          "quality": "A",
-          "published_at": "2026-12-22T08:17:00Z"
-        }
-      ],
-      "confidence_level": "média",
-      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
-      "editorial_score": 79.5,
-      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/21/18/1797875811095.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
       "id": "782f04703bf5dfa9",
       "headline": "Blog Curiosity, Sols 5104-5110: Imagens de características sedimentológicas em ‘Valle Grande’",
       "subtitle": "Escrito por Benjamin Tutolo, professor da Universidade de Calgary. Data de planejamento da Terra: sexta-feira, 12 de dezembro.",
@@ -574,32 +548,6 @@
       "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
       "editorial_score": 77.7,
       "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
-      "id": "12485f38d4891fbb",
-      "headline": "Ataques russos matam mais um músico; violinista seguia para ensaio em Zaporizhzhia",
-      "subtitle": "Anatolii Revutskyi, de 32 anos, integrava a Orquestra Filarmônica da região de Zaporizhzhia.",
-      "body": "Sua morte se soma à de outros artistas ucranianos, entre eles o contrabaixista Oleksandr Melnyk, morto em um ataque à Ópera de Kyiv no início de dezembro. Leia tudo",
-      "why_it_matters": "",
-      "category": "catholic",
-      "category_name": "Religião católica",
-      "published_at": "2026-12-22T14:53:00Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "Vatican News (Português)",
-          "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-ataque-russo-zaporizhzhia-mata-violinista.html",
-          "domain": "vaticannews.va",
-          "quality": "A",
-          "published_at": "2026-12-22T14:53:00Z"
-        }
-      ],
-      "confidence_level": "média",
-      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
-      "editorial_score": 77.7,
-      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2023/01/22/15/1674398041117.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "ai_synthesized": false,
       "is_demo": false
     },
@@ -890,32 +838,6 @@
       "is_demo": false
     },
     {
-      "id": "59c722eac8e2fb06",
-      "headline": "Anatel bloqueia empresa após 32 mil ligações em um dia",
-      "subtitle": "Presidente da Anatel rejeitou recurso de uma administradora de consórcios que teve 98,6% das ligações classificadas como curtas.",
-      "body": "Anatel bloqueia empresa após 32 mil ligações em um dia",
-      "why_it_matters": "",
-      "category": "technology",
-      "category_name": "Tecnologia e inteligência artificial",
-      "published_at": "2026-12-21T19:41:39Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/anatel-bloqueia-empresa-apos-32-mil-chamadas-abusivas-em-um-dia",
-          "domain": "tecnoblog.net",
-          "quality": "B",
-          "published_at": "2026-12-21T19:41:39Z"
-        }
-      ],
-      "confidence_level": "limitada",
-      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
-      "editorial_score": 74.9,
-      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2024/05/capa-ligacoes-abusivas-2_tb-1060x596.png",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
       "id": "04413ca425a08927",
       "headline": "Por que os biólogos percebem que a IA está se preparando para o futuro",
       "subtitle": "Esta história apareceu originalmente em The Algorithm, nosso boletim informativo semanal sobre IA.",
@@ -1016,84 +938,6 @@
       "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
       "editorial_score": 73.7,
       "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
-      "id": "709918dd30ec60c0",
-      "headline": "Tarcísio anuncia bombeamento entre rios Tietê e Pinheiros para conter enchentes",
-      "subtitle": "",
-      "body": "Projeto prevê instalação de equipamentos em barragem na zona oeste de São Paulo para reduzir alagamentos na marginal Tietê The post Tarcísio anuncia bombeamento entre rios Tietê e Pinheiros para conter enchentes appeared first on InfoMoney .",
-      "why_it_matters": "",
-      "category": "markets",
-      "category_name": "Mercados e negócios",
-      "published_at": "2026-12-22T14:50:17Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/tarcisio-anuncia-bombeamento-entre-rios-tiete-e-pinheiros-para-conter-enchentes",
-          "domain": "infomoney.com.br",
-          "quality": "B",
-          "published_at": "2026-12-22T14:50:17Z"
-        }
-      ],
-      "confidence_level": "limitada",
-      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
-      "editorial_score": 73.7,
-      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/17978791256b29755530d6a_1797879125_16x9_xl.jpg?fit=300%2C169&quality=70&strip=all",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
-      "id": "d2dce37ad0dc8c32",
-      "headline": "Julgamento da morte de Maradona termina com pedidos de até 16 anos de prisão",
-      "subtitle": "",
-      "body": "Craque argentino faleceu aos 60 anos em decorrência de uma insuficiência cardíaca The post Julgamento da morte de Maradona termina com pedidos de até 16 anos de prisão appeared first on InfoMoney .",
-      "why_it_matters": "",
-      "category": "markets",
-      "category_name": "Mercados e negócios",
-      "published_at": "2026-12-22T14:41:59Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/julgamento-da-morte-de-maradona-termina-com-pedidos-de-ate-16-anos-de-prisao",
-          "domain": "infomoney.com.br",
-          "quality": "B",
-          "published_at": "2026-12-22T14:41:59Z"
-        }
-      ],
-      "confidence_level": "limitada",
-      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
-      "editorial_score": 73.7,
-      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/07/Maradona.jpg?fit=300%2C208&quality=70&strip=all",
-      "ai_synthesized": false,
-      "is_demo": false
-    },
-    {
-      "id": "963899683571155e",
-      "headline": "Justiça manda demolir muro que bloqueia acesso a praia de Maracaípe, em Pernambuco",
-      "subtitle": "",
-      "body": "Decisão estabelece prazo de 15 dias para retirada da estrutura e determina a recuperação da área ambiental afetada em Ipojuca The post Justiça manda demolir muro que bloqueia acesso a praia de Maracaípe, em Pernambuco appeared first on InfoMoney .",
-      "why_it_matters": "",
-      "category": "markets",
-      "category_name": "Mercados e negócios",
-      "published_at": "2026-12-22T14:34:48Z",
-      "event_date": null,
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/justica-manda-demolir-muro-que-bloqueia-acesso-a-praia-de-maracaipe-em-pernambuco",
-          "domain": "infomoney.com.br",
-          "quality": "B",
-          "published_at": "2026-12-22T14:34:48Z"
-        }
-      ],
-      "confidence_level": "limitada",
-      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
-      "editorial_score": 73.7,
-      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/17793115926a0e23e84e75b_1779311592_3x2_lg.jpg?fit=300%2C200&quality=70&strip=all",
       "ai_synthesized": false,
       "is_demo": false
     },
