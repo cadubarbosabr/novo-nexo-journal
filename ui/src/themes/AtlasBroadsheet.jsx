@@ -17,6 +17,7 @@ import {
   Moon,
 } from 'lucide-react';
 import StoryMedia from '../components/StoryMedia';
+import SectionStories from '../components/SectionStories';
 import FolhinhaCatolica from '../components/FolhinhaCatolica';
 import {
   getCategoryPalette,
@@ -133,6 +134,13 @@ export default function AtlasBroadsheet({
   const showFrontPage = activeCategory === 'all' && !query.trim() && Boolean(leadStory);
   const totalVisible = filteredSections.reduce((acc, s) => acc + s.stories.length, 0);
   const hasRadar = (edition.discoveries?.length || 0) > 0 || (edition.trends?.length || 0) > 0;
+
+  // Na capa, o caderno abre com uma matéria que o leitor ainda não viu acima
+  const frontPageIds = new Set([leadStory, ...secondaryHeadlines].filter(Boolean).map((s) => s.id));
+  const frontPageStoriesLast = (stories) => [
+    ...stories.filter((s) => !frontPageIds.has(s.id)),
+    ...stories.filter((s) => frontPageIds.has(s.id)),
+  ];
 
   const handleSelectCategory = (slug) => {
     setActiveCategory(slug);
@@ -755,93 +763,15 @@ export default function AtlasBroadsheet({
 
                     <div className={hasFolhinha ? 'flex flex-col lg:flex-row gap-8 items-start' : ''}>
                       {hasFolhinha && <FolhinhaCatolica data={edition.metadata.folhinha_catolica} darkMode={darkMode} />}
-                      <div
-                        className={
-                          hasFolhinha
-                            ? 'flex-1 min-w-0 grid grid-cols-1 md:grid-cols-2 gap-x-7 gap-y-8'
-                            : 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-8'
-                        }
-                      >
-                      {sec.stories.map((story, idx) => {
-                        const isBorderLeftLg = hasFolhinha ? idx % 2 !== 0 : idx % 3 !== 0;
-                        return (
-                          <article
-                            key={story.id}
-                            className={[
-                              'flex flex-col h-full group pb-6 md:pb-0 border-b md:border-b-0 border-[#ddd6c8] last:border-b-0 last:pb-0',
-                              isBorderLeftLg ? 'lg:border-l lg:border-[#d6cfc2] lg:pl-8' : '',
-                            ].join(' ')}
-                          >
-                            <div className="flex items-center justify-end gap-2 mb-2 text-[0.75rem] font-editorial-sans">
-                              <span className="font-editorial-mono text-[#736c5f]">
-                                {story.published_at ? formatDateBR(story.published_at, tz) : 'S/ data'}
-                              </span>
-                            </div>
-
-                            <StoryMedia
-                              story={story}
-                              darkMode={darkMode}
-                              aspect="aspect-[16/10]"
-                              onClick={() => onOpenStory(story)}
-                              className="mb-3"
-                            />
-
-                            <h3 className="font-editorial-display text-[1.24rem] sm:text-[1.28rem] font-bold leading-[1.23] text-[#141413] group-hover:underline decoration-1 underline-offset-4 mb-2.5 break-words">
-                              <button type="button" onClick={() => onOpenStory(story)} className="text-left text-balance cursor-pointer">
-                                {fixHeadlineBreaks(story.headline)}
-                              </button>
-                            </h3>
-
-                            <p className="font-editorial-serif text-[0.92rem] leading-[1.62] text-[#3c3832] mb-3.5 line-clamp-4 flex-1">
-                              {story.subtitle || story.body}
-                            </p>
-
-                            {story.why_it_matters && (
-                              <div
-                                className="text-[0.83rem] leading-relaxed font-editorial-sans px-3 py-2.5 mb-4 border-l-2 text-[#2c2a26]"
-                                style={{ borderLeftColor: pal.accent, backgroundColor: pal.bg }}
-                              >
-                                <span
-                                  className="font-bold uppercase tracking-[0.06em] text-[0.75rem] mr-1.5"
-                                  style={{ color: pal.accent }}
-                                >
-                                  Impacto:
-                                </span>
-                                {story.why_it_matters}
-                              </div>
-                            )}
-
-                            <div className="mt-auto pt-3 border-t border-[#ddd6c8] flex items-center justify-between gap-2.5 text-[0.75rem] font-editorial-sans">
-                              <div className="flex flex-wrap items-center gap-1.5 min-w-0">
-                                {(story.sources || []).slice(0, 2).map((src, sIdx) => (
-                                  <a
-                                    key={sIdx}
-                                    href={src.url}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className={[
-                                      'inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[32px] font-bold truncate transition-colors border',
-                                      sIdx === 0
-                                        ? 'border-[#1b2a41] bg-transparent text-[#1b2a41] hover:bg-[#1b2a41] hover:text-[#faf6ee]'
-                                        : 'border-[#1b2a41]/35 bg-transparent text-[#1b2a41] hover:bg-[#1b2a41] hover:text-[#faf6ee]',
-                                    ].join(' ')}
-                                  >
-                                    <span className="truncate">{src.name}</span>
-                                    <ArrowUpRight className="w-3 h-3 shrink-0" />
-                                  </a>
-                                ))}
-                              </div>
-                              <button
-                                type="button"
-                                onClick={() => onOpenStory(story)}
-                                className="shrink-0 font-bold uppercase tracking-[0.1em] text-[0.75rem] text-[#141413] hover:opacity-65 cursor-pointer py-1.5 px-1"
-                              >
-                                Resumo →
-                              </button>
-                            </div>
-                          </article>
-                        );
-                      })}
+                      <div className={hasFolhinha ? 'flex-1 min-w-0 w-full' : ''}>
+                        <SectionStories
+                          stories={showFrontPage ? frontPageStoriesLast(sec.stories) : sec.stories}
+                          narrow={hasFolhinha}
+                          slug={sec.slug}
+                          tz={tz}
+                          darkMode={darkMode}
+                          onOpenStory={onOpenStory}
+                        />
                       </div>
                     </div>
                   </section>

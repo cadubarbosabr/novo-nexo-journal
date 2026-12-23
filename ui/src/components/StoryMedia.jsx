@@ -14,6 +14,7 @@ export default function StoryMedia({
   aspect = 'aspect-[16/10]',
   onClick,
   className = '',
+  imageOnly = false,
 }) {
   const [failed, setFailed] = useState(false);
   const pal = getCategoryPalette(story.category, darkMode ? 'dark' : 'light');
@@ -37,6 +38,8 @@ export default function StoryMedia({
       </figure>
     );
   }
+
+  if (imageOnly) return null;
 
   return (
     <div
