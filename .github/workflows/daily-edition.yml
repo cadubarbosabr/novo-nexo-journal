@@ -112,76 +112,55 @@ jobs:
             git push origin main
           fi
 
-      - name: Publicar na Hostinger via FTP em /public_html/ (novonexo.cadubarbosa.com.br)
+      - name: Publicar na Hostinger via SSH/rsync (novonexo.cadubarbosa.com.br)
         if: steps.collect.outputs.skip != 'true'
         env:
-          FTP_SERVER: ${{ secrets.HOSTINGER_FTP_SERVER }}
-          FTP_USER: ${{ secrets.HOSTINGER_FTP_USERNAME }}
-          FTP_PASS: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
+          SSH_HOST: ${{ secrets.HOSTINGER_SSH_HOST }}
+          SSH_PORT: ${{ secrets.HOSTINGER_SSH_PORT }}
+          SSH_USER: ${{ secrets.HOSTINGER_SSH_USER }}
+          SSH_PRIVATE_KEY: ${{ secrets.HOSTINGER_SSH_PRIVATE_KEY }}
+          SSH_REMOTE_PATH: ${{ secrets.HOSTINGER_SSH_REMOTE_PATH }}
         run: |
-          python - <<'PY'
-          import ftplib, os, time
-          from pathlib import Path
+          set -euo pipefail
+          KEY_FILE="$(mktemp)"
+          KNOWN_HOSTS="$(mktemp)"
+          trap 'rm -f "$KEY_FILE" "$KNOWN_HOSTS"' EXIT
 
-          host = os.environ["FTP_SERVER"]
-          user = os.environ["FTP_USER"]
-          passwd = os.environ["FTP_PASS"]
-          local_root = Path("site")
-          remote_root = "/public_html"
+          printf '%s\n' "$SSH_PRIVATE_KEY" > "$KEY_FILE"
+          chmod 600 "$KEY_FILE"
 
-          def connect():
-              for attempt in range(4):
-                  try:
-                      ftp = ftplib.FTP()
-                      ftp.connect(host, 21, timeout=30)
-                      ftp.login(user, passwd)
-                      ftp.set_pasv(True)
-                      return ftp
-                  except Exception as exc:
-                      print(f"Conexão FTP tentativa {attempt + 1}/4 falhou: {exc}")
-                      if attempt == 3:
-                          raise
-                      time.sleep(3 * (attempt + 1))
+          ssh-keyscan -t ed25519 -p "$SSH_PORT" "$SSH_HOST" > "$KNOWN_HOSTS" 2>/dev/null || true
+          if [ ! -s "$KNOWN_HOSTS" ]; then
+            ssh-keyscan -p "$SSH_PORT" "$SSH_HOST" > "$KNOWN_HOSTS" 2>/dev/null
+          fi
 
-          def ensure_dir(ftp, path):
-              parts = [p for p in path.split("/") if p]
-              cur = ""
-              for part in parts:
-                  cur += f"/{part}"
-                  try:
-                      ftp.cwd(cur)
-                  except Exception:
-                      ftp.mkd(cur)
-                      ftp.cwd(cur)
+          SSH_OPTS="-i $KEY_FILE -p $SSH_PORT -o UserKnownHostsFile=$KNOWN_HOSTS -o StrictHostKeyChecking=yes -o ConnectTimeout=30 -o ServerAliveInterval=15 -o ServerAliveCountMax=3"
 
-          ftp = connect()
-          files = sorted(p for p in local_root.rglob("*") if p.is_file() and p.name != ".nojekyll")
-          uploaded = 0
-          for fpath in files:
-              rel = fpath.relative_to(local_root).as_posix()
-              remote_dir = f"{remote_root}/{Path(rel).parent.as_posix()}" if "/" in rel else remote_root
-              remote_name = fpath.name
-              for attempt in range(3):
-                  try:
-                      ensure_dir(ftp, remote_dir)
-                      with fpath.open("rb") as fh:
-                          ftp.storbinary(f"STOR {remote_name}", fh)
-                      uploaded += 1
-                      print(f"OK [{uploaded}/{len(files)}]: {remote_dir}/{remote_name}")
-                      break
-                  except Exception as exc:
-                      print(f"Tentativa {attempt + 1} falhou para {rel}: {exc}")
-                      try:
-                          ftp.quit()
-                      except Exception:
-                          pass
-                      if attempt == 2:
-                          raise
-                      time.sleep(1.5 * (attempt + 1))
-                      ftp = connect()
-          try:
-              ftp.quit()
-          except Exception:
-              pass
-          print(f"Deploy finalizado: {uploaded} arquivo(s) enviados para {remote_root}/")
-          PY
+          REMOTE_PATH="$SSH_REMOTE_PATH"
+          if [ -z "$REMOTE_PATH" ]; then
+            REMOTE_PATH=$(ssh $SSH_OPTS "${SSH_USER}@${SSH_HOST}" '
+              for d in \
+                "$HOME/domains/novonexo.cadubarbosa.com.br/public_html" \
+                "$HOME/domains/cadubarbosa.com.br/public_html/novonexo" \
+                "$HOME/public_html"; do
+                if [ -d "$d" ]; then
+                  echo "$d"
+                  exit 0
+                fi
+              done
+              echo "NOT_FOUND"
+              exit 1
+            ' || true)
+          fi
+
+          if [ -z "$REMOTE_PATH" ] || [ "$REMOTE_PATH" = "NOT_FOUND" ]; then
+            echo "Erro: pasta pública do site não encontrada automaticamente na Hostinger."
+            echo "Configure o secret HOSTINGER_SSH_REMOTE_PATH com o caminho exato."
+            ssh $SSH_OPTS "${SSH_USER}@${SSH_HOST}" 'ls -la "$HOME/domains" 2>/dev/null || ls -la "$HOME"' || true
+            exit 1
+          fi
+
+          echo "Publicando em ${REMOTE_PATH}/ via rsync sobre SSH..."
+          rsync -avz --exclude='.nojekyll' -e "ssh $SSH_OPTS" site/ "${SSH_USER}@${SSH_HOST}:${REMOTE_PATH}/"
+          echo "Deploy SSH/rsync finalizado em ${REMOTE_PATH}/"
+
