@@ -1,0 +1,1868 @@
+{
+  "id": "ed_20261224_084615",
+  "created_at": "2026-12-24T08:47:27.092875Z",
+  "period_start": "2026-12-23T08:46:15.508083Z",
+  "period_end": "2026-12-24T08:46:15.508083Z",
+  "timezone": "America/Sao_Paulo",
+  "stories": [
+    {
+      "id": "f42e7d0e61d1ff63",
+      "headline": "O Curiosity Mars Rover da NASA se torna a missão de superfície de operação mais longa",
+      "subtitle": "Na quarta-feira, o rover Curiosity da NASA quebrou o recorde de missão mais longa em operação na superfície marciana e tirou uma selfie em antecipação ao marco.",
+      "body": "Desde a aterrissagem na Cratera Gale em 2012, o rover operou durante 5.112 dias marcianos, ou sóis (um dia marciano tem 24 horas e 39 minutos), o que é um dia a mais do que o rover Opportunity da NASA operou em Marte. Tirada em 11 e 17 de dezembro, nos 5.101º e 5.106º sóis da missão Curiosity, a selfie mostra o veículo espacial coberto de poeira em um vale apelidado de “Valle Grande”, com um monte apelidado de “Cordilheira” aparecendo atrás.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-23T16:02:41Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-23T16:02:41Z"
+        },
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-23T18:30:01Z"
+        }
+      ],
+      "confidence_level": "alta",
+      "confirmation_limitation": null,
+      "editorial_score": 84.0,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8697a8d3f1f170ec",
+      "headline": "Imagem astronômica do dia: um aglomerado estelar de árvore de Natal em raios X",
+      "subtitle": "",
+      "body": "Muitas luzes no Conglomerado Estelar da Árvore de Natal brilham em raios X. A imagem em destaque mostra em cor falsa - verde, neste caso - gás interestelar e poeira da região de formação estelar NGC 2264, na constelação de Monoceros, o Unicórnio. Os ornamentos coloridos na árvore são estrelas jovens com idades entre um e cinco milhões de anos que foram observadas com o Observatório de Raios-X Chandra da NASA. (Para efeito de comparação, o nosso Sol tem cerca de 4,5 mil milhões de anos.)",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-24T05:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-24T05:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 83.2,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&h=1282&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8dbb0f3dd4a86e79",
+      "headline": "PRIO (PRIO3) aprova recompra de até 74,3 milhões de ações e dividendos de R$ 1,15 bi",
+      "subtitle": "",
+      "body": "A petroleira PRIO (PRIO3) informou nesta quarta-feira que seu conselho de administração aprovou um novo programa de recompra de até 74,3 milhões de ações ordinárias, equivalentes a até 10% dos papéis em circulação, além da distribuição de R$1,15 bilhão em dividendos. A companhia também aprovou o cancelamento de aproximadamente 82,5 milhões de ações mantidas em tesouraria, sem redução do capital social. Os dividendos correspondem a cerca de R$1,46 por ação, com pagamento previsto para 21 de janeiro de 2027.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-23T21:46:50Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/prio-prio3-aprova-recompra-de-ate-743-milhoes-de-acoes-e-dividendos-de-r-115-bi",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T21:46:50Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 83.0,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2025/10/Frade.jpeg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "98350a0134971972",
+      "headline": "O uso de grandes modelos de linguagem distorce o registro científico com citações alucinadas",
+      "subtitle": "",
+      "body": "Uma análise de 5,5 milhões de artigos científicos revela um aumento acentuado nas citações alucinadas pela IA, que provêm desproporcionalmente de equipes mais pequenas e de autores menos experientes, favorecem acadêmicos proeminentes e do sexo masculino e muitas vezes persistem apesar das salvaguardas de publicação.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-23T12:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11457-9",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": "2026-12-23T12:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.7,
+      "image_url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11457-9/MediaObjects/41586_2026_11457_Fig1_HTML.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a4412373f534020a",
+      "headline": "Curiosity Blog, Sols 5111-5124: Rover-Joyed nesta temporada de férias em Marte",
+      "subtitle": "Escrito por Lucy Thompson, Cientista Pesquisadora Sênior, Universidade de New Brunswick, Canadá Data de planejamento da Terra: segunda-feira, 21 de dezembro de 2026.",
+      "body": "Tenho o privilégio de redigir nosso último blog do ano enquanto planejamos nossos 14 sóis de atividades de férias e que ano tem sido para o Curiosity e as equipes de ciência e engenharia.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-23T22:42:08Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-23T22:42:08Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "395ed2fb98d2b1d8",
+      "headline": "Entrevista com o cardeal Sérgio da Rocha: “eu mudo de casa, mas não mudo de família”",
+      "subtitle": "",
+      "body": "Em entrevista ao padre Luiz Miguel Modino, para o Vatican News, o cardeal Sérgio da Rocha nomeado pelo Papa Leão como arcebispo de São Paulo, fala o momento que está vivendo, suas expectativas para a nova missão e o agradecimento ao povo de Salvador onde ele foi pastor por mais de 6 anos. “Eu vou para servir a todos, quero ser pai, irmão, amigo de todos, mas olhando sempre com especial atenção para quem está em situações maiores de sofrimento”.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-24T08:20:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/entrevista-cardeal-sergio-rocha-mudo-casa.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-24T08:20:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2020/02/11/WhatsApp-Image-2020-02-11-at-13.50.06AEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a1409132f2b7b5b6",
+      "headline": "Calor faz venda de ar-condicionado saltar 85% na web; buscas sobem 30%",
+      "subtitle": "Dados exclusivos mostram aceleração nos últimos dois dias.",
+      "body": "No Google, as buscas pelo produto subiram 120% no Rio de Janeiro em 90 dias. A onda de calor não dá trégua e já impacta os hábitos de compra dos brasileiros: as vendas de ar-condicionado na Amazon dispararam 85% nos últimos dois dias, em relação ao mesmo período do ano passado, segundo dados enviados com exclusividade ao Tecnoblog. Eles contemplam o período até 22/12. A empresa não revelou números absolutos. O salto coincide com os dias mais quentes.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-23T19:16:22Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/calor-faz-venda-de-ar-condicionado-saltar-85-na-web-buscas-sobem-30",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-23T19:16:22Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.4,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/12/midea-ecomaster-ai-1060x596.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "de3c2a1b9171f467",
+      "headline": "Petrobras contrata nova plataforma e assume 100% de ativos na Bacia de Campos",
+      "subtitle": "",
+      "body": "A Petrobras firmou contrato com a Yinson para a construção da plataforma P-88, unidade flutuante de produção, armazenamento e transferência de petróleo e gás (FPSO, na sigla em inglês) destinada ao projeto de revitalização do campo de Albacora, que planeja agregar 400 milhões de barris de óleo equivalente à produção do ativo.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-23T15:35:58Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/economia-e-politica/petrobras-contrata-nova-plataforma-e-assume-100-de-ativos-na-bacia-de-campos",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T15:35:58Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.4,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/fpso_anita_garibaldi_4.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "166fdcd5d697031c",
+      "headline": "Rezem pela paz e pela reconciliação, pede futuro cardeal da Etiópia",
+      "subtitle": "Entre os novos cardeais indicados pelo Papa para o próximo Consistório está o metropolita de Adis Abeba.",
+      "body": "Ao término da Assembleia Geral dos Bispos do país, ele compartilha as preocupações com as “situações difíceis e complexas do nosso povo”, diante das quais os prelados refletiram sobre como enfrentá-las, “também com gestos concretos de solidariedade”. E insiste: “Ninguém serve sozinho. Peço a Deus que eu possa continuar a missão de pastor com alegria e generosidade”.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-23T09:10:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/etiopia-cardeal-anunciadotesfaye-tadesse-gebresilasie.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-23T09:10:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 80.2,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/ottobre/28/papa-leone-e-abune-tesfaye-tadesse-gebresilasie-m-c-c-j-aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "da50b46e5c527106",
+      "headline": "Chefe da Samsung revela planos para priorizar atuais donos de Galaxy",
+      "subtitle": "Fabricante quer melhorar a experiência de quem já usa seus aparelhos e tornar as próximas atualizações mais atraentes.",
+      "body": "A Samsung quer priorizar quem já usa aparelhos Galaxy e melhorar a experiência desses clientes. Em carta publicada no site da empresa, o novo chefe da divisão Mobile eXperience (MX), Won-Joon Choi, afirmou que pretende tornar os próximos lançamentos mais atraentes. O executivo assumiu o cargo no final de novembro.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-23T14:13:08Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/chefe-da-samsung-revela-planos-para-priorizar-atuais-donos-de-galaxy",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-23T14:13:08Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.7,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/12/europe-coo_0225_6_pick.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3032d41dffe73543",
+      "headline": "‘Terremotos moleculares’ ondulam através da principal enzima produtora de metano da Terra",
+      "subtitle": "",
+      "body": "Experimentos altamente desafiadores revelaram a estrutura de uma enzima ativa produtora de metano: e forneceram um modelo para o estudo de proteínas sensíveis ao oxigênio.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-23T12:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04096-7",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": "2026-12-23T12:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "image_url": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04096-7/d41586-026-04096-7_54128118.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "57bec834a0ba7373",
+      "headline": "Curiosidades sobre a Igreja Católica: porque o Natal é celebrado",
+      "subtitle": "",
+      "body": "As grandes civilizações da Antiguidade como a dos mesopotâmicos, persas, babilônicos, gregos, romanos e outras eram politeístas e em diferentes épocas do ano realizavam festejos em homenagem aos seus deuses. Entre os romanos, o dia 25 de dezembro era o ponto central de um grande festival, por ser o solstício de inverno, o dia do ano em que o sol se encontrava mais fraco. A partir desse dia, paulatinamente haveria mais sol e seria um tempo de recomeço, de crescimento ou de renascimento.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-24T08:35:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/curiosidades-igreja-catolica-porque-natal-celebrado.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-24T08:35:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.5,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2019/12/13/basilica-717974.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f3942882df8bcc9a",
+      "headline": "Esta simples atualização da dieta mediterrânea reduz o risco de diabetes em 31%",
+      "subtitle": "Uma dieta mediterrânica melhorada combinada com exercício moderado e apoio profissional reduziu o risco de diabetes tipo 2 em 31% num grande ensaio clínico de seis anos.",
+      "body": "As descobertas destacam como mudanças relativamente modestas no estilo de vida poderiam ajudar a combater uma crescente crise de saúde global. Uma dieta mediterrânica pode oferecer uma proteção ainda maior contra a diabetes tipo 2 quando combinada com algumas mudanças específicas no estilo de vida.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-23T11:51:31Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+          "domain": "sciencedaily.com",
+          "quality": "B",
+          "published_at": "2026-12-23T11:51:31Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.4,
+      "image_url": "https://www.sciencedaily.com/images/1920/greek-salad-and-olive-oil-mediterranean-diet-sea.webp",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "51cda11c7209de21",
+      "headline": "Camp dels Ninots revela como os ecossistemas europeus mudaram durante um período de aquecimento global há 4,5 milhões de anos",
+      "subtitle": "",
+      "body": "Há aproximadamente 4,5 milhões de anos, a Terra vivia um período de aquecimento global durante o qual as temperaturas eram mais elevadas do que são hoje, as calotas polares eram mais pequenas e os ecossistemas sofriam grandes transformações. Naquela época, onde hoje é o município de Caldes de Malavella (la Selva, Catalunha, Espanha), um lago formado dentro de uma cratera vulcânica era cercado por uma floresta úmida habitada por antas, rinocerontes, bovídeos e uma grande diversidade de peixes, anfíbios e répteis.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-23T19:20:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-dels-ninots-reveals-european-ecosystems.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-23T19:20:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.4,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/camp-dels-ninots-revea.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0ab640133706563b",
+      "headline": "Drones lunares MoonFall da NASA tomando forma no JPL",
+      "subtitle": "",
+      "body": "Inspirada nos voos pioneiros realizados pelos céus do Planeta Vermelho pelo helicóptero Ingenuity Mars da NASA, uma missão para enviar um grupo de drones voadores à região do Pólo Sul da Lua está avançando no Laboratório de Propulsão a Jato da agência, no sul da Califórnia. A missão, MoonFall, faz parte da Fase 1 da Base Lunar, o primeiro posto avançado lunar da humanidade.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-23T17:00:09Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-23T17:00:09Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.2,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "bb98215f696b0c52",
+      "headline": "A mudança climática está causando a formação de mais nuvens à noite: amplificando o aquecimento global",
+      "subtitle": "",
+      "body": "Uma tendência de mais nuvens de alta altitude à noite nos trópicos poderia representar um novo mecanismo de feedback do aquecimento climático.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-23T12:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04180-y",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": "2026-12-23T12:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.1,
+      "image_url": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04180-y/d41586-026-04180-y_54122470.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "6fdc003e38c77c99",
+      "headline": "Um nocaute de gene único torna as células cardíacas cultivadas em laboratório menos vulneráveis ao ataque de células T",
+      "subtitle": "A insuficiência cardíaca é uma doença crônica que afeta milhões de pessoas em todo o mundo.",
+      "body": "Embora o transplante alogênico de cardiomiócitos (CMs) derivados de células-tronco pluripotentes induzidas por humanos (hiPSC) ofereça uma terapia promissora para insuficiência cardíaca, a rejeição imunológica continua sendo um grande desafio clínico.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-23T18:20:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-gene-knockout-lab-grown-heart.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-23T18:20:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/a-single-gene-knockout.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "7efa5b4dab292055",
+      "headline": "Renault Boreal recebe 5 estrelas e Hyundai i20 passa com 4 em teste de segurança do Latin NCAP",
+      "subtitle": "O Renault Boreal fabricado no Brasil recebeu cinco estrelas no teste de segurança do Latin NCAP, informou o instituto nesta quarta-feira (23).",
+      "body": "As notas vão de zero a cinco estrelas. 86% de proteção com sistemas de assistência à segurança. O teste do Latin NCAP utiliza a versão mais básica em equipamentos de segurança do carro avaliado. Com isso, garante que todas as variantes do veículo possuem ao menos o mesmo nível de proteção aos ocupantes. De acordo com o Latin NCAP o Boreal foi o primeiro carro a conseguir cinco estrelas após a atualização na metodologia dos testes e do gabarito para os resultados.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-23T14:03:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Carros",
+          "url": "https://g1.globo.com/carros/noticia/2026/12/23/renault-boreal-latin-ncap.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T14:03:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.9,
+      "image_url": "https://s2-g1.glbimg.com/T-ykekwxT3x33hNO_xAf8e6fR80=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/j/CgVm3rQ2anx05q4lezfQ/gravacaodetela2026-12-23as11.06.44-ezgif.com-optimize.gif",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ab9ba5d14a827851",
+      "headline": "Brasil supera 3 milhões de veículos emplacados pela 1ª vez em 12 anos; diz pesquisa",
+      "subtitle": "O Brasil voltou a registrar mais de 3 milhões de veículos emplacados em um único ano, marca que não era alcançada desde 2014.",
+      "body": "O resultado foi atingido nesta terça-feira (22), segundo dados divulgados pela Associação Nacional dos Fabricantes de Veículos Automotores (Anfavea). Apesar do desempenho positivo, a entidade alerta que o crescimento das vendas não tem sido acompanhado, na mesma proporção, pelo aumento da fabricação de veículos com componentes nacionais.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-23T10:56:46Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Carros",
+          "url": "https://g1.globo.com/carros/noticia/2026/12/23/brasil-supera-3-milhoes-de-veiculos-emplacados-pesquisa.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T10:56:46Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.9,
+      "image_url": "https://s2-g1.glbimg.com/IUOCpdVW3EH_4sv4fqovW6EL2lQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/T/Lh8ioZR72j04JvIf6oqw/design-sem-nome-2026-12-18t200651.302.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "74969098d3926155",
+      "headline": "Frutos da Viagem Apostólica ao Uruguai reunidos em uma pesquisa",
+      "subtitle": "Após a viagem apostólica de Leão XIV ao Uruguai, de 6 a 8 de novembro, o êxito do encontro do Santo Padre com o povo refletiu-se em uma pesquisa que avalia o impacto de sua visita.",
+      "body": "Foi publicado um estudo quantitativo que evidencia o alcance da visita apostólica do Papa Leão XIV ao Uruguai. Nele, são detalhadas as mudanças positivas na percepção da população em relação à Igreja, assim como os meios utilizados pelos uruguaios para participar do encontro com o Santo Padre, de 6 a 8 de novembro.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-23T13:28:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/uruguai-frutos-dviagem-apostolica-leao-xiv-pesquisa.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-23T13:28:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/08/2026-11-08-viaggio-apostolico-in-uruguay---santa-messa-alla-catt/1794151498100.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "80a17e09300c92d8",
+      "headline": "Angola. Dioceses da CEAST avançam na implementação da sinodalidade",
+      "subtitle": "",
+      "body": "As dioceses da Conferência Episcopal de Angola e São Tomé e Príncipe (CEAST) dão novos passos na implementação do Sínodo sobre a Sinodalidade, através de iniciativas de formação e da integração da escuta e do discernimento comunitário na vida pastoral e na formação sacerdotal.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-23T09:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-angola-bispos-seminario-sinodalidade-jovens-missao-leigos.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-23T09:30:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/23/diocese-de-sumbe-kwanza-sul-2.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a63f39c5f1aeac83",
+      "headline": "A tela inicial de Roku recomenda aplicativos da Fox após a aquisição",
+      "subtitle": "O Roku OS está incentivando os usuários a começar a transmitir alguns dos aplicativos da Fox, incluindo Fox Nation e Fox One.",
+      "body": "Alguns usuários no mês passado relataram ter visto o sistema operacional de streaming recomendar aplicativos de propriedade da Fox. Isso inclui promoções para testes gratuitos do Fox Nation e Fox One junto com a seção “Principais escolhas para você” da tela inicial do Roku OS, informou o Cord Cutters News esta semana. As mudanças ocorrem depois que a Fox fechou a aquisição da Fox por US$ 22 bilhões em novembro.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-23T17:20:38Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition",
+          "domain": "arstechnica.com",
+          "quality": "B",
+          "published_at": "2026-12-23T17:20:38Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.4,
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "91e91016d4e142de",
+      "headline": "Na mensagem de Natal, vigários da Arábia do Norte e do Sul pedem trabalho pela paz",
+      "subtitle": "Em sua carta de Natal, o vigário apostólico da Arábia do Norte, dom Aldo Berardi, pede orações pelos líderes mundiais, para que escolham o diálogo, a justiça e a proteção das vidas inocentes.",
+      "body": "Já o vigário apostólico da Arábia do Sul, dom Paolo Martinelli, apresenta Deus como Príncipe daquela “paz desarmada e desarmante que reconcilia os povos” e convida as crianças a se deixarem surpreender, como os pastores em Belém.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-23T13:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-mensagem-vigarios-arabia-norte-sul-trabalha-pela-paz.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-23T13:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.4,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2021/12/10/Our-Lady-of-Arabia-Cathedral-in-Bahrain--copy--rsz.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a7d4abbd9ed3ffff",
+      "headline": "Papa Leão: Natal, Deus vem ao encontro do homem",
+      "subtitle": "\"O Verbo, que estava junto de Deus e era Deus, sem renunciar à sua soberania, aproxima-se do homem, tornando-se tão íntimo dele a ponto de assumir a sua própria condição.",
+      "body": "É isso que nos revela o Menino nascido em Belém da Virgem Maria\", disse Leão XIV na catequese da Audiência Geral, dedicada ao Natal do Senhor. \"Queridos irmãos e irmãs, deixemo-nos surpreender pelo Menino Jesus! Contemplando a sua pobreza, reconhecemos o grande amor com que Deus nos amou\", exortou o Papa.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-23T09:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-catequese-audiencia-natal-deus-vem-encontro-homem.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-23T09:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.4,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/23/2026-12-23-udienza-generale/1798018036887.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "68487b0183cfd63a",
+      "headline": "Uma das missões planetárias mais complexas já afetadas pela sua própria complexidade",
+      "subtitle": "O fracasso da BepiColombo em abandonar o seu escudo solar poderá ter impactos limitados no retorno científico.",
+      "body": "A Agência Espacial Europeia afirma que a sua sonda BepiColombo não conseguiu descartar um escudo solar depois de chegar à órbita de Mercúrio no mês passado, um obstáculo que poderia restringir um subconjunto das operações científicas planeadas da missão de 2 mil milhões de dólares. Os engenheiros estão estudando o problema, mas podem não ter respostas sólidas por pelo menos várias semanas.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-23T19:00:10Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury",
+          "domain": "arstechnica.com",
+          "quality": "B",
+          "published_at": "2026-12-23T19:00:10Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "47a4cc8682e5d84a",
+      "headline": "Fifa retira os seis transfer bans que fariam o Corinthians perder pontos no Brasileirão",
+      "subtitle": "",
+      "body": "Depois de dias de espera, a Fifa finalmente retirou os seis transfer bans do Corinthians que poderiam resultar na dedução de seis pontos no Campeonato Brasileiro, o que levaria o time ao rebaixamento para a segunda divisão. O Corinthians já havia informado o pagamento, no dia 11, das dívidas com o empresário Lourenço Beirão, que intermediou a contratação do meia André Carrillo, e, no dia 16, com os cinco integrantes da comissão técnica do treinador português Vítor Pereira.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-24T02:43:25Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/fifa-retira-os-seis-transfer-bans-que-fariam-o-corinthians-perder-pontos-no-brasileirao.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T02:43:25Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://s2-ge.glbimg.com/jtJzCw8aKqVeofeSfOJmrkrieA8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/k/sGBdVzRNKRR6HBEG851A/img-4777.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "10672eb892e63ef1",
+      "headline": "A próxima novidade da IA pode ser uma ideia antiga",
+      "subtitle": "Em 2017, um artigo transformou a indústria de IA ao apresentar o transformador.",
+      "body": "Este bloco de construção de software agora é central para grandes modelos de linguagem e, portanto, chatbots (é o T do ChatGPT). Na época, o padrão para processar sequências de dados como texto era um método chamado recorrência. De acordo com esse artigo de 2017, os transformadores permitiram “dispensar a recorrência… totalmente”. Mas recentemente algo surpreendente aconteceu. A recorrência fez uma recorrência. Em uma rede neural recorrente, o sistema digere os dados, um bit de cada vez.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-22T14:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/recurrent-neural-network",
+          "domain": "spectrum.ieee.org",
+          "quality": "A",
+          "published_at": "2026-12-22T14:00:01Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.0,
+      "image_url": "https://spectrum.ieee.org/media-library/diagram-of-neural-network-layers-and-attention-matrix-with-colored-shapes-and-squares.png?id=68941140&width=980",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ad87e5279bb6b731",
+      "headline": "Botafogo tem quatro propostas por Danilo, que mantém o Palmeiras como prioridade; veja valores",
+      "subtitle": "Além da oferta do Palmeiras, o Botafogo tem outras três propostas por Danilo.",
+      "body": "O clube ainda avalia as condições e aguarda outras possibilidades pensando em uma venda na casa dos 25 milhões de euros. Nenhuma das quatro ofertas na mesa, até o momento, atingiram esse valor. O primeiro a apresentar uma proposta foi o Palmeiras, que ofereceu 15 milhões de euros e a inclusão do meia Rômulo. Ele foi destaque do Novorizontino no título da Série B e é alvo antigo do Botafogo. Os paulistas consideram que esta proposta é superior a 20 milhões de euros.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-24T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/24/botafogo-tem-quatro-propostas-por-danilo-que-mantem-o-palmeiras-como-prioridade-veja-valores.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.0,
+      "image_url": "https://s2-ge.glbimg.com/_HO4uVcgTVbhn3HsDmDNoK2MsH4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/o/ov8PAcQnG7DIMme8KrZA/55663026319-7e74b62fc9-k-1-.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a5f9bf6c15105846",
+      "headline": "Os melhores videogames da Ars Technica em 2026",
+      "subtitle": "Espere, houve jogos lançados este ano que não eram GTA VI?",
+      "body": "Quando as pessoas olharem para 2026 nos jogos, provavelmente se lembrarão dele principalmente como o ano em que Grand Theft Auto VI finalmente foi lançado. Depois de um intervalo de 13 anos desde o lançamento de seu antecessor de mega vendas, uma série de atrasos públicos e uma data de lançamento final que fez com que os jogos concorrentes se dispersassem, o jogo se tornou um fenômeno cultural que supera até mesmo o que é geralmente considerado um blockbuster nesta indústria.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-23T12:00:48Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026",
+          "domain": "arstechnica.com",
+          "quality": "B",
+          "published_at": "2026-12-23T12:00:48Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.9,
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-1152x648.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4df765aaf6116e5c",
+      "headline": "Claude copia ChatGPT e agora salva senhas de sites",
+      "subtitle": "Usuários podem escolher em quais sites a IA terá permissão para fazer login automaticamente.",
+      "body": "Recurso estreia nos EUA. A Anthropic começou a liberar uma função que permite ao Claude salvar nomes de usuário e senhas para entrar em sites. Com isso, o assistente de inteligência artificial pode executar tarefas que exigem login sem que a pessoa precise digitar as credenciais. A empresa divulgou o recurso nessa terça-feira (22/12). A função está em beta e chega gradualmente aos assinantes dos planos Pro, Max e Ultra nos Estados Unidos. Ainda não há previsão de lançamento no Brasil.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-23T14:28:06Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/claude-copia-chatgpt-e-agora-salva-senhas-de-sites",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-23T14:28:06Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.9,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/07/capas_anthropic-claude-5-1060x596.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b1f0e4c1a3d6d144",
+      "headline": "Grêmio Prudente encerra quarta semana de pré-temporada com jogo-treino contra o Maringá",
+      "subtitle": "O Grêmio Prudente realizou na manhã desta quarta-feira um jogo-treino contra o Maringá, no CT da equipe paranaense.",
+      "body": "A atividade marcou o encerramento da quarta semana de pré-temporada do Carcará, que se prepara para a disputa da Série A3 do Campeonato Paulista de 2027. O trabalho foi dividido em dois tempos de 40 minutos. Na primeira etapa, o Maringá venceu por 2 a 0. Já no segundo tempo, as equipes não balançaram as redes.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-24T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/gremio-prudente/noticia/2026/12/24/gremio-prudente-encerra-quarta-semana-de-pre-temporada-com-jogo-treino-contra-o-maringa.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.7,
+      "image_url": "https://s2-ge.glbimg.com/ZrzkUV14hpWWKt_zw2zzzc_EJtg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/S/XC73egTrOV1oyXik4B9A/whatsapp-image-2026-12-23-at-17.03.47-1-.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0daa080c4afd3ae0",
+      "headline": "Cardeal Tempesta: Natal, o dia em que nasceu a vida",
+      "subtitle": "No silêncio fecundo da noite de Belém, a história humana alcança o seu cume: o Eterno entra no tempo, e a distância entre o Céu e a terra é definitivamente superada pelo amor.",
+      "body": "Mais do que evocar uma memória do passado, contemplamos hoje o coração do mistério cristão: o dia em que nasceu a Vida : a própria Fonte de toda existência que, fazendo-se carne na fragilidade de um Menino, vem resgatar a humanidade das trevas e revelar-lhe a plenitude de sentido que todo coração busca.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-24T08:29:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-dia-nasceu-vida-cardeal-tempesta.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-24T08:29:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/gennaio/09/card-Tempesta.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "18dce944bdc0fbdd",
+      "headline": "Novo medicamento para prevenir e tratar enxaqueca deve estar disponível no Brasil no início de 2027",
+      "subtitle": "O Nurtec ODT, novo remédio indicado para o tratamento e a prevenção de crises de enxaqueca, deve estar disponível no Brasil já no início de 2027.",
+      "body": "A informação foi confirmada pela farmacêutica Pfizer ao anunciar uma parceira com a Eurofarma para a comercialização no país. O medicamento tem como princípio ativo o hemisulfato de rimegepanto sesqui-hidratado : molécula da classe dos antagonistas do CGRP, proteína ligada à transmissão da dor e à inflamação que acontece durante as crises de enxaqueca. O remédio age bloqueando a ação dessa substância no cérebro, ajudando a interromper ou reduzir a crise.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-23T14:34:22Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/23/novo-medicamento-enxaqueca-disponivel-brasil-2027.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T14:34:22Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.9,
+      "image_url": "https://s2-g1.glbimg.com/sGBRILGP2RNzAmsr46WWfX6aLxs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/L/m9aDsKSsGi6YKSmIik5w/nurtec-odt-img-1.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "12e8a223fac3623e",
+      "headline": "Lô Borges ganha tributo póstumo em janeiro com álbum que apresenta 17 gravações do cancioneiro do artista",
+      "subtitle": "",
+      "body": "Com título que reproduz verso da letra da canção “Quem sabe isso quer dizer amor” (2002), o tributo fonográfico “Pequenos fragmentos de luz” tem lançamento programado para 10 de janeiro, dia em que Lô Borges faria 75 anos. A data foi escolhida de forma estratégica, já que o álbum “Pequenos fragmentos de luz” é celebração da arte de Salomão Borges Filho (10 de janeiro de 1952 - 2 de novembro de 2025), cantor, compositor e músico mineiro falecido aos 73 anos, há pouco mais de um ano.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-23T09:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/23/lo-borges-ganha-tributo-postumo-em-janeiro-com-album-que-apresenta-17-gravacoes-do-cancioneiro-do-artista.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T09:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.9,
+      "image_url": "https://s2-g1.glbimg.com/i3yR3JViRSHhXVg2lgKZJhABNsA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/u/b/PQlUnKSpeX0Wmw6Quqvg/lo-borges-ensaio-divulgacao-toboga-25-05-24-c-flavio-charchar-finais-imprensa-19-cor.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "72130beebd74a0df",
+      "headline": "Claude está se recusando a fazer muita matemática agora",
+      "subtitle": "Na segunda-feira, a Anthropic lançou Claude Opus 5.6 e Claude Sonnet 5.6, dois dos modelos de IA mais inteligentes e capazes que já disponibilizou publicamente.",
+      "body": "Tão capazes, aparentemente, que a empresa se sentiu compelida a estrangulá-los. A Anthropic impediu Claude de ajudar no pré-treinamento de novos modelos de IA e implementou o que descreve como salvaguardas “conservadoras” em campos potencialmente arriscados, como biologia e matemática. Este último constitui a base da criptografia moderna e é de particular preocupação para a Anthropic, que teme que os seus modelos possam ser usados para quebrar a criptografia que ajuda a manter a Internet segura.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-23T15:13:22Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-23T15:13:22Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "60da0c5a6cf64644",
+      "headline": "Presente de Natal? Palmeiras planeja até três contratações para 2027",
+      "subtitle": "O Palmeiras se prepara para 2027 com poucas mudanças no elenco, mantendo as principais peças, mas trabalha no mercado por duas ou até três contratações para a próxima temporada.",
+      "body": "Um reforço está certo: o atacante Lucas Barbosa, vindo do Bragantino. Mas outros dois estão no radar. A diretoria e comissão técnica buscam ainda um meio-campista que jogue na função de camisa 8 e tenha características para atuar também como 5, como é o caso do volante Danilo, do Botafogo, e um extremo para atuar nas pontas.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-24T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/24/presente-de-natal-palmeiras-planeja-ate-tres-contratacoes-para-2027.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://s2-ge.glbimg.com/MPTuwZLOanMMuAeWVVBa8ZODjss=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/e/oZqLFGSmmgafoaspmLzw/09122026-cg-palmeiras-0580-241.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d6e563afeefbf75a",
+      "headline": "Santa Cruz investe em tecnologia e imersão no CT para largar à frente dos rivais em 2027",
+      "subtitle": "",
+      "body": "Primeiro clube entre os três grandes da capital a se reapresentar na pré-temporada, o Santa Cruz usa dois \"trunfos\" para fazer valer em 2027, na prática, a vantagem pelo retorno antecipado às atividades. O Tricolor estreia no ano que vem contra o Petrolina, em 3 de janeiro, pelo Estadual. Rivais locais, o Náutico retomou os trabalhos em 10 de dezembro e o Sport, dia 15.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-24T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/24/santa-cruz-investe-em-tecnologia-e-imersao-no-ct-para-largar-a-frente-dos-rivais-em-2027.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://s2-ge.glbimg.com/y2LA3SBkXNy9ue_yM0zRdN5AQx4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/o/mXjmK4Rmu37ccqrP5ugQ/saveclipapp-469676744-18475521472040766-7879669034257159019-n.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "7b47c4a9d77618b5",
+      "headline": "O acúmulo de uma proteína está associado a três doenças neurodegenerativas",
+      "subtitle": "Uma das características da doença de Alzheimer é o acúmulo de depósitos de proteínas no cérebro: emaranhados de tau e placas amilóides.",
+      "body": "Mas outra proteína também se acumula no cérebro de muitas pessoas com Alzheimer: a TDP-43, que está principalmente associada a duas outras doenças neurodegenerativas, a esclerose lateral amiotrófica (ELA) e a demência frontotemporal.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-23T21:40:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-protein-buildup-neurodegenerative-diseases.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-23T21:40:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/brain-8.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d7c339ff9bdf34e5",
+      "headline": "Astrócitos: estrelas em ascensão na luta contra metástases cerebrais",
+      "subtitle": "Quando o câncer se espalha do tumor primário para um órgão distante, as relações que estabelece com os seus novos vizinhos celulares podem decidir o destino da doença.",
+      "body": "Acontece agora que as células cancerígenas que tentam semear metástases no cérebro inicialmente encontram uma recepção fria por parte de uma população de células locais anteriormente não reconhecida. Um novo estudo do laboratório da Professora Neta Erez no Instituto Weizmann de Ciência descobriu uma subpopulação de astrócitos: células de suporte em forma de estrela no cérebro: que assumem um novo papel quando o câncer invade: alertam o sistema imunitário para a presença dos invasores.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-23T21:20:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-astrocytes-stars-brain-metastases.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-23T21:20:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/astrocytesrising-stars.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b21eaa79e7a1a2e9",
+      "headline": "Paula Fernandes reaviva 'Ave Maria natureza' com padre Fábio de Melo em single para o Natal",
+      "subtitle": "Após lançar controvertido single religioso com Claudia Leitte, “AdoraRei”, alvo de hate nas redes sociais, padre Fábio de Melo reza pela cartilha de Paula Fernandes.",
+      "body": "O padre cantor é o convidado da artista mineira na regravação de “Ave Maria natureza”, canção em feitio de oração incluída por Paula há 21 anos no álbum “Canções do vento sul” (2005). Trata-se da clássica melodia da “Ave Maria” apresentada em 1825 pelo compositor austríaco Franz Schubert (1797 - 1828), mas com letra do compositor e violinista mineiro Marcus Viana.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-24T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/24/paula-fernandes-reaviva-ave-maria-natureza-com-padre-fabio-de-melo-em-single-para-o-natal.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-g1.glbimg.com/InLWXseloVfz34XDsiiUWTIIUKU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/A/lCyUBTTriLnKlugjdiqg/capa-ave-maria-.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f9ad68cd354ced73",
+      "headline": "Mariene de Castro apresenta o álbum audiovisual 'Cantadeira' com baiões e xotes gravados no interior da Bahia",
+      "subtitle": "Mariene de Castro disponibiliza hoje, 24 de dezembro, véspera do Natal, a edição integral do álbum “Cantadeira” com as 19 músicas do registro audiovisual.",
+      "body": "Ao longo deste mês de dezembro, a cantora baiana já lançou 14 músicas da gravação feita em 30 de julho em Castro Alves (BA), município situado na região do Recôncavo Baiano, em casa de taipa construída pelo povo da cidade para sediar as festas do período junino. A narrativa de “Cantadeira” começa dentro dessa casa e termina ao ar livre, ao redor de fogueira, símbolo dos festejos de São João.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-24T03:00:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/24/mariene-de-castro-apresenta-o-album-audiovisual-cantadeira-com-baioes-e-xotes-gravados-no-interior-da-bahia.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T03:00:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-g1.glbimg.com/55MpIAyxqKz9rfPb05bnH4RLGzI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/K/UFo42gQPmONFBHIs5j8g/marieneleandrosa.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "165fca2e2a7c6a01",
+      "headline": "Petrobras e EDF fecham acordo de R$ 1,2 bilhão para usina eólica na Bahia",
+      "subtitle": "",
+      "body": "A Petrobras e a EDF power solutions anunciaram nesta quarta-feira, 23 de dezembro, parceria para a construção de uma usina eólica de 167,4 MW na Bahia, com investimento estimado em R$ 1,2 bilhão.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-23T21:46:52Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/destaques-do-diario/autoproducao/petrobras-e-edf-fecham-parceria-de-r-12-bilhao-para-usina-eolica-na-bahia",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T21:46:52Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.7,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/WacR9Ja6-Fachada-do-Edificio-Sede-da-Petrobras-Edise-Avenida-Chile-Rio-de-Janeiro-Foto-Agencia-Petrobras-Steferson-Faria-Divulgacao-32.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "052b5561ae601a97",
+      "headline": "Teste nacional descobre que aplicativo móvel gratuito melhora a recuperação de adolescentes após cirurgia de coluna",
+      "subtitle": "Quase meio milhão de crianças e adolescentes são submetidos a grandes cirurgias hospitalares todos os anos e, para alguns, a dor perdura por muito tempo após a cura.",
+      "body": "Um novo estudo publicado na PAIN descobriu que os adolescentes que usaram um aplicativo móvel, SurgeryPal, após a cirurgia de fusão espinhal para escoliose tiveram uma melhora maior e duradoura na quantidade de dor que interferia em suas vidas diárias.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-23T20:40:03Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-23T20:40:03Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/teen-on-phone-3.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "bfcdb93562f74153",
+      "headline": "Como o sistema imunológico da pele encontra o equilíbrio após o transplante de células-tronco",
+      "subtitle": "Um transplante de células-tronco pode dar aos pacientes com câncer no sangue um novo sistema imunológico: ainda assim, parte do antigo continua vivo na pele.",
+      "body": "Os investigadores descobriram agora que o transplante altera profundamente o equilíbrio entre os diferentes tipos de células imunitárias da pele, mesmo em pacientes que não apresentam complicações inflamatórias. Notavelmente, essas mudanças são revertidas com o tempo. O estudo, publicado na Nature Communications, lança uma nova luz sobre como o sistema imunológico humano se reconstrói e oferece novos insights sobre o desenvolvimento de doenças inflamatórias da pele.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-23T18:20:10Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-skin-immune-stem-cell-transplantation.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-23T18:20:10Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/how-the-skins-immune-s.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3b3ff353835ab932",
+      "headline": "Onda de calor: Inmet emite aviso de grande perigo para áreas de 12 estados e do DF; veja lista",
+      "subtitle": "",
+      "body": "O Instituto Nacional de Meteorologia (Inmet) emitiu nesta quarta-feira (23) um aviso de grande perigo, o nível mais alto da sua escala, para uma onda de calor que atinge áreas do Nordeste, do Centro-Oeste e do Sudeste. O comunicado entrou em vigor às 12h25 e vale até as 18h de segunda-feira (28). A previsão é de temperaturas 5°C acima da média por mais de cinco dias. O novo aviso se sobrepõe a uma onda de calor que já estava em curso.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-23T16:51:30Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/23/onda-de-calor-inmet-emite-aviso-de-grande-perigo-para-areas-de-12-estados-e-do-df-veja-lista.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T16:51:30Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://s2-g1.glbimg.com/jr7ZK_czbwWhBpgdNqpIXwK8ppw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/z/tOaWnQQYA9AAkFoFBlTQ/screenshot-2026-12-23-134954.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "cbf14b09ac7d5f50",
+      "headline": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
+      "subtitle": "",
+      "body": "Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc RJ, na região central do Rio de Janeiro. A espera do público era para acompanhar a inauguração da exposição gratuita Picasso ─ A Construção de um Gênio, organizada pelo Serviço Social do Comércio (Sesc) para receber visitantes na capital fluminense até 14 de fevereiro. Os ingressos são gratuitos, mas precisam ser retirados pela internet.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-22T20:47:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Agência Brasil Cultura",
+          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
+          "domain": "agenciabrasil.ebc.com.br",
+          "quality": "B",
+          "published_at": "2026-12-22T20:47:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.0,
+      "image_url": "https://imagens.ebc.com.br/YD7dpNEalUVTQyldwSvBS248fUQ=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/22/1000017341_0.jpg?itok=WbEdIxMo",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4f3e4a71f079d927",
+      "headline": "Transmissoras recolhem R$ 131,5 milhões à CDE em janeiro",
+      "subtitle": "A Agência Nacional de Energia Elétrica (Aneel) fixou em R$ 131,5 milhões as cotas da Conta de Desenvolvimento Energético (CDE) referentes a outubro de 2026 para as transmissoras de energia.",
+      "body": "Os valores deverão ser recolhidos à Câmara de Comercialização de Energia Elétrica (CCEE) até 10 de janeiro de 2027.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-23T19:19:19Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/destaques-do-diario/transmissoras-recolhem-r-1315-milhoes-a-cde-em-janeiro",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T19:19:19Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.9,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Cedulas-de-dinheiro-Real4-Foto-Marcos-Santos-USP-Imagens-CC-44.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0d66c0850b194467",
+      "headline": "Entidades pedem que ANP resolva gas release na primeira reunião de 2027",
+      "subtitle": "",
+      "body": "Em ofício conjunto endereçado ao diretor-geral da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP), Arthur Watt, oito associações da indústria e do setor de gás natural solicitaram que a ANP conclua o processo sobre o gas release na primeira reunião ordinária de diretoria de 2027, prevista para 22 de janeiro.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-23T20:39:56Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/oleo-e-gas/entidades-pedem-que-anp-resolva-gas-release-na-primeira-reuniao-de-2027",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T20:39:56Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/07/Gas-Natural.-Tauan-Alencar-MME.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8184ee303340397f",
+      "headline": "Baterias terão efeito limitado nos cortes de geração de energia, diz Fitch",
+      "subtitle": "",
+      "body": "A contratação de cerca de 3 GW em baterias no leilão de reserva de capacidade na forma de potência (LRCap) de dezembro de 2026, representa “um passo inicial na gestão da sobreoferta de energia, mas tem capacidade pequena”, avalia a Fitch Ratings diante do volume de geração renovável nas regiões mais atingidas pelo curtailment.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-23T19:40:11Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/armazenamento/baterias-terao-efeito-limitado-nos-cortes-de-geracao-de-energia-diz-fitch",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T19:40:11Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "image_url": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/06/1781177981530.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ff68ac925b1c97fe",
+      "headline": "EPE abre primeira chamada pública da Pnast e ONS prepara nova temporada",
+      "subtitle": "",
+      "body": "O Operador Nacional do Sistema Elétrico (ONS) publicou, na última sexta-feira, 18 de dezembro, a sistemática da primeira temporada de acesso de 2027, no âmbito da Política Nacional de Acesso ao Sistema de Transmissão (Pnast).",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-23T15:23:29Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/transmissao/epe-abre-primeira-chamada-publica-da-pnast-e-ons-prepara-nova-temporada",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T15:23:29Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/02/mNPttjCM-Bipolo-Belo-Monte_divulgacao.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8f8aa0e1964d2d6a",
+      "headline": "Eneva assina acordo para explorar petróleo e gás na Venezuela",
+      "subtitle": "",
+      "body": "Companhia brasileira mira oportunidades no setor de petróleo e gás venezuelano; valores de investimento e volumes de produção ainda não foram divulgados.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-23T11:57:48Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/noticias/eneva-assina-acordo-para-explorar-petroleo-e-gas-na-venezuela",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T11:57:48Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "image_url": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/Acordo-Eneva-e-PDVSA.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ce49fa2bd3791738",
+      "headline": "Show de Shakira cancelado em Cariacica (ES): veja detalhes sobre reembolsos",
+      "subtitle": "Das quatro apresentações originalmente anunciadas para a passagem da cantora pelo Brasil, duas foram canceladas.",
+      "body": "Os consumidores receberão o valor integral pago pelos ingressos, incluindo a taxa de serviço, pelo mesmo meio de pagamento utilizado na compra, seja cartão de crédito ou Pix, segundo a plataforma. A devolução será automática, sem necessidade de solicitação por parte dos compradores. “Os compradores de Cariacica estão sendo avisados por e-mail, e a Fever iniciou hoje, 23 de dezembro, o processo de reembolso.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-23T19:43:23Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/consumo/show-de-shakira-cancelado-em-cariacica-es-veja-detalhes-sobre-reembolsos-ingressos",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T19:43:23Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/05/Captura-de-tela-2026-05-17-113649.png?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9e8229263918b803",
+      "headline": "Radialista Mara Régia entra para galeria do Museu da Imagem e do Som",
+      "subtitle": "",
+      "body": "A jornalista e radialista da Empresa Brasil de Comunicação (EBC) Mara Régia vai integrar a galeria do tradicional projeto “Depoimentos para a Posteridade”, promovido pela Fundação Museu da Imagem e do Som do Rio de Janeiro (MIS-RJ). A honraria marca um momento simbólico na carreira da comunicadora, coincidindo com a celebração dos 45 anos do programa Viva Maria, apresentado por Mara Régia na Rádio Nacional.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-23T19:33:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Agência Brasil Cultura",
+          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som",
+          "domain": "agenciabrasil.ebc.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T19:33:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://imagens.ebc.com.br/e2W86rc7Aeq7Xmauwm0FJqhV65I=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/radio-nacional-mara-regia-credito-fabio-rodrigues-pozzebom-agencia-brasil-1-.jpg?itok=TTKK5VG2",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "1b011710fb379fae",
+      "headline": "Como se preparar psicologicamente para o Natal em família",
+      "subtitle": "Nas propagandas de Natal, famílias sorridentes se reúnem em torno de uma mesa farta.",
+      "body": "Na vida real, porém, os encontros familiares nem sempre correspondem a esse ideal. Para muitas pessoas, as festas de fim de ano são também fonte de ansiedade, angústia e sofrimento. Parte desse mal-estar tem origem nas expectativas que construímos em torno dessas datas, explica a psicóloga Carolina Ramos, de Salvador. As tradições familiares, a publicidade e, mais recentemente, as redes sociais ajudam a reforçar a ideia de que dezembro deve ser um período de celebração e alegria.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-24T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/24/como-se-preparar-psicologicamente-para-o-natal-em-familia.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/ZG5miUqaI20kcC11p9FWM9_ERGs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/b/2iWgG9QRyiGbys92KMSw/adobestock-1582301231.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "5c6326b2e9a3f8f0",
+      "headline": "Como a ciência cidadã mantém viva a memória de Fukushima",
+      "subtitle": "Como é que as sociedades se lembram dos desastres cujas consequências continuam muito depois de os próprios acontecimentos terem desaparecido da atenção pública?",
+      "body": "Um novo capítulo de livro de Yasuhito Abe, professor associado da Universidade Doshisha, explora esta questão através das atividades de monitorização da radiação lideradas por cidadãos que surgiram no Japão após o desastre nuclear de Fukushima Daiichi em 2011. Publicado em \"The Routledge Companion to Media and Memory\", o capítulo oferece uma nova perspectiva sobre a ciência cidadã como uma forma de ativismo de memória.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-23T20:00:05Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-citizen-science-memory-fukushima-alive.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-23T20:00:05Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.4,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/how-citizen-science-ke.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "311bbd26597c5156",
+      "headline": "Tesla é processada após morte de médico em acidente com piloto automático",
+      "subtitle": "A família de um médico que morreu em um acidente de trânsito em 2025, no estado de Illinois, nos Estados Unidos, entrou com um processo contra a Tesla.",
+      "body": "Os familiares alegam que o sistema de assistência à direção da montadora não acionou os freios nem alertou o motorista após identificar um caminhão cruzando a rodovia. A ação é mais um dos processos enfrentados pela empresa nos últimos anos por acidentes envolvendo o Autopilot, tecnologia que permite ao veículo controlar a direção, acelerar e frear automaticamente dentro da faixa de circulação, mas que exige a supervisão constante do motorista.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-23T11:50:45Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Carros",
+          "url": "https://g1.globo.com/carros/noticia/2026/12/23/tesla-e-processada-apos-morte-de-medico-em-acidente-com-piloto-automatico.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-23T11:50:45Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.4,
+      "image_url": "https://s2-g1.glbimg.com/TBkfwk8hKv9lF7b7nZFB2ngItag=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/k/mBtBn9TJioHYjW6MvbYQ/2026-09-16t181334z-98470375-rc2gknaiuwjj-rtrmadp-3-usa-tesla.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "32f6df1894ea354c",
+      "headline": "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online",
+      "subtitle": "",
+      "body": "A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo aplicativo ou site oficial da concessionária. A venda digital será encerrada às 18h do dia 31 ou antes, caso os bilhetes se esgotem.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-22T00:26:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Agência Brasil Cultura",
+          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online",
+          "domain": "agenciabrasil.ebc.com.br",
+          "quality": "B",
+          "published_at": "2026-12-22T00:26:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.2,
+      "image_url": "https://imagens.ebc.com.br/YA_Ti4G28bWwmevKLaE92MMMY8I=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/51792433796_74980ba530_o.jpg?itok=NrPlcYoJ",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "headlines": [
+    {
+      "id": "f42e7d0e61d1ff63",
+      "headline": "O Curiosity Mars Rover da NASA se torna a missão de superfície de operação mais longa",
+      "subtitle": "Na quarta-feira, o rover Curiosity da NASA quebrou o recorde de missão mais longa em operação na superfície marciana e tirou uma selfie em antecipação ao marco.",
+      "body": "Desde a aterrissagem na Cratera Gale em 2012, o rover operou durante 5.112 dias marcianos, ou sóis (um dia marciano tem 24 horas e 39 minutos), o que é um dia a mais do que o rover Opportunity da NASA operou em Marte. Tirada em 11 e 17 de dezembro, nos 5.101º e 5.106º sóis da missão Curiosity, a selfie mostra o veículo espacial coberto de poeira em um vale apelidado de “Valle Grande”, com um monte apelidado de “Cordilheira” aparecendo atrás.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-23T16:02:41Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-23T16:02:41Z"
+        },
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-23T18:30:01Z"
+        }
+      ],
+      "confidence_level": "alta",
+      "confirmation_limitation": null,
+      "editorial_score": 84.0,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8697a8d3f1f170ec",
+      "headline": "Imagem astronômica do dia: um aglomerado estelar de árvore de Natal em raios X",
+      "subtitle": "",
+      "body": "Muitas luzes no Conglomerado Estelar da Árvore de Natal brilham em raios X. A imagem em destaque mostra em cor falsa - verde, neste caso - gás interestelar e poeira da região de formação estelar NGC 2264, na constelação de Monoceros, o Unicórnio. Os ornamentos coloridos na árvore são estrelas jovens com idades entre um e cinco milhões de anos que foram observadas com o Observatório de Raios-X Chandra da NASA. (Para efeito de comparação, o nosso Sol tem cerca de 4,5 mil milhões de anos.)",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-24T05:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-24T05:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 83.2,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&h=1282&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8dbb0f3dd4a86e79",
+      "headline": "PRIO (PRIO3) aprova recompra de até 74,3 milhões de ações e dividendos de R$ 1,15 bi",
+      "subtitle": "",
+      "body": "A petroleira PRIO (PRIO3) informou nesta quarta-feira que seu conselho de administração aprovou um novo programa de recompra de até 74,3 milhões de ações ordinárias, equivalentes a até 10% dos papéis em circulação, além da distribuição de R$1,15 bilhão em dividendos. A companhia também aprovou o cancelamento de aproximadamente 82,5 milhões de ações mantidas em tesouraria, sem redução do capital social. Os dividendos correspondem a cerca de R$1,46 por ação, com pagamento previsto para 21 de janeiro de 2027.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-23T21:46:50Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/prio-prio3-aprova-recompra-de-ate-743-milhoes-de-acoes-e-dividendos-de-r-115-bi",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-23T21:46:50Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 83.0,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2025/10/Frade.jpeg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "98350a0134971972",
+      "headline": "O uso de grandes modelos de linguagem distorce o registro científico com citações alucinadas",
+      "subtitle": "",
+      "body": "Uma análise de 5,5 milhões de artigos científicos revela um aumento acentuado nas citações alucinadas pela IA, que provêm desproporcionalmente de equipes mais pequenas e de autores menos experientes, favorecem acadêmicos proeminentes e do sexo masculino e muitas vezes persistem apesar das salvaguardas de publicação.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-23T12:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11457-9",
+          "domain": "nature.com",
+          "quality": "A",
+          "published_at": "2026-12-23T12:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.7,
+      "image_url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11457-9/MediaObjects/41586_2026_11457_Fig1_HTML.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a4412373f534020a",
+      "headline": "Curiosity Blog, Sols 5111-5124: Rover-Joyed nesta temporada de férias em Marte",
+      "subtitle": "Escrito por Lucy Thompson, Cientista Pesquisadora Sênior, Universidade de New Brunswick, Canadá Data de planejamento da Terra: segunda-feira, 21 de dezembro de 2026.",
+      "body": "Tenho o privilégio de redigir nosso último blog do ano enquanto planejamos nossos 14 sóis de atividades de férias e que ano tem sido para o Curiosity e as equipes de ciência e engenharia.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-23T22:42:08Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-23T22:42:08Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "editorial_summary": "O Curiosity Mars Rover da NASA se torna a missão de superfície de operação mais longa (Ciência e pesquisa, score 84,0). Na quarta-feira, o rover Curiosity da NASA quebrou o recorde de missão mais longa em operação na superfície marciana e tirou uma selfie em antecipação ao marco.",
+  "trends": [],
+  "discoveries": [
+    {
+      "title": "O Curiosity Mars Rover da NASA se torna a missão de superfície de operação mais longa",
+      "summary": "Desde a aterrissagem na Cratera Gale em 2012, o rover operou durante 5.112 dias marcianos, ou sóis (um dia marciano tem 24 horas e 39 minutos), o que é um dia a mais do que o rover Opportunity da NASA operou em Marte.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission"
+    },
+    {
+      "title": "Imagem astronômica do dia: um aglomerado estelar de árvore de Natal em raios X",
+      "summary": "Muitas luzes no Conglomerado Estelar da Árvore de Natal brilham em raios X. A imagem em destaque mostra em cor falsa - verde, neste caso - gás interestelar e poeira da região de formação estelar NGC 2264, na constelação de Monoceros, o…",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays"
+    },
+    {
+      "title": "O uso de grandes modelos de linguagem distorce o registro científico com citações alucinadas",
+      "summary": "Uma análise de 5,5 milhões de artigos científicos revela um aumento acentuado nas citações alucinadas pela IA, que provêm desproporcionalmente de equipes mais pequenas e de autores menos experientes, favorecem acadêmicos proeminentes e do…",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/s41586-026-11457-9"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed nesta temporada de férias em Marte",
+      "summary": "Tenho o privilégio de redigir nosso último blog do ano enquanto planejamos nossos 14 sóis de atividades de férias e que ano tem sido para o Curiosity e as equipes de ciência e engenharia.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars"
+    },
+    {
+      "title": "‘Terremotos moleculares’ ondulam através da principal enzima produtora de metano da Terra",
+      "summary": "Experimentos altamente desafiadores revelaram a estrutura de uma enzima ativa produtora de metano: e forneceram um modelo para o estudo de proteínas sensíveis ao oxigênio.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Nature",
+      "source_url": "https://www.nature.com/articles/d41586-026-04096-7"
+    }
+  ],
+  "market_quotes": [],
+  "source_audit": [
+    {
+      "source_name": "Nature",
+      "source_type": "rss",
+      "url_or_query": "https://www.nature.com/nature.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ScienceDaily",
+      "source_type": "rss",
+      "url_or_query": "https://www.sciencedaily.com/rss/all.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "source_type": "rss",
+      "url_or_query": "https://www.technologyreview.com/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Ars Technica",
+      "source_type": "rss",
+      "url_or_query": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "The Verge",
+      "source_type": "rss",
+      "url_or_query": "https://www.theverge.com/rss/index.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Wired",
+      "source_type": "rss",
+      "url_or_query": "https://www.wired.com/feed/rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "IEEE Spectrum",
+      "source_type": "rss",
+      "url_or_query": "https://spectrum.ieee.org/feeds/feed.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "TechCrunch",
+      "source_type": "rss",
+      "url_or_query": "https://techcrunch.com/feed/",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "NASA Breaking News",
+      "source_type": "rss",
+      "url_or_query": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Phys.org",
+      "source_type": "rss",
+      "url_or_query": "https://phys.org/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Pesquisa FAPESP",
+      "source_type": "rss",
+      "url_or_query": "https://revistapesquisa.fapesp.br/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Tecnoblog",
+      "source_type": "rss",
+      "url_or_query": "https://tecnoblog.net/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "InfoMoney",
+      "source_type": "rss",
+      "url_or_query": "https://www.infomoney.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Vatican News (Português)",
+      "source_type": "rss",
+      "url_or_query": "https://www.vaticannews.va/pt.rss.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ge (Esportes)",
+      "source_type": "rss",
+      "url_or_query": "https://ge.globo.com/rss/ge/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MegaWhat",
+      "source_type": "rss",
+      "url_or_query": "https://megawhat.uol.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Medical Xpress",
+      "source_type": "rss",
+      "url_or_query": "https://medicalxpress.com/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Saúde",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/saude/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Música",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/musica/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Cinema",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/cinema/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Agência Brasil Cultura",
+      "source_type": "rss",
+      "url_or_query": "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Carros",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/carros/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Meio Ambiente",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/meio-ambiente/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    }
+  ],
+  "html_path": "/home/runner/work/novo-nexo-journal/novo-nexo-journal/output/NOVO_NEXO_2026-12-24.html",
+  "pdf_path": null,
+  "edition_type": "real",
+  "ai_enabled": false,
+  "metadata": {}
+}
