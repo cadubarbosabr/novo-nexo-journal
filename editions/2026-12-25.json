@@ -1,0 +1,1776 @@
+{
+  "id": "ed_20261225_084604",
+  "created_at": "2026-12-25T08:47:26.838724Z",
+  "period_start": "2026-12-24T08:46:04.717851Z",
+  "period_end": "2026-12-25T08:46:04.717851Z",
+  "timezone": "America/Sao_Paulo",
+  "stories": [
+    {
+      "id": "4804831eaec7652e",
+      "headline": "De canetas emagrecedoras a Alzheimer: as descobertas da ciência que marcaram 2026",
+      "subtitle": "",
+      "body": "Pesquisas sobre o uso de medicamentos contra a obesidade no tratamento do câncer, novas estratégias de imunoterapia, avanços no diagnóstico do Alzheimer e estudos sobre a relação entre memória e olfato estiveram entre os destaques da área da saúde em 2026. As canetas emagrecedoras, utilizadas no tratamento da obesidade e do diabetes tipo 2, podem ter benefícios no combate a determinados tipos de câncer.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-25T05:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/25/de-canetas-emagrecedoras-a-alzheimer-as-descobertas-da-ciencia-que-marcaram-2026.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T05:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 85.2,
+      "image_url": "https://s2-g1.glbimg.com/2thZ2Gh-KQqrcJtcFHISfHjLSfk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/X/t1R04AQQS14V9sykdADA/montagem-horizontal-1200px-5-.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "5e546c3b081a1b87",
+      "headline": "Papa Leão: Deus veio para estar com os homens como seu companheiro de caminho",
+      "subtitle": "Na missa da noite na Solenidade do Natal do Senhor, Leão XIV sublinhou que Deus \"fazendo-se homem, vindo na carne\", \"nos deu um critério de vida: a partilha\".",
+      "body": "\"A celebração desta Noite Santa recorda-nos que já não estamos sozinhos, que o Senhor está conosco e que, com a sua ajuda, podemos trabalhar para desfazer o emaranhado de nós do nosso presente, para desenredar fios de esperança e tecer juntos, no tear da vida, tramas de santidade para o futuro\", sublinhou.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-24T21:49:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-missa-noite-natal-deus-companheiro-caminho-jesus.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-24T21:49:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.2,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/24/2026-12-24-natale-del-signore--santa-messa-nella-notte/1798148516192.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b5cb384ff359d0a4",
+      "headline": "Entre nostalgia dos filmes e boicote a J.K. Rowling, série 'Harry Potter' deixa boa primeira impressão",
+      "subtitle": "Em pleno dia 25 de dezembro, a HBO apresentou os dois primeiros episódios da série \"Harry Potter e a Pedra Filosofal\", nova adaptação da obra de J.K. Rowling.",
+      "body": "O g1 assistiu aos dois primeiros episódios da produção e a conclusão inicial é que a série estreia com o pé direito, criando boas expectativas para o futuro da franquia na TV. Antes de entrar nos méritos da produção (e no que é preciso dar um pouco mais de atenção), é fundamental contextualizar parte da recepção do público com relação ao lançamento da série. Desde 2020, J.K. Rowling acumula declarações transfóbicas que abalaram sua relação com os fãs de \"Harry Potter\".",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-25T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Cinema",
+          "url": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/25/entre-nostalgia-dos-filmes-e-boicote-a-jk-rowling-serie-harry-potter-deixa-boa-primeira-impressao.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.2,
+      "image_url": "https://s2-g1.glbimg.com/qQK4_5tCrN3hlPOy-pI29CV8vxc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/g/JuYjRLS8WOi6yrwrZiDA/fotos-g1-1920-x-1080-px-14-.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "bec9eec863084c24",
+      "headline": "Imagem astronômica do dia: Região de formação estelar S106: O anjo da neve celestial",
+      "subtitle": "",
+      "body": "Como um anjo consegue suas asas? Neste caso, tudo começa com uma estrela. A imagem apresentada mostra uma região de formação estelar chamada Sharpless 2-106 (S106), observada em luz visível pelo Telescópio Espacial Hubble da NASA e pelo Telescópio Subaru no Havaí (mostrado em vermelho, marrom e azul). Os pontos roxos são fontes de raios X observadas com o Observatório de Raios X Chandra da NASA. No centro há uma estrela massiva e quente chamada IRS4 (Infrared Source 4).",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-25T05:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-25T05:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "04934134620fd405",
+      "headline": "Céu apronta o sétimo álbum de músicas inéditas",
+      "subtitle": "Céu apronta o sétimo álbum de músicas inéditas da carreira fonográfica iniciada em 2005, o primeiro com repertório novo desde “Novela” (2024).",
+      "body": "O álbum se chama “Opala” e tem lançamento previsto para o primeiro semestre de 2027. A produção musical de “Opala” é orquestrada pela artista com o baterista e produtor Pupillo Oliveira. “Opala” é o oitavo álbum gravado em estúdio por Céu, mas o sétimo com cancioneiro inédito. É que há cinco anos a cantora lançou um disco com regravações de músicas dos repertórios de outros artistas, “Um gosto de sol” (2021).",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-24T20:02:59Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/24/ceu-apronta-o-setimo-album-de-musicas-ineditas.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T20:02:59Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.4,
+      "image_url": "https://s2-g1.glbimg.com/cBb09csUwtq8b1w5UxX6vNDqBTc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/g/sA9SxnQgO2fKHIkr0ueQ/ceuluizaananias.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a868a9f4ce155290",
+      "headline": "Ouro sobe e estende ganhos em sessão com liquidez limitada pelo feriado de Natal",
+      "subtitle": "O contrato do ouro fechou em alta nesta quinta-feira, 24, estendendo os ganhos da véspera, em sessão de liquidez reduzida nesta véspera do Natal.",
+      "body": "Os investidores monitoram as sinalizações sobre a trajetória dos juros do Federal Reserve (Fed) e a queda dos preços do petróleo, além dos desdobramentos geopolíticos no Oriente Médio. Na Comex, divisão de metais da Bolsa Mercantil de Nova York (Nymex), o ouro para fevereiro encerrou em alta de 0,78%, a US$ 3.646,7 por onça-troy, enquanto a prata para março avançou 2,26%, a US$ 42,753 por onça-troy.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-24T19:21:49Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/ouro-sobe-e-estende-ganhos-em-sessao-com-liquidez-limitada-pelo-feriado-de-natal",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-24T19:21:49Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2025/07/Captura-de-tela-2025-07-17-133648.png?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d2970ee03d6f0bf1",
+      "headline": "Uma espaçonave olhou para a Terra para ver como detectar oceanos em exoplanetas",
+      "subtitle": "Observando a Terra a partir de uma espaçonave para entender como são os planetas vivos.",
+      "body": "Em 14 de fevereiro de 1990, a Voyager 1 virou sua câmera e fotografou a Terra a cerca de seis bilhões de quilômetros de distância. Na imagem, nosso planeta ocupa menos de um pixel: o que Carl Sagan mais tarde chamaria de Ponto Azul Pálido. Hoje, a NASA está planejando o Observatório de Mundos Habitáveis, com lançamento previsto para 2040.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-24T15:00:23Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets",
+          "domain": "arstechnica.com",
+          "quality": "B",
+          "published_at": "2026-12-24T15:00:23Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.9,
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b1a6dfcffedd0b1b",
+      "headline": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
+      "subtitle": "A biodiversidade brasileira concentra recursos genéticos de grande interesse científico e econômico.",
+      "body": "Um exemplo é o recente sequenciamento do genoma do açaí, por pesquisadores da Universidade Federal do Pará (UFPA) e da Embrapa publicado na revista Genome em junho deste ano. Os resultados são motivo de orgulho para o Pará. Eles vão acelerar o melhoramento da espécie e fortalecer a ciência feita na Amazônia. E o açaí não está sozinho. Pesquisadores da UFPA, da Embrapa e da Unesp publicaram o primeiro genoma do cupuaçu, cuja amêndoa rende uma manteiga muito usada na indústria de cosméticos.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-25T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/25/do-acai-ao-cupuacu-avanco-da-biotecnologia-traz-oportunidades-e-riscos-para-a-amazonia.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.7,
+      "image_url": "https://s2-g1.glbimg.com/ybZlz5EkNk62AcUt79hJqTpD4wM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/q/CFt3WlSguxUyApb6wtFA/acai.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "727a03511b26aa43",
+      "headline": "Robôs humanóides dão um passo atrás nas pernas",
+      "subtitle": "",
+      "body": "A promessa dos robôs totalmente humanóides é que, ao replicarem a forma humana, eles serão rapidamente capazes de se integrar em todos os tipos de trabalhos que os humanos realizam atualmente. Até agora, esta promessa permanece não concretizada. Apesar das demonstrações espalhafatosas e de alto nível, os robôs humanóides ainda não foram implantados em qualquer ambiente comercial de grande escala.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-24T14:00:03Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+          "domain": "spectrum.ieee.org",
+          "quality": "A",
+          "published_at": "2026-12-24T14:00:03Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.2,
+      "image_url": "https://spectrum.ieee.org/media-library/a-large-silver-and-black-robot-with-a-humanoid-upper-torso-and-a-wheeled-base-drives-through-a-modern-industrial-workspace.jpg?id=68933859&width=980",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9192125dd17f12c7",
+      "headline": "Natal sem apetite: como canetas emagrecedoras mudaram as ceias de fim de ano",
+      "subtitle": "Com o número crescente de pessoas que tomam medicamentos para emagrecer, como Mounjaro e Wegovy, o período de festas de fim de ano, marcado pela fartura de comida, poderá ser bem diferente.",
+      "body": "\"Na verdade, você nem pensa em comida porque não sente fome\", diz Nick Shannon, de 40 anos, que começou a receber injeções de Mounjaro em janeiro, por meio do Serviço Nacional de Saúde do Reino Unido (NHS, na sigla em inglês), equivalente ao SUS no Brasil. Até agora, Shannon perdeu 60 quilos : e não é o único.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-24T17:25:28Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/24/natal-sem-apetite-como-canetas-emagrecedoras-mudaram-as-ceias-de-fim-de-ano.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T17:25:28Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.2,
+      "image_url": "https://s2-g1.glbimg.com/DLp_oJaPUKrr75XYza3qouJuhSs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/u/oafQC6SB2F0mmBTVSBwA/natal-sem-apetite.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "22653a2193f02961",
+      "headline": "Super El Niño agrava seca na Amazônia e faz lagos encolherem até 70%, aponta estudo",
+      "subtitle": "",
+      "body": "Lagos na floresta amazônica brasileira estão secando em meio à seca persistente e ao calor, agravados em parte pelo chamado super El Niño deste ano, disseram pesquisadores e moradores à Reuters. Enquanto grande parte da América do Sul foi atingida por chuvas torrenciais, enchentes e deslizamentos, a Amazônia brasileira sofreu com um longo período de tempo seco.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-24T20:01:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/24/super-el-nino-agrava-seca-na-amazonia-e-faz-lagos-encolherem-ate-70percent-aponta-estudo.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T20:01:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.9,
+      "image_url": "https://s2-g1.glbimg.com/Co4gslUG_Dia5vIw3WYwM4yb5T4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/V/luoO13Q0eTYd5IB2iIpg/2026-12-24t194150z-1-lynxmpembn10x-rtroptp-4-brazil-el-nino-drought.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "379d95ec0f108a2c",
+      "headline": "Cantata de Natal produzida no Brasil chega a emissoras de quatro continentes",
+      "subtitle": "",
+      "body": "Com mais de 40 artistas da música católica brasileira, representantes de diferentes comunidades e carismas da Igreja, um coral de 70 vozes e 20 canções, a produção do Katholika TV será distribuída a 17 emissoras de televisão. Uma produção brasileira que reúne diferentes gerações da música católica chega neste Natal à programação de emissoras de televisão da América do Sul, América do Norte, Europa e Ásia.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-24T10:07:08Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/cantata-de-natal-produzida-no-brasil-katholika-tv.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-24T10:07:08Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/24/cantata-de-natal-katholika-2026-3.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "6db439851f2bad3d",
+      "headline": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
+      "subtitle": "Usando o Hubble, os astrónomos encontraram um planeta cuja atmosfera está a ser removida e canalizada em direção à estrela pelo campo magnético da estrela.",
+      "body": "Os planetas jovens fora do nosso sistema solar, chamados exoplanetas, podem estar sujeitos a tensões severas sob a influência da sua estrela hospedeira, especialmente se estiverem em órbitas próximas. Os ventos poderosos e a forte radiação da estrela ativa podem destruir a atmosfera do planeta, soprando-a para o espaço.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-24T10:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-24T10:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.4,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "fe1b2f8ec78006d6",
+      "headline": "Moçambique: Direitos Humanos no centro das críticas ao Informe",
+      "subtitle": "O Informe sobre o Estado Geral da Nação, apresentado pelo Presidente Daniel Chapo, na segunda-feira (21/12), na Assembleia da República, está a suscitar várias reacções.",
+      "body": "O Chefe do Estado destaca a resiliência de Moçambique e os progressos alcançados, mas para representantes da Igreja e da sociedade civil o discurso ficou aquém das expectativas dos cidadãos. Em causa estão a violência no Norte, a fome, o desemprego, os raptos e a falta de respostas concretas aos problemas do país.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-24T09:40:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/africa/news/2026-12/mocambique-direitos-humanos-justica-paz-governo-violencia-igreja.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-24T09:40:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.4,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/24/pe-bonifacio-julio-raca-coordenador-da-comissao-arquidiocesana-de-justica-e-paz-de-nampula.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f9a1d27288ec9592",
+      "headline": "Mattarella ao Papa: o Natal nos lembra que a paz é fruto de escolhas conscientes",
+      "subtitle": "",
+      "body": "Em sua mensagem a Leão XIV por ocasião do Natal, o presidente italiano expressou a esperança de que, nestes dias festivos e solenes, as consciências, tocadas pelos apelos do Pontífice, \"saibam redescobrir as razões do diálogo e da compreensão recíproca\". Os episódios de intolerância e violência, contudo, nos lembram que a proteção da liberdade religiosa continua sendo \"indispensável para a convivência civil e a dignidade humana\".",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-24T09:25:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/mattarella-mensagem-natal-papa-leao-xiv.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-24T09:25:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.4,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-visita-pastorale-alla-parrocchia-di-san-roberto-bella/1797781911599.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ccdf463a3498d912",
+      "headline": "O céu noturno não é o seu farm de servidores",
+      "subtitle": "",
+      "body": "Todo mundo odeia data centers. Ou pelo menos todo mundo odeia ter data centers perto deles. Mas aparentemente todos nós queremos cada vez mais poder computacional, então qual é a solução? Por que não explodir os data centers onde ninguém mora? Coloque-os em órbita. Problema resolvido.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-24T12:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-24T12:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "dc24d99f1cf42aa2",
+      "headline": "Ar-condicionado com IA já é mais buscado que modelo com Alexa",
+      "subtitle": "Midea e Samsung prometem até 30% de economia de energia com a tecnologia.",
+      "body": "Entenda o que ela faz e o que significam os botões do controle. Que tal usar a inteligência artificial para controlar o ar-condicionado? Esta nova tecnologia aparece em sexto lugar no ranking de buscas de recursos de ar-condicionado no país, segundo levantamento exclusivo feito pelo Google para o Tecnoblog. A IA ainda fica atrás do Wi-Fi, mas já supera a Alexa no interesse dos brasileiros. O levantamento considera as buscas iniciadas por “ar-condicionado com…”.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-24T14:50:31Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/ar-condicionado-com-ia-ja-e-mais-buscado-que-modelo-com-alexa",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-24T14:50:31Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-tbr-ar-condicionado-1060x596.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "03c308ed625695be",
+      "headline": "Ações da CSN sobem forte em Nova York após anúncio de acordo para vender ativo",
+      "subtitle": "CSN fechou acordo para vender siderúrgica alemã ao grupo espanhol Megasa.",
+      "body": "Em dia de Bolsa fechada na véspera do Natal e sem grandes variações do índice de ADRs (recibo de ações negociado nos EUA), um papel brasileiro se destaca nesta quinta-feira (24). Os ADRs SID, da CSN (CSNA3), subiram 3,42%, a US$ 0,5601 na Bolsa de Nova York, após chegarem a ter ganhos de mais de 6% mais cedo.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-24T18:13:29Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/csna3-acoes-da-csn-sobem-forte-em-nova-york-apos-anunciar-acordo-para-vender-ativo",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-24T18:13:29Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2019/06/operario-da-csn-bloomberg.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c9c94c72c4622c46",
+      "headline": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
+      "subtitle": "Na noite de Natal, o Recordar TV ganha a voz e a presença luminosa de Clara Nunes, em uma edição do clássico programa É preciso cantar, da extinta TVE do Rio de Janeiro.",
+      "body": "Gravado em 1979 e preservado no acervo da TV Brasil, o especial vai ao ar nesta quinta-feira (24), às 22h30, na emissora pública. Vestida de branco, entre os estúdios da TVE e os jardins do Parque da Cidade, Clara Nunes entoa o repertório do disco Esperança, além de outros sucessos. O programa tem interpretações memoráveis de canções como Guerreira, Meu canto é o que eu tenho pra dar, Canto das três raças, A deusa dos orixás, Conto de areia e Você passa eu acho graça.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-24T11:40:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Agência Brasil Cultura",
+          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
+          "domain": "agenciabrasil.ebc.com.br",
+          "quality": "B",
+          "published_at": "2026-12-24T11:40:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://imagens.ebc.com.br/DVN5kDIXAm0NP2OHJMrDbc-QSdE=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/tv-brasil-recordar-tv-clara-nunes-divulgacao-tv-brasil.jpg?itok=Z6J2jI2T",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "17362b313b37ff90",
+      "headline": "Rabbit R1 ‘renasce’ com revisão do software OS3",
+      "subtitle": "A Rabbit atualizou o R1, um dos primeiros gadgets dedicados de IA a chegar ao mercado, com um novo software que chama de “renascimento” para o hardware mal recebido.",
+      "body": "OS3 - que chama de “sistema operacional agente” - chega ao R1 tendo sido lançado anteriormente no macOS, Windows e Linux em setembro. Quando o R1 foi lançado em 2024, ele ficou desapontado - The Verge deu-lhe 3/10 em nossa análise, chamando-o de “pouco potente e mal cozido”. OS3 é uma reformulação fundamental de como deveria funcionar, aproveitando o fato de que os agentes de IA já alcançaram algumas das ambições do Rabbit.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-24T18:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-24T18:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.9,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0d86394909375e63",
+      "headline": "Presente de Natal? Otimistas, São Paulo e Lucas se reúnem para negociar renovação de contrato",
+      "subtitle": "O São Paulo e o atacante Lucas se reúnem nesta sexta-feira de Natal para discutir a renovação contratual do jogador.",
+      "body": "O vínculo atual do camisa 7 é válido somente até o dia 31 deste mês. Como antecipou o ge no início da semana, o encontro foi agendado pelo executivo Cícero Souza e terá a presença de Lucas e seus representantes. O São Paulo está otimista com a renovação do contrato. Cícero respeita muito a história de Lucas no clube e vê o camisa 7 como um pilar do time dentro e fora de campo. A ideia é que Lucas lidere e seja a referência de um novo e reformulado São Paulo.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-25T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/25/presente-de-natal-otimistas-sao-paulo-e-lucas-se-reunem-para-negociar-renovacao-de-contrato.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.7,
+      "image_url": "https://s2-ge.glbimg.com/GX1CJ2BY2vMlOMZ6BSMroml7O8o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/p/qmKOr8SyAaPwGgoBPR9Q/rib5385.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ff03654eb14d8239",
+      "headline": "Quais são as cidades mais frias do mundo hoje? Diferença entre Rio e Pokrovsk, na Rússia, é de 96ºC",
+      "subtitle": "",
+      "body": "Se você está grudado no ventilador nesta véspera de Natal, talvez sirva de consolo (ou de inveja): há cidades no mundo em que, nas últimas 24 horas, os termômetros marcaram mais de 50ºC abaixo de zero. No Brasil, 16 estados e o Distrito Federal estão sob alerta vermelho para onda de calor, o nível mais alto do Instituto Nacional de Meteorologia (Inmet). O Rio de Janeiro, por exemplo, pode chegar a 40°C nesta quinta-feira (24). Em São Paulo, a quarta (23) teve máxima de 36°C, recorde de 2026.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-24T15:06:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/24/cidades-mais-frias-do-mundo-hoje.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T15:06:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.4,
+      "image_url": "https://s2-g1.glbimg.com/nNtiygq6cV5WDav7Tb3OmmF8RK8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/l/EkHHpRTMqbAkSpNkMNAw/2026-12-21t125020z-1110058298-rc24cpanma3w-rtrmadp-3-russia-weather-yakutsk.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "fb24e109ad3201a7",
+      "headline": "Especialistas pedem ação proativa em diques envelhecidos",
+      "subtitle": "",
+      "body": "Prevê-se que o número de pessoas em todo o mundo expostas a grandes inundações aumente de 1,6 mil milhões para 1,9 mil milhões até 2100, enquanto os diques que mantêm as águas das cheias afastadas das casas, das explorações agrícolas e das cidades envelhecem à medida que o nível do mar sobe, as precipitações se tornam mais extremas e as tempestades se intensificam.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-24T14:20:08Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-24T14:20:08Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/experts-call-for-proac.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e3f540a47025d84b",
+      "headline": "Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027?",
+      "subtitle": "Prefixados e IPCA+ pagam taxas altas, mas marcação a mercado pede cautela de quem ainda não tem reserva.",
+      "body": "Quem chega a janeiro com R$ 1.000 para investir encontra um cenário já conhecido do investidor brasileiro: juros altos, títulos públicos pagando mais de 13% ao ano e inflação ainda acima do teto da meta. Com tanta opção pagando bem, a dúvida é se vale aproveitar as taxas agora ou guardar o dinheiro para imprevistos. O Comitê de Política Monetária (Copom) manteve a Selic em 13,75% ao ano em 9 de dezembro, na última reunião de 2026.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-25T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/tesouro-selic-bolsa-ou-exterior-onde-investir-r-1-mil-em-2027",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-25T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/pexels-steppewalker-41550561.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "771778de621aae1f",
+      "headline": "Nova variante da Covid-19 se espalha por todo o Brasil e já é a mais frequente, aponta Fiocruz",
+      "subtitle": "",
+      "body": "A nova variante da covid-19, a linhagem PJ.2.1, que chegou ao Brasil no fim de agosto, já está presente em todo o país, segundo levantamento do Instituto Oswaldo Cruz (IOC/Fiocruz) feito até 20 de dezembro. Análises de sequenciamento genético mostram que a PJ.2.1 se tornou a linhagem mais frequente entre as amostras de Sars-CoV-2 sequenciadas no Brasil. Entre 15 de novembro e 12 de dezembro, entre 411 amostras analisadas no país, 273 apresentaram essa variante, o que representa 66% do total.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-24T19:08:39Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/24/nova-variante-da-covid-19-se-espalha-por-todo-o-brasil-e-ja-e-a-mais-frequente-aponta-fiocruz.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T19:08:39Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.2,
+      "image_url": "https://s2-g1.glbimg.com/H2uVxcFnO6RMebQvUGWe3bWBeUA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/i/t5XYlUT36ghcPx9QwQhg/adobestock-494073807.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ecac299ee2b572a2",
+      "headline": "Pastoral Penitenciária na Beira, em Moçambique, promove Natal do recluso",
+      "subtitle": "",
+      "body": "A iniciativa, que beneficiou mais de mil reclusos divididos por três estabelecimentos penitenciários da província de Sofala : dois na cidade da Beira e um na cidade do Dondo :, decorreu no sábado, 19 de dezembro, envolvendo agentes da Pastoral Penitenciária da Arquidiocese da Beira.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-24T16:20:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-mocambique-natal-pastoral-reclusos-solidariedade-pobres.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-24T16:20:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/24/natal-recluso-beira.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b37fea25646572c5",
+      "headline": "Na Audiência Geral com o Papa para testemunhar que a paz nasce de pequenos gestos",
+      "subtitle": "",
+      "body": "Cerca de trezentas crianças de uma escola em Cápua entraram na Sala Paulo VI, na manhã de quarta-feira, 23 de dezembro, vestidas de Papai Noel para participar da Audiência Geral : a última antes do Natal : e ouvir a catequese de Leão XIV. Como é tradição, um grupo de gaiteiros de Molise também esteve presente.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-24T11:57:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-audiencia-geral-testemunhar-paz-nasce-pequenos-gestos.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-24T11:57:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/23/2026-12-23-udienza-generale/1798019821973.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "655f20ce1fd29bb3",
+      "headline": "Fizemos algumas grandes previsões para 2026 em voos espaciais. Como nos saímos?",
+      "subtitle": "Ainda estamos à espera de 14 das 20 coisas que pensávamos que poderiam acontecer em 2026.",
+      "body": "Havia muito sobre o que os repórteres espaciais escreveriam em 2026. Pela primeira vez em gerações, os humanos viajaram para as proximidades da Lua. A SpaceX capturou com sucesso a Starship retornando da órbita, levando os foguetes ao limite da reutilização total. Duas empresas chinesas lançaram foguetes propulsores de classe orbital, um feito que apenas a SpaceX e a Blue Origin haviam realizado antes. Várias missões importantes de ciência e exploração espacial foram lançadas este ano.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-24T12:00:10Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do",
+          "domain": "arstechnica.com",
+          "quality": "B",
+          "published_at": "2026-12-24T12:00:10Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4dd99aa83d7b40dd",
+      "headline": "Pressão alta pode afetar a visão: conheça quatro sinais de alerta",
+      "subtitle": "Você sabia que os olhos também podem revelar os impactos da pressão alta no organismo?",
+      "body": "Segundo o Departamento de Hipertensão Arterial da Sociedade Brasileira de Cardiologia (DHA/SBC), quando não controlada, a doença pode danificar os pequenos vasos sanguíneos da retina, região localizada no fundo dos olhos que participa da formação das imagens. Esse conjunto de alterações é chamado de retinopatia hipertensiva. Inicialmente silenciosa, a condição pode evoluir e comprometer a capacidade de enxergar.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-24T18:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/saude/pressao-alta-pode-afetar-a-visao-conheca-quatro-sinais-de-alerta",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-24T18:30:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/mufid-majnun-J0benOYAPbw-unsplash.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ff2f74604583c722",
+      "headline": "O significado da Encarnação do Verbo",
+      "subtitle": "Deus, em seu Filho Jesus Cristo, entrou na realidade humana e pecadora para dar-lhe os significados de vida, de paz e de amor.",
+      "body": "Ele é o Deus conosco (cfr. Mt 1,23). A grande notícia que nós ouviremos na noite de Natal será esta: “Hoje, na cidade de Davi, nasceu para vós um Salvador, que é o Cristo Senhor” (Lc 2, 11). No dia de Natal ouviremos a outra afirmação: “E a Palavra se fez carne e habitou entre nós” (Jo 1,14). Ele se fez gente, humano para nos levar até a sua altura, à divindade. Nós veremos a seguir como esta concepção foi descrita pelos padres da Igreja, os primeiros escritores cristãos.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-24T13:28:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/significado-encarnacao-verbo.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-24T13:28:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.1,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2018/12/29/sacra%20Famigliua%202.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3e164ef2b8541b41",
+      "headline": "Equilíbrio do elenco, janela, títulos: veja cinco desafios de Joaquín Papa no Flamengo",
+      "subtitle": "O técnico Joaquín Papa está prestes a chegar definitivamente ao Rio de Janeiro para assumir o comando do Flamengo.",
+      "body": "Contratado após a saída de Leonardo Jardim, o uruguaio de 40 anos precisará vencer alguns desafios logo de cara na nova empreitada. Ele chega acompanhado de outros quatro profissionais. São eles Ignacio Risso, Adrián Magallanes, Ignacio Barboza e Juan Giuffra. Além deles, Rodrigo Caio também retorna ao clube para fazer parte da comissão permanente e Eduardo Barroca comanda todos eles como coordenador técnico.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-25T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/25/equilibrio-do-elenco-janela-titulos-veja-cinco-desafios-de-joaquin-papa-no-flamengo.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/o269HiS9dQzVfG8-fYfKqnQ_to4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/3/TdcohwQI6i6TbcsRHwfA/whatsapp-image-2026-12-18-at-1.52.52-pm-2-.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "088c42bff9267096",
+      "headline": "Cabe no seu time? Veja gringos que estão livres no mercado ou em fim de contrato",
+      "subtitle": "Campeões mundiais, vencedores da Liga dos Campeões e referências de seleções...",
+      "body": "Alguns dos grandes nomes do futebol mundial chegam à reta final de 2026 com o futuro indefinido. Enquanto alguns estão sem clube há meses e ainda não anunciaram a aposentadoria, outros negociam a renovação de contratos que se encerram neste fim de ano. Com a proximidade da abertura da janela de transferências de janeiro, o ge reuniu nomes de jogadores experientes que podem reforçar equipes em 2027 sem que haja pagamento de taxa de transferência.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-25T05:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/25/cabe-no-seu-time-veja-gringos-que-estao-livres-no-mercado-ou-em-fim-de-contrato.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T05:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/QaMqB5-tlGsd4EQjPYtpwxiPQvI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/H/Mgd0ldRBCw4qhPPuZBoA/2026-08-14t181552z-1811105286-up1em8e1eqf8e-rtrmadp-3-soccer-saudi-hil-fai.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "251f1b51be844db6",
+      "headline": "Team RC renova com Zezinho Muggiati para a Stock Car em 2027",
+      "subtitle": "",
+      "body": "Após conduzir o curitibano Zezinho Muggiati à melhor temporada de sua carreira na Stock Car, a equipe RC anuncia a renovação com o piloto do carro #38 para a temporada 2027 da maior categoria do esporte a motor brasileiro. Muggiati chegou ao time chefiado por Marcel Campos no início deste ano, credenciado pelo título da Stock Light em 2023 e por duas temporadas de acúmulo de quilometragem e desenvolvimento como piloto do grid mais concorrido no Brasil.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-24T23:39:47Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/motor/blogs/voando-baixo/post/2026/12/24/team-rc-renova-com-zezinho-muggiati-para-a-stock-car-2027.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T23:39:47Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/vUZM4M6r1w6sSN3FrFGBH-VkBsc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/0/sAKAvqQ7AfBY1NA3biUg/whatsapp-image-2026-12-23-at-16.01.01-3-.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ef89fffeb387d1ed",
+      "headline": "Na véspera de Natal, CRB anuncia a contratação do técnico Luizinho Lopes",
+      "subtitle": "O CRB anunciou o substituto do técnico Fábio Matias nesta véspera de Natal.",
+      "body": "À noite, quando as famílias regatianas já estavam se preparando para a ceia, o clube divulgou o acerto com o técnico Luizinho Lopes, ex-Operário-PR. Neste mês, Matias mudou os rumos do planejamento do CRB e aceitou o convite do Sport. Executivo de futebol do Galo, Ítalo Rodrigues disse que buscaria um profissional que se encaixasse no perfil do elenco e chegou ao nome de Luizinho, de 45 anos. O técnico começou no Globo FC, em 2018, e passou por Confiança, América-RN, Treze, Uberlândia e Manaus.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-24T23:21:53Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/24/na-vespera-de-natal-crb-anuncia-a-contratacao-do-tecnico-luizinho-lopes.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T23:21:53Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/1nFsPUfAEyrPLj2q9_ni93CJQyM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/5/F5JjAZRyWh5vMsWsXTEA/whatsapp-image-2026-08-07-at-22.41.19.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "00c9e8f993034ea8",
+      "headline": "Inteligência epidemiológica: como a tecnologia pode ajudar o Brasil a prever surtos de doenças",
+      "subtitle": "As emergências em saúde pública exigem respostas coordenadas dos sistemas de saúde.",
+      "body": "Na pandemia de Covid-19 as fragilidades dos sistemas de vigilância do mundo todo foram expostas. Para ajudar os países a superar essas limitações, a Organização Mundial da Saúde (OMS) lançou, em 2023, um manual com diretrizes para o Alerta Precoce e Resposta (EWAR, na sigla em inglês), que indica caminhos para atuações estruturadas de preparação, vigilância e resposta a crises sanitárias.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-25T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/25/inteligencia-epidemiologica-como-a-tecnologia-pode-ajudar-o-brasil-a-prever-surtos-de-doencas.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-g1.glbimg.com/AgK-nBYrcb_lpZhN_nsg9DPoR_g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/b/032YanROCbnXbdcWtmtg/a-inteligencia-epidemiologica-avancou-muito-com-a-incorporacao-de-novas-tecnologias.-porem-especialistas-discutem-os-desafios-para-que-se-torne-acessivel-a-realidade-brasileira.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "350996c6603be768",
+      "headline": "China confirma três casos de coronavírus MERS, com uma morte, e OMS investiga origem",
+      "subtitle": "",
+      "body": "A China comunicou os resultados de análises laboratoriais realizadas em três casos de coronavírus da Síndrome Respiratória do Oriente Médio (MERS) detectados em seu território, anunciou a Organização Mundial da Saúde (OMS) nesta quinta-feira (24). O coronavírus MERS pode causar uma doença respiratória grave e é transmitido principalmente por dromedários, segundo a OMS. Os casos, confirmados em Urumqi, capital da região chinesa de Xinjiang, no noroeste do país, foram os primeiros notificados na China desde 2015.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-25T00:55:34Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/24/china-confirma-tres-casos-de-coronavirus-mers-com-uma-morte-e-oms-investiga-origem.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T00:55:34Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-g1.glbimg.com/SMGsHwPafv8Us6UYP78072WEIpc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/C/iiaTPfTeCVS6KMBHnyFg/adobestock-2282588191.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "32f944b67f339db2",
+      "headline": "Olhando para as estrelas, pesquisadores usam IA para decifrar antigos Diários Astronômicos da Babilônia",
+      "subtitle": "Há milhares de anos, os astrónomos babilónicos registaram cuidadosamente o que viam no céu noturno.",
+      "body": "Eles rastrearam as posições relativas da Lua, dos planetas e das estrelas, anotando-as juntamente com observações do clima, preços das commodities, níveis dos rios e outros eventos importantes.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-24T14:00:03Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-24T14:00:03Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/looking-to-the-stars-r.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c07826634bd5cf78",
+      "headline": "Detector de óxido de gálio alcança melhor resolução de energia",
+      "subtitle": "",
+      "body": "Um novo estudo melhorou a resolução energética de um detector de partículas alfa baseado em óxido de gálio (Ga2O3) de 4,3% para 3,05%, melhorando ainda mais seu desempenho espectroscópico.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-24T12:40:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-gallium-oxide-detector-energy-resolution.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-24T12:40:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/gallium-oxide-detector.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ca6580c3d3c11dbf",
+      "headline": "Já ouviu isso antes? Novo aplicativo prevê déjà vu",
+      "subtitle": "Pesquisadores da Universidade de St Andrews lançaram um novo aplicativo que visa coletar dados para o maior estudo já feito sobre déjà vu.",
+      "body": "DejaSeer convida os usuários a compartilhar de forma rápida e fácil suas experiências sobre o fenômeno, bem como aqueles momentos de lapso de memória na ponta da língua. O aplicativo irá então prever quando um usuário poderá experimentar o próximo déjà vu.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-24T14:20:03Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-heard-app-dj-vu.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-24T14:20:03Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.4,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/heard-this-one-before.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "146c9bba7b289189",
+      "headline": "Maior índice de triglicerídeos-glicose associado à depressão e ansiedade em pacientes com lúpus",
+      "subtitle": "",
+      "body": "Entre os participantes do Biobank do Reino Unido com lúpus eritematoso sistêmico (LES), um índice mais alto de triglicerídeos-glicose (TyG) está associado a maiores chances de morbidade no espectro de depressão-ansiedade, de acordo com um estudo publicado on-line na Medicine Discovery.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-24T12:20:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-higher-triglyceride-glucose-index-linked.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-24T12:20:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.4,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/higher-triglyceride-gl.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "806558b8eb5b285d",
+      "headline": "JWST identifica 'The Bazaar', um grupo de galáxias primitivas tomando forma como um núcleo de aglomerado de galáxias",
+      "subtitle": "Os astrónomos encontraram um grupo compacto de cinco galáxias com desvio para o vermelho 3,74, apelidado de “O Bazar”.",
+      "body": "Apenas 1,7 mil milhões de anos após o Big Bang, este grupo parece estar a reunir-se num enxame de galáxias mais brilhante (BCG). Observado com o Telescópio Espacial James Webb (JWST), o sistema contém uma enorme galáxia central e várias companheiras próximas, incluindo uma galáxia em fusão, rica em gás, que alberga um buraco negro ativo. O artigo de descoberta foi postado no servidor de pré-impressão arXiv em 8 de dezembro.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-24T20:20:05Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-24T20:20:05Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração. Verificação HTTP retornou código 403; link mantido conforme registro do feed.",
+      "editorial_score": 75.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/jwst-spots-the-bazaar.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "1e54fa4af804b9bb",
+      "headline": "Por que alguns mamíferos têm pupilas verticais? Um estudo de mais de 700 espécies desafia antigas explicações",
+      "subtitle": "Talvez tenhamos que repensar as nossas ideias sobre a razão pela qual alguns mamíferos têm pupilas verticais.",
+      "body": "Durante décadas, os cientistas sugeriram que ajudam a proteger as retinas sensíveis dos animais noturnos da luz brilhante. Alguns também propuseram que as pupilas verticais ajudem a emboscar predadores, como gatos domésticos, a avaliar a distância até suas presas. No entanto, um novo estudo de mais de 700 espécies de mamíferos encontrou poucas evidências que apoiassem qualquer uma das explicações, e os investigadores têm outra ideia.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-24T17:40:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-24T17:40:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/cat-eye-1.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2e3420ad0c20a4bc",
+      "headline": "Mudar a cor do laser redireciona elétrons de uma única molécula sem mover o feixe",
+      "subtitle": "Pesquisadores liderados por Hirofumi Yanagisawa, da Universidade de Shizuoka, descobriram uma maneira de controlar para onde os elétrons escapam de uma única molécula usando a cor da luz.",
+      "body": "A equipe incluiu Hirotaka Kitoh-Nishioka da Universidade Kindai e Neill Lambert do Centro RIKEN de Computação Quântica. A equipe manteve o laser focado no mesmo local. No entanto, uma ligeira mudança no comprimento de onda mudou o padrão de elétrons que chegam a um detector de um anel oval para dois lóbulos distintos. Voltar ao comprimento de onda original restaurou o anel. O estudo é publicado na Nature Communications.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-24T17:20:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-24T17:20:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/changing-the-color-of.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "008655448bac9584",
+      "headline": "Perguntas e respostas: O desafio do desenvolvimento de vacinas orais contra o câncer",
+      "subtitle": "A imunoterapia contra o câncer envolve a ativação do sistema imunológico do próprio paciente para ajudá-lo a atacar as células cancerígenas.",
+      "body": "Tem chamado a atenção nos últimos anos como o quarto método de tratamento do câncer, depois da cirurgia, radioterapia e quimioterapia (medicamentos anticâncer). O professor Shirakawa Toshiro, da Escola de Pós-Graduação em Ciência, Tecnologia e Inovação, está assumindo o desafio de desenvolver um tipo de imunoterapia: uma vacina oral terapêutica utilizando bactérias.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-24T17:00:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-qa-oral-cancer-vaccines.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-24T17:00:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/taking-on-the-challeng-1.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "72461bc6b07b8cb4",
+      "headline": "Uma misteriosa explosão de rádio vinda do espaço profundo viajou 11 bilhões de anos para chegar à Terra",
+      "subtitle": "Os astrónomos traçaram as suas origens até ao “meio-dia cósmico”, um período em que a formação estelar estava no seu auge e metade das galáxias existentes hoje foram formadas.",
+      "body": "Em 2024, os astrônomos detectaram um sinal incomum vindo do espaço profundo. Conhecida como explosão rápida de rádio, foi emitida num milésimo de segundo e a sua energia é equivalente à que 500 milhões de estrelas do tamanho do nosso Sol libertariam. Mas o que é impressionante nesta explosão de rádio específica é a sua viagem através do espaço. Viajou incrivelmente longe para chegar até nós: uma viagem que durou quase 11 mil milhões de anos: estabelecendo um novo recorde para este fenômeno.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-24T10:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth",
+          "domain": "wired.com",
+          "quality": "B",
+          "published_at": "2026-12-24T10:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.9,
+      "image_url": "https://media.wired.com/photos/6b181745a7f8a3d69bea88f5/master/pass/ra%CC%81diovy%CC%81_signa%CC%81l_FRB_20240304B_16-9.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e352de3620d4099d",
+      "headline": "O termostato inteligente rico em recursos da Aqara tem 25% de desconto apenas hoje",
+      "subtitle": "Se as suas contas de aquecimento já estão subindo neste inverno, um termostato inteligente é uma forma de potencialmente manter os custos de energia sob controle sem sacrificar o conforto.",
+      "body": "O Thermostat Hub W200 da Aqara é uma opção particularmente repleta de recursos e, até o final de hoje, 24 de dezembro, está atingindo seu nível mais baixo de $ 119,99 ($ 40 de desconto) na Amazon. O termostato de Aqara foi um dos dispositivos domésticos inteligentes mais impressionantes que vimos na CES 2026.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-24T15:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-24T15:30:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "69a184211ec49ebf",
+      "headline": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
+      "subtitle": "Para celebrar a noite de Natal, a TV Brasil e a Rádio Nacional levam ao ar um programa especial com a sambista Teresa Cristina, em um tributo a Cartola, nesta quinta-feira (24), às 23h.",
+      "body": "O espetáculo foi gravado em 12 de dezembro, no Teatro da Caixa Cultural, em Brasília, marcando o encerramento do 17° Festival de Música da Rádio Nacional. O especial de Natal das emissoras públicas tem apresentação de Karina Carvalho e Mario Sartorello, com direção artística de Waldecir de Oliveira. Durante a atração, a cantora e compositora carioca interpreta clássicos de Cartola em uma formação intimista, acompanhada pelo violão de sete cordas de Samara Líbano.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-24T12:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Agência Brasil Cultura",
+          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina",
+          "domain": "agenciabrasil.ebc.com.br",
+          "quality": "B",
+          "published_at": "2026-12-24T12:30:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://imagens.ebc.com.br/tseFMCJmuuYoqmyLhARdWOUNuBM=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/tv-brasil-e-radio-nacional-especial-de-natal-teresa-cristina-divulgacao-tv-brasil.jpg?itok=nsWjhmoO",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "97e16e4a196eb005",
+      "headline": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
+      "subtitle": "No dia 25 de dezembro, cristãos de todo o mundo celebram o Natal, data que marca o nascimento de Jesus Cristo.",
+      "body": "Aqui no Brasil e em muitos países, o dia é rodeada por simbolismos: árvore, presépio, presentes, ceia. Mas nem todo mundo vive o espírito natalino da mesma forma. Na Igreja Católica, a comemoração é permeada por rituais. Frei Flávio, reitor e pároco da Basílica Santuário São Francisco de Assis, em Brasília, diz que a data é, junto com a Páscoa, a mais importante celebração da Igreja.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-24T12:15:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Agência Brasil Cultura",
+          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo",
+          "domain": "agenciabrasil.ebc.com.br",
+          "quality": "B",
+          "published_at": "2026-12-24T12:15:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://imagens.ebc.com.br/6zRvJL8WJsCYcRODnX8vaiJwAUs=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/natal-sp_rvrsa_2012215403.jpg?itok=7aklWrP0",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "31c18f2d309d34aa",
+      "headline": "O Natal de Simone",
+      "subtitle": "Então é Natal e é aniversário de Simone, cantora importante na minha formação musical.",
+      "body": "Nascida em 25 de dezembro de 1949, Simone faz 77 anos hoje, dia de Natal. Ouço Simone com atenção há 50 anos, precisamente desde 1976, ano em que a descobri com a gravação de “O que será (À flor da terra)” (Chico Buarque), feita pela cantora para a trilha sonora do filme “Dona Flor e seus dois maridos”, blockbuster do cinema brasileiro naquele ano de 1986.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-25T03:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/25/o-natal-de-simone.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T03:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/ozEN43o7-QEi_mtxUOZ6u4sa5Ds=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/i/AnfSpRQTSVe6pcQv1luQ/entao-e-natal-imagens-assessoria-03-v2.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a2f7034839764066",
+      "headline": "Natal terá calor extremo em diferentes capitais e risco de temporais no Sul e Norte; veja previsão para sexta-feira (25)",
+      "subtitle": "O Natal será marcado por calor intenso, temperaturas de até 41°C e risco de temporais em diferentes regiões do Brasil nesta sexta-feira (25).",
+      "body": "Segundo a Climatempo, a combinação de altas temperaturas, umidade e sistemas meteorológicos deve provocar pancadas fortes de chuva, principalmente no Sul e no Norte do país. O cenário exige atenção especial no Rio Grande do Sul, onde a formação de áreas de baixa pressão e a aproximação de uma frente fria aumentam o risco de tempestades. O sistema, que se forma entre o Uruguai e a Argentina, deve avançar pela fronteira gaúcha no fim da noite.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-25T03:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/25/natal-tera-calor-extremo-em-diferentes-capitais-e-risco-de-temporais-no-sul-e-norte-veja-previsao-para-sexta-feira-25.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T03:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/InD5alD-eAfcbOa44Lrho2b2keA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/q/aJfZjoQ2a6Q9Lzv0nQwQ/previsao-jn-25.12.00-02-38-10.quadro002-1-.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f9be42f1f1976012",
+      "headline": "Cientistas descobrem uma característica surpreendentemente humana em babuínos",
+      "subtitle": "Dois babuínos desistiram repetidamente de recompensas alimentares fáceis em favor de tarefas mais desafiadoras.",
+      "body": "A descoberta surpreendente sugere que alguns macacos podem achar a aprendizagem inerentemente gratificante, revelando uma forma potencialmente mais profunda de curiosidade animal. Para alguns macacos, a satisfação de aprender algo novo pode ser uma recompensa em si. Uma experiência intrigante revelou que certos babuínos escolhem voluntariamente tarefas desafiadoras em detrimento de tarefas mais fáceis, mesmo quando isso significa deixar passar recompensas alimentares garantidas.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-24T10:24:55Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+          "domain": "sciencedaily.com",
+          "quality": "B",
+          "published_at": "2026-12-24T10:24:55Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://www.sciencedaily.com/images/1920/guinea-baboons.webp",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d59da6554a07a69c",
+      "headline": "Sensação térmica: entenda como é medida e por que ela pode variar de pessoa para pessoa",
+      "subtitle": "O que é e como é medida a sensação térmica?",
+      "body": "Na primeira semana do verão, boa parte do Brasil está sofrendo com as altas temperaturas causadas por uma forte onda de calor, que começou oficialmente na quarta-feira (23). O fenômeno deve se estender ao menos até dia 1 de janeiro e pode fazer com que algumas cidades tenham marcas até 7°C acima do esperado para o mês. Com a expectativa de dias muito quentes, a sensação térmica em alguns locais pode superar os 45ºC.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-24T13:37:09Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/24/sensacao-termica-entenda-como-e-medida-e-por-que-ela-pode-variar-de-pessoa-para-pessoa.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T13:37:09Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.4,
+      "image_url": "https://s2-g1.glbimg.com/Mpp9FFL0q-V4Mg_GO-x0lSor5jA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/j/t/q88VQ2TTCnfTRwf7KEeA/globo-canal-5-20250204-1800-frame-313317.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "33ac1ae27f5cf467",
+      "headline": "Os raios X capturam o primeiro instantâneo atômico da principal enzima produtora de metano em seu estado ativo",
+      "subtitle": "",
+      "body": "Depois de uma pesquisa que abrangeu quase quatro décadas, os pesquisadores capturaram o primeiro instantâneo da forma ativa da enzima microbiana que produz a maior parte do metano do mundo, que é um componente importante do gás natural, a segunda fonte de energia mais utilizada nos EUA.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-24T14:20:05Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-24T14:20:05Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 71.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/x-rays-capture-first-a.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "1c7a172458e003a4",
+      "headline": "Novo método de recozimento permite escalonamento com baixas perdas de módulos solares de perovskita",
+      "subtitle": "Os módulos solares de perovskita são uma tecnologia fotovoltaica emergente que utiliza materiais que absorvem luz.",
+      "body": "Os módulos consistem em múltiplas células solares de perovskita interconectadas montadas em um dispositivo maior. Os módulos solares de perovskita são considerados uma alternativa promissora aos módulos solares convencionais devido à sua alta eficiência de conversão de energia (PCE) e potencial para custos de fabricação mais baixos.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-24T12:20:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-annealing-method-enables-loss-scaling.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-24T12:20:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 71.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/new-annealing-method-e.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "headlines": [
+    {
+      "id": "4804831eaec7652e",
+      "headline": "De canetas emagrecedoras a Alzheimer: as descobertas da ciência que marcaram 2026",
+      "subtitle": "",
+      "body": "Pesquisas sobre o uso de medicamentos contra a obesidade no tratamento do câncer, novas estratégias de imunoterapia, avanços no diagnóstico do Alzheimer e estudos sobre a relação entre memória e olfato estiveram entre os destaques da área da saúde em 2026. As canetas emagrecedoras, utilizadas no tratamento da obesidade e do diabetes tipo 2, podem ter benefícios no combate a determinados tipos de câncer.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-25T05:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/25/de-canetas-emagrecedoras-a-alzheimer-as-descobertas-da-ciencia-que-marcaram-2026.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T05:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 85.2,
+      "image_url": "https://s2-g1.glbimg.com/2thZ2Gh-KQqrcJtcFHISfHjLSfk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/X/t1R04AQQS14V9sykdADA/montagem-horizontal-1200px-5-.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "5e546c3b081a1b87",
+      "headline": "Papa Leão: Deus veio para estar com os homens como seu companheiro de caminho",
+      "subtitle": "Na missa da noite na Solenidade do Natal do Senhor, Leão XIV sublinhou que Deus \"fazendo-se homem, vindo na carne\", \"nos deu um critério de vida: a partilha\".",
+      "body": "\"A celebração desta Noite Santa recorda-nos que já não estamos sozinhos, que o Senhor está conosco e que, com a sua ajuda, podemos trabalhar para desfazer o emaranhado de nós do nosso presente, para desenredar fios de esperança e tecer juntos, no tear da vida, tramas de santidade para o futuro\", sublinhou.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-24T21:49:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-missa-noite-natal-deus-companheiro-caminho-jesus.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-24T21:49:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.2,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/24/2026-12-24-natale-del-signore--santa-messa-nella-notte/1798148516192.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b5cb384ff359d0a4",
+      "headline": "Entre nostalgia dos filmes e boicote a J.K. Rowling, série 'Harry Potter' deixa boa primeira impressão",
+      "subtitle": "Em pleno dia 25 de dezembro, a HBO apresentou os dois primeiros episódios da série \"Harry Potter e a Pedra Filosofal\", nova adaptação da obra de J.K. Rowling.",
+      "body": "O g1 assistiu aos dois primeiros episódios da produção e a conclusão inicial é que a série estreia com o pé direito, criando boas expectativas para o futuro da franquia na TV. Antes de entrar nos méritos da produção (e no que é preciso dar um pouco mais de atenção), é fundamental contextualizar parte da recepção do público com relação ao lançamento da série. Desde 2020, J.K. Rowling acumula declarações transfóbicas que abalaram sua relação com os fãs de \"Harry Potter\".",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-25T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Cinema",
+          "url": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/25/entre-nostalgia-dos-filmes-e-boicote-a-jk-rowling-serie-harry-potter-deixa-boa-primeira-impressao.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.2,
+      "image_url": "https://s2-g1.glbimg.com/qQK4_5tCrN3hlPOy-pI29CV8vxc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/g/JuYjRLS8WOi6yrwrZiDA/fotos-g1-1920-x-1080-px-14-.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "bec9eec863084c24",
+      "headline": "Imagem astronômica do dia: Região de formação estelar S106: O anjo da neve celestial",
+      "subtitle": "",
+      "body": "Como um anjo consegue suas asas? Neste caso, tudo começa com uma estrela. A imagem apresentada mostra uma região de formação estelar chamada Sharpless 2-106 (S106), observada em luz visível pelo Telescópio Espacial Hubble da NASA e pelo Telescópio Subaru no Havaí (mostrado em vermelho, marrom e azul). Os pontos roxos são fontes de raios X observadas com o Observatório de Raios X Chandra da NASA. No centro há uma estrela massiva e quente chamada IRS4 (Infrared Source 4).",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-25T05:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-25T05:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "04934134620fd405",
+      "headline": "Céu apronta o sétimo álbum de músicas inéditas",
+      "subtitle": "Céu apronta o sétimo álbum de músicas inéditas da carreira fonográfica iniciada em 2005, o primeiro com repertório novo desde “Novela” (2024).",
+      "body": "O álbum se chama “Opala” e tem lançamento previsto para o primeiro semestre de 2027. A produção musical de “Opala” é orquestrada pela artista com o baterista e produtor Pupillo Oliveira. “Opala” é o oitavo álbum gravado em estúdio por Céu, mas o sétimo com cancioneiro inédito. É que há cinco anos a cantora lançou um disco com regravações de músicas dos repertórios de outros artistas, “Um gosto de sol” (2021).",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-24T20:02:59Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/24/ceu-apronta-o-setimo-album-de-musicas-ineditas.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-24T20:02:59Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.4,
+      "image_url": "https://s2-g1.glbimg.com/cBb09csUwtq8b1w5UxX6vNDqBTc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/g/sA9SxnQgO2fKHIkr0ueQ/ceuluizaananias.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "editorial_summary": "De canetas emagrecedoras a Alzheimer: as descobertas da ciência que marcaram 2026 (Saúde e biotecnologia, score 85,2). Pesquisas sobre o uso de medicamentos contra a obesidade no tratamento do câncer, novas estratégias de imunoterapia, avanços no diagnóstico do Alzheimer e estudos sobre a relação…",
+  "trends": [],
+  "discoveries": [
+    {
+      "title": "De canetas emagrecedoras a Alzheimer: as descobertas da ciência que marcaram 2026",
+      "summary": "Pesquisas sobre o uso de medicamentos contra a obesidade no tratamento do câncer, novas estratégias de imunoterapia, avanços no diagnóstico do Alzheimer e estudos sobre a relação entre memória e olfato estiveram entre os destaques da área…",
+      "category_name": "Saúde e biotecnologia",
+      "source_name": "g1 Saúde",
+      "source_url": "https://g1.globo.com/saude/noticia/2026/12/25/de-canetas-emagrecedoras-a-alzheimer-as-descobertas-da-ciencia-que-marcaram-2026.ghtml"
+    },
+    {
+      "title": "Imagem astronômica do dia: Região de formação estelar S106: O anjo da neve celestial",
+      "summary": "Como um anjo consegue suas asas? Neste caso, tudo começa com uma estrela. A imagem apresentada mostra uma região de formação estelar chamada Sharpless 2-106 (S106), observada em luz visível pelo Telescópio Espacial Hubble da NASA e pelo…",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel"
+    },
+    {
+      "title": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
+      "summary": "Os planetas jovens fora do nosso sistema solar, chamados exoplanetas, podem estar sujeitos a tensões severas sob a influência da sua estrela hospedeira, especialmente se estiverem em órbitas próximas.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere"
+    },
+    {
+      "title": "Especialistas pedem ação proativa em diques envelhecidos",
+      "summary": "Prevê-se que o número de pessoas em todo o mundo expostas a grandes inundações aumente de 1,6 mil milhões para 1,9 mil milhões até 2100, enquanto os diques que mantêm as águas das cheias afastadas das casas, das explorações agrícolas e das…",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html"
+    },
+    {
+      "title": "Detector de óxido de gálio alcança melhor resolução de energia",
+      "summary": "Um novo estudo melhorou a resolução energética de um detector de partículas alfa baseado em óxido de gálio (Ga2O3) de 4,3% para 3,05%, melhorando ainda mais seu desempenho espectroscópico.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-gallium-oxide-detector-energy-resolution.html"
+    }
+  ],
+  "market_quotes": [],
+  "source_audit": [
+    {
+      "source_name": "Nature",
+      "source_type": "rss",
+      "url_or_query": "https://www.nature.com/nature.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ScienceDaily",
+      "source_type": "rss",
+      "url_or_query": "https://www.sciencedaily.com/rss/all.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "source_type": "rss",
+      "url_or_query": "https://www.technologyreview.com/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Ars Technica",
+      "source_type": "rss",
+      "url_or_query": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "The Verge",
+      "source_type": "rss",
+      "url_or_query": "https://www.theverge.com/rss/index.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Wired",
+      "source_type": "rss",
+      "url_or_query": "https://www.wired.com/feed/rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "IEEE Spectrum",
+      "source_type": "rss",
+      "url_or_query": "https://spectrum.ieee.org/feeds/feed.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "TechCrunch",
+      "source_type": "rss",
+      "url_or_query": "https://techcrunch.com/feed/",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "NASA Breaking News",
+      "source_type": "rss",
+      "url_or_query": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Phys.org",
+      "source_type": "rss",
+      "url_or_query": "https://phys.org/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Pesquisa FAPESP",
+      "source_type": "rss",
+      "url_or_query": "https://revistapesquisa.fapesp.br/feed/",
+      "status": "ERROR",
+      "items_collected": 0,
+      "error_message": "Server error '502 Bad Gateway' for url 'https://revistapesquisa.fapesp.br/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+    },
+    {
+      "source_name": "Tecnoblog",
+      "source_type": "rss",
+      "url_or_query": "https://tecnoblog.net/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "InfoMoney",
+      "source_type": "rss",
+      "url_or_query": "https://www.infomoney.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Vatican News (Português)",
+      "source_type": "rss",
+      "url_or_query": "https://www.vaticannews.va/pt.rss.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ge (Esportes)",
+      "source_type": "rss",
+      "url_or_query": "https://ge.globo.com/rss/ge/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MegaWhat",
+      "source_type": "rss",
+      "url_or_query": "https://megawhat.uol.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Medical Xpress",
+      "source_type": "rss",
+      "url_or_query": "https://medicalxpress.com/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Saúde",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/saude/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Música",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/musica/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Cinema",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/cinema/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Agência Brasil Cultura",
+      "source_type": "rss",
+      "url_or_query": "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Carros",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/carros/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Meio Ambiente",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/meio-ambiente/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    }
+  ],
+  "html_path": "/home/runner/work/novo-nexo-journal/novo-nexo-journal/output/NOVO_NEXO_2026-12-25.html",
+  "pdf_path": null,
+  "edition_type": "real",
+  "ai_enabled": false,
+  "metadata": {}
+}
