@@ -37,7 +37,11 @@ Todo novo caderno (`slug`) deve ser adicionado simultaneamente em:
 3. `ui/src/data/edition.js` (`CATEGORY_ORDER` e `CATEGORY_META` com paleta `light`, `dark` e `soft`)
 4. `radar/templates/newspaper.html` (bloco `--sec-accent` e `--sec-tint`)
 
-## 5. Checklist Pré-Push
+## 5. Compartilhamento de Matérias
+- Os botões (E-mail, WhatsApp, LinkedIn, Facebook e X) ficam na leitura da matéria, em `ui/src/components/ShareButtons.jsx`, com as logos em SVG embutido. Nunca usar widgets ou scripts das redes.
+- O link compartilhado é `/materias/DATA/ID.html`, gerado por `scripts/build_pages.py` com título, resumo e foto da matéria para a prévia das redes. Ele abre a edição em `#materia=ID`.
+
+## 6. Checklist Pré-Push
 1. Se qualquer arquivo em `ui/` for alterado, recompilar `radar/templates/atlas_broadsheet.html` via `ui/build.ps1`.
 2. Verificar responsividade mobile-first (`360px` a desktop), sem overflow horizontal.
 3. Aplicar, commitar e enviar sempre para `cadubarbosabr/novo-nexo-journal` (`main`).

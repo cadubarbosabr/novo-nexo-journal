@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import json
+import os
 import shutil
 import sys
+from html import escape
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -14,8 +16,46 @@ if str(PROJECT_ROOT) not in sys.path:
 from radar.config import load_config  # noqa: E402
 from radar.folhinha_catolica import fetch_folhinha_catolica  # noqa: E402
 from radar.market_quotes import fetch_market_and_portfolio_quotes  # noqa: E402
-from radar.models import Edition  # noqa: E402
+from radar.models import Edition, PublishedStory  # noqa: E402
 from radar.publishers.html_generator import HTMLGenerator  # noqa: E402
+
+
+SITE_URL = os.environ.get("SITE_URL", "https://novonexo.cadubarbosa.com.br").rstrip("/")
+
+
+def render_share_page(story: PublishedStory, date_slug: str) -> str:
+    """Página de compartilhamento: dá título, resumo e foto da matéria às redes e abre o jornal nela.
+
+    As redes não executam JavaScript e ignoram o que vem depois do `#`, então um link direto
+    para a edição mostraria sempre a capa do jornal na prévia.
+    """
+    title = escape(story.headline)
+    description = escape(story.subtitle or story.body[:200])
+    image = escape(story.image_url or f"{SITE_URL}/og-image.png")
+    target = f"../../editions/{date_slug}.html#materia={story.id}"
+    return f"""<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>{title} | NOVO NEXO</title>
+    <meta name="description" content="{description}" />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="NOVO NEXO" />
+    <meta property="og:url" content="{SITE_URL}/materias/{date_slug}/{story.id}.html" />
+    <meta property="og:title" content="{title}" />
+    <meta property="og:description" content="{description}" />
+    <meta property="og:image" content="{image}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>location.replace("{target}");</script>
+  </head>
+  <body>
+    <p><a href="{target}">{title}</a></p>
+  </body>
+</html>
+"""
 
 
 def build_pages(
@@ -96,6 +136,7 @@ def build_pages(
             meta["portfolio_quotes"] = [q.model_dump() for q in portfolio_quotes]
         meta["archive"] = archive_meta
         meta["archive_current"] = date_slug
+        meta["share_base"] = f"{SITE_URL}/materias/{date_slug}"
         folhinha = fetch_folhinha_catolica(date_slug, timezone_name=edition.timezone)
         if folhinha:
             meta["folhinha_catolica"] = folhinha
@@ -106,6 +147,13 @@ def build_pages(
         out_html_path = site_dir / "editions" / f"{date_slug}.html"
         out_html_path.write_text(html, encoding="utf-8")
         shutil.copyfile(json_path, site_dir / "editions" / f"{date_slug}.json")
+
+        share_dir = site_dir / "materias" / date_slug
+        share_dir.mkdir(parents=True, exist_ok=True)
+        for story in edition.stories:
+            (share_dir / f"{story.id}.html").write_text(
+                render_share_page(story, date_slug), encoding="utf-8"
+            )
 
         index_entries.append(
             {

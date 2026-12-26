@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { loadEditionData, formatDateBR } from './data/edition';
+import { loadEditionData, formatDateBR, getStoryFromHash } from './data/edition';
 import StoryReaderModal from './components/StoryReaderModal';
 import AtlasBroadsheet from './themes/AtlasBroadsheet';
 
@@ -25,7 +25,7 @@ export default function App() {
   const [edition] = useState(() => loadEditionData());
   const [fontScale, setFontScale] = useState(getInitialFontScale);
   const [darkMode, setDarkMode] = useState(getInitialDarkMode);
-  const [selectedStory, setSelectedStory] = useState(null);
+  const [selectedStory, setSelectedStory] = useState(() => getStoryFromHash(edition.stories || []));
 
   const stories = edition.stories || [];
   const timezone = edition.timezone || 'America/Sao_Paulo';
@@ -54,6 +54,14 @@ export default function App() {
     document.title = `NOVO NEXO | ${dateLabel}${demoSuffix}`;
   }, [edition.created_at, edition.edition_type, timezone]);
 
+  const handleCloseStory = () => {
+    setSelectedStory(null);
+    // Sem isto, recarregar a página reabriria a matéria que veio no link compartilhado
+    if (window.location.hash.startsWith('#materia=')) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+  };
+
   const handleDecreaseFont = () =>
     setFontScale((s) => Math.max(0.88, Math.round((s - 0.08) * 100) / 100));
   const handleIncreaseFont = () =>
@@ -78,11 +86,12 @@ export default function App() {
         story={selectedStory}
         stories={stories}
         timezone={timezone}
+        shareBase={edition.metadata?.share_base}
         darkMode={darkMode}
         fontScale={fontScale}
         onDecreaseFont={handleDecreaseFont}
         onIncreaseFont={handleIncreaseFont}
-        onClose={() => setSelectedStory(null)}
+        onClose={handleCloseStory}
         onSelectStory={setSelectedStory}
       />
     </>

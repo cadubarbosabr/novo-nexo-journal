@@ -144,6 +144,20 @@ export function loadEditionData() {
   return JSON.parse(raw);
 }
 
+/**
+ * Link público da matéria. `shareBase` só existe no site publicado (scripts/build_pages.py);
+ * no arquivo local, compartilha a matéria original da fonte.
+ */
+export function getShareUrl(story, shareBase) {
+  return shareBase ? `${shareBase}/${story.id}.html` : story.sources?.[0]?.url || '';
+}
+
+/** Matéria pedida no endereço (#materia=ID), usada por quem chega por um link compartilhado. */
+export function getStoryFromHash(stories) {
+  const id = window.location.hash.match(/^#materia=(.+)$/)?.[1];
+  return (id && stories.find((s) => s.id === id)) || null;
+}
+
 export function formatDateBR(isoString, tz = 'America/Sao_Paulo') {
   if (!isoString) return 'Data não informada';
   const d = new Date(isoString);

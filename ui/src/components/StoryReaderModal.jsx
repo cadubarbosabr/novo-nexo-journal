@@ -12,6 +12,7 @@ import {
   Minus,
   Plus,
 } from 'lucide-react';
+import ShareButtons from './ShareButtons';
 import StoryMedia from './StoryMedia';
 import {
   getCategoryPalette,
@@ -25,6 +26,7 @@ export default function StoryReaderModal({
   story,
   stories,
   timezone,
+  shareBase,
   darkMode,
   fontScale,
   onDecreaseFont,
@@ -177,6 +179,8 @@ export default function StoryReaderModal({
               {story.subtitle}
             </p>
           )}
+
+          <ShareButtons story={story} shareBase={shareBase} className="mb-6" />
 
           <StoryMedia story={story} darkMode={darkMode} aspect="aspect-[16/9]" className="mb-6" />
 
