@@ -1,0 +1,1672 @@
+{
+  "id": "ed_20261226_084616",
+  "created_at": "2026-12-26T08:47:35.507480Z",
+  "period_start": "2026-12-25T08:46:16.227978Z",
+  "period_end": "2026-12-26T08:46:16.227978Z",
+  "timezone": "America/Sao_Paulo",
+  "stories": [
+    {
+      "id": "e4a78f48ace65407",
+      "headline": "Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos",
+      "subtitle": "Com estoque recorde e vendas mais fracas na classe média, comprador ganha poder de barganha; financiamento, porém, deve continuar caro.",
+      "body": "O ano de 2027 pode oferecer uma combinação peculiar para quem pretende comprar a casa própria: mais oportunidades para negociar preços, mas poucas perspectivas de alívio imediato nos juros do financiamento imobiliário. Com a expectativa de desaceleração das vendas e dos lançamentos, especialmente nos segmentos de médio e alto padrão, compradores com capacidade financeira para assumir um financiamento poderão encontrar vendedores mais dispostos a negociar.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-26T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-26T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 84.5,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2025/12/cropped-19907.jpg?fit=225%2C300&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "60c20ea0aa1db3f2",
+      "headline": "Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?",
+      "subtitle": "Da contratação de serviços às compras feitas por agentes virtuais, cinco tendências podem mudar a forma como as empresas utilizam a inteligência artificial.",
+      "body": "O número de aplicações de inteligência artificial (IA) nas empresas cresceu mais de 400% em um ano. Apesar desse avanço, apenas um em cada cinco projetos apresenta retorno positivo sobre o investimento (ROI), segundo dados do Gartner apresentados na CIO & IT Executive Conference 2026. A distância entre as expectativas e os resultados também aparece na produtividade.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-25T15:27:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/inteligencia-artificial-2027-retorno-investimentos",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-25T15:27:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Cinco-chips-e-um-retorno-dourado.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "935a789dc5b14db1",
+      "headline": "Pesquisadores encontram árvore considerada extinta na Mata Atlântica",
+      "subtitle": "Uma espécie de árvore considerada extinta no mundo foi encontrada na Mata Atlântica, no estado do Rio de Janeiro.",
+      "body": "Pesquisadores afirmam que a descoberta representa um marco para a preservação de uma das florestas mais ameaçadas do planeta. A Mata Atlântica ocupa cerca de 15% do território brasileiro, em 17 estados. É um dos biomas mais ricos e ameaçados do planeta. No Brasil, é a floresta mais devastada, mas ainda surpreende. A reportagem esteve na Reserva Biológica Poço das Antas, em Silva Jardim, na Baixada Litorânea do estado do Rio, com uma imensa diversidade de plantas e animais.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-26T00:57:52Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/pesquisadores-encontram-arvore-considerada-extinta-na-mata-atlantica.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-26T00:57:52Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.0,
+      "image_url": "https://s2-g1.glbimg.com/LjTQywTf_fgPvAWE70wOPPuy7lo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/9/1JtUT1QHmZS2fgV5jWCg/globo-canal-4-20261225-2000-frame-96165.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "278f19f9a722a54f",
+      "headline": "Estudo encontra outros estudos com dados gerados “aleatoriamente”",
+      "subtitle": "Investigação identificou centenas de trabalhos com números gerados por computador.",
+      "body": "Centenas de artigos científicos contêm dados aparentemente gerados por computador, em vez de serem coletados durante as pesquisas. A descoberta partiu de dois investigadores que conseguiram reproduzir os números desses trabalhos usando algoritmos de geração de números aleatórios. A investigação, segundo o Ars Techcnica, desenvolveu ferramentas para detectar erros e possíveis fraudes em publicações científicas.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-25T13:26:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/estudo-encontra-outros-estudos-com-dados-gerados-aleatoriamente",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-25T13:26:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.9,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2025/10/ai-inteligencia-articial-edited-1060x596.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f6f7ac43e7c99b1b",
+      "headline": "Patrão o viu como rival e o demitiu; hoje ele fatura R$ 150 milhões com eventos",
+      "subtitle": "Leonardo Ferreira queria alugar o equipamento à empresa onde trabalhava, mas o chefe viu ali um concorrente; anos depois, ele comanda o Grupo Pleno.",
+      "body": "No dia em que foi demitido, Leonardo Ferreira trabalhou normalmente. Ao voltar das férias, conversou com o chefe e ouviu que podia ir embora. Saiu da sala, arrumou uma prateleira e deixou as coisas em ordem. No fim do expediente, o chefe o chamou para uma nova conversa. “Eu entendi que eu tinha sido mandado embora, mas sabe quando você não quer aceitar a demissão?”, conta o fundador do Grupo Pleno. O que ele de fato não tinha entendido era o motivo.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-26T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/grupo-pleno-demissao-origem",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-26T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.0,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/ZAT-Pleno-2b.png?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8fd328051c72aad3",
+      "headline": "Papa: as guerras desfiguram o rosto de Cristo",
+      "subtitle": "",
+      "body": "Na homilia da Missa de Natal, Leão XIV recordou aos fiéis a \"grande responsabilidade\" dos cristãos: \"Anunciar ao mundo que a nossa humanidade tem um rosto que não pode ser violado, porque, em Cristo, esse rosto é a própria imagem de Deus\". \"Não nos conformemos com a mentalidade deste mundo, mas vivamos nele à luz da Encarnação\": esta foi a exortação de Leão XIV na Missa no dia de Natal, presidida na Basílica de São Pedro.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-25T10:00:10Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-missa-natal-2026-homilia.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-25T10:00:10Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/25/2026-12-25-natale-del-signore--santa-messa-del-giorno/1798192640431.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "5036d3d7e6ad7f6c",
+      "headline": "Belo planeja álbum de músicas inéditas e registro audiovisual de show com 'lados B' da discografia",
+      "subtitle": "",
+      "body": "Após série de álbuns com gravações ao vivo de shows, Belo planeja um disco de estúdio com músicas inéditas - o primeiro do cantor no gênero desde o álbum “De alma aberta”, lançado em 2018, há oito anos. Pelo cronograma idealizado pelo artista, esse disco com repertório novo será apresentado em 2027, ano em que Belo também pretende lançar mais um registro audiovisual de show.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-25T11:18:15Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/25/belo-planeja-album-de-musicas-ineditas-e-registro-audiovisual-de-show-com-lados-b-da-discografia.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T11:18:15Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.7,
+      "image_url": "https://s2-g1.glbimg.com/riWwwX52qc7nIvBwMMsC0UVqbdY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/q/otBMT0TuWz3sGiCgOOnw/beloface.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3f87ef29656b14c9",
+      "headline": "Por que a geração do Spotify está comprando CDs?",
+      "subtitle": "Receita com CDs cresceu 58,6% nos EUA no primeiro semestre de 2026, impulsionada por preços acessíveis, nostalgia e álbuns colecionáveis de artistas do K-pop.",
+      "body": "O CD, que já havia sido relegado ao esquecimento pelo streaming, está voltando de forma inesperada nos Estados Unidos. As vendas de CDs nos EUA aumentaram 16% no primeiro semestre de 2026 em relação ao mesmo período de 2025, chegando a 16,3 milhões de unidades, segundo a empresa de dados Luminate.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-25T14:35:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/por-que-geracao-spotify-esta-comprando-cds",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-25T14:35:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.4,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/CDs-de-volta-a-era-do-streaming.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e0e83cd1cd6329c3",
+      "headline": "Sócio da Alliance projeta SAF do Comercial constituída em janeiro",
+      "subtitle": "O processo de criação da Sociedade Anônima do Futebol (SAF) do Comercial entrou na reta final da auditoria.",
+      "body": "Em entrevista à rádio CBN Ribeirão, o advogado Caian Oliveira, um dos membros da Alliance Football : empresa que assumirá como sócia majoritária da SAF alvinegra :, afirmou que a due diligence está entre 90% e 95% concluída e projetou a constituição oficial do clube-empresa para janeiro de 2027. O Conselho Deliberativo do Comercial aprovou o avanço das negociações em 30 de setembro deste ano, com previsão inicial de 60 dias para o término do levantamento.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-25T22:18:07Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/25/socio-da-alliance-projeta-saf-do-comercial-constituida-em-janeiro.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T22:18:07Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://s2-ge.glbimg.com/6B2_b1XOgoMV5WRH6GoqPtbxN6c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/K/YlsxyiSg2G1MCaV6WrSw/captura-de-tela-2026-12-24-180159.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "fadda51fb0697076",
+      "headline": "Com investimento de R$ 200 milhões, ataque tem piores médias de gols do Atlético-MG no século",
+      "subtitle": "A falta de eficiência do ataque do Atlético-MG é uma questão desde a temporada passada.",
+      "body": "Em 2026, o problema seguiu o mesmo e ainda piorou. Os números ruins dos dois anos resultaram nas piores marcas do Galo no século, mesmo que o investimento tenha sido alto no setor ofensivo. Nesta temporada, em 70 jogos, foram 89 gols marcados - uma média de 1,27 gols por partida. Em 2025, foram 95 gols em 73 jogos, o que representa a média de 1,3 gols por compromisso.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-26T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/26/com-investimento-de-r-200-milhoes-ataque-tem-piores-medias-de-gols-do-atletico-mg-no-seculo.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-26T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.0,
+      "image_url": "https://s2-ge.glbimg.com/zGk5JqRp2SHi3G7-bsolix25GVg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/a/nrXnWgTquJXMABAMGATw/55260588442-ecade4a4b1-k.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2990b3ad7eca0ead",
+      "headline": "O que são ilhas de calor urbanas?",
+      "subtitle": "",
+      "body": "\"Ilhas de calor urbanas\" são áreas metropolitanas que ficam significativamente mais quentes do que seus entornos rurais devido à concentração de edifícios, áreas pavimentadas e atividades humanas, como a condução de veículos poluentes. Como resultado, as ondas de calor se intensificam nas áreas urbanas, que já abrigam metade da população mundial. A estimativa é que esse número chegue a quase 70% até 2050.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-26T03:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/26/o-que-sao-ilhas-de-calor-urbanas.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-26T03:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.0,
+      "image_url": "https://s2-g1.glbimg.com/91TWV7fS-l1_QHO7H6Pe8uxU4pg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/s/N2eV86TjiOJGNf5pZArw/73087754-1004.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e24f088c72dc710f",
+      "headline": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão",
+      "subtitle": "",
+      "body": "A exposição Entre Mares, Rios e Florestas: Ofícios Quilombolas no Pará e no Maranhão, dá ao visitante a oportunidade de conhecer e observar uma história cultural ancestral, que pela resiliência de seus representantes permanece para futuras gerações, apesar de sofrer uma série de ameaças.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-25T20:24:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Agência Brasil Cultura",
+          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao",
+          "domain": "agenciabrasil.ebc.com.br",
+          "quality": "B",
+          "published_at": "2026-12-25T20:24:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.9,
+      "image_url": "https://imagens.ebc.com.br/B-7dZPNxWtG_r75lTtnFcWCOERU=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/25/whatsapp_image_2026-12-25_at_10.04.51_3.jpeg?itok=v7_xXzBE",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ef279d0b760cdbc7",
+      "headline": "Reflexão para o Domingo Dia da Sagrada Família",
+      "subtitle": "O perdão dos pecados acontece por causa de uma atitude de amor para com os pais, pois o lar, Igreja doméstica, voltou a ser o local do encontro com Deus.",
+      "body": "A misericórdia em todos os relacionamentos, mas especialmente para com os pais, está em referência ao próprio Deus que é o Pai por excelência. Portanto, honrar os pais, respeitá-los, é prestar culto a Deus. Tanto a primeira leitura quanto a segunda, da liturgia de hoje, não escondem as falhas no relacionamento familiar e humano, mas nos dizem que o importante aos olhos de Deus não está em ser sem defeitos, em ter uma família perfeita, mas sim na capacidade de amar sem medidas, apesar dos…",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-26T07:03:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/reflexao-domingo-dia-sagrada-familia.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-26T07:03:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2018/12/28/26509607092_ac2b903219_bAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "dad69bdec806f327",
+      "headline": "Calor põe mais de 100 milhões sob grande perigo; veja as mais de 2 mil cidades em alerta",
+      "subtitle": "Um levantamento do g1 mostra que 106,4 milhões de pessoas vivem em cidades sob alerta de grande perigo por causa da onda de calor.",
+      "body": "O número equivale a quase metade da população do país. São 2.257 municípios em 16 estados e no Distrito Federal, onde os termômetros podem chegar a 41°C. O alerta é o mais alto da escala do Instituto Nacional de Meteorologia (Inmet) e vale até as 18h de segunda-feira (28). Para chegar a esse número, o g1 cruzou a lista, município por município, com os dados de população do Instituto Brasileiro de Geografia e Estatística (IBGE).",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-25T19:40:31Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/25/calor-poe-mais-de-100-milhoes-sob-grande-perigo-veja-as-mais-de-2-mil-cidades-em-alerta.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T19:40:31Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.4,
+      "image_url": "https://s2-g1.glbimg.com/Y816YeMOm2K5UlLLGzXzzvILTBo=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/07/32/15363207",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "7f7455098c90c017",
+      "headline": "Cientistas descobrem uma maneira surpreendentemente eficaz de reduzir batimentos cardíacos irregulares",
+      "subtitle": "O exercício regular e estruturado pode reduzir drasticamente a carga da fibrilação atrial, de acordo com um novo ensaio clínico publicado no The BMJ.",
+      "body": "Os pacientes que participaram de um programa de exercícios com duração de um ano passaram 45% menos tempo experimentando ritmo cardíaco anormal do que aqueles que receberam apenas o tratamento padrão. Eles também experimentaram melhora no condicionamento cardiovascular, menos internações hospitalares e menor necessidade de procedimentos de ritmo cardíaco.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-25T12:33:38Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+          "domain": "sciencedaily.com",
+          "quality": "B",
+          "published_at": "2026-12-25T12:33:38Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.2,
+      "image_url": "https://www.sciencedaily.com/images/1920/health-heart-rate-cardiology.webp",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "81f5bf1dc9f781a4",
+      "headline": "Reese Witherspoon diz que sua carreira “não seria possível” na era da IA",
+      "subtitle": "",
+      "body": "Atriz, que tem um patrimônio estimado em US$ 440 mi, diz ter sido recompensada por sua \"ansiedade\" e perfeccionismo, mas que hoje todos precisam ser seus produtores e fazer seu próprio marketing. A grande oportunidade de Reese Witherspoon surgiu em 2001, quando ela tinha 25 anos e estrelou “Legalmente Loira” no papel da icônica Elle Woods. Mas a atriz premiada começou a trabalhar como modelo e a fazer comerciais para emissoras locais quando tinha apenas 7 anos.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-26T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/global/reese-witherspoon-diz-que-sua-carreira-nao-seria-possivel-na-era-da-ia",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-26T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Reese-Witherspoon-.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "cbcd256cf4e5b149",
+      "headline": "CDB de 100% do CDI vale a pena em 2027? Com IR nas letras, papel ganha força",
+      "subtitle": "Juro alto garante retorno de 11% líquido em um ano; analistas dizem quando faz sentido trocar por um banco médio ou aceitar menos que o CDI.",
+      "body": "A chegada de dezembro é, para muitos brasileiros, acompanhada do depósito do 13º salário. Com isso, surge a dúvida de onde investir o dinheiro extra. Neste ano, a pergunta tem um prazo mais apertado, já que é possível comprar LCIs e LCAs isentas de Imposto de Renda apenas até o fim do mês. Enquanto isso, uma das opções mais simples da renda fixa segue disponível: o CDB que paga 100% do CDI. Parece pouco para quem vê ofertas acima disso em bancos médios.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-26T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/cdb-de-100-do-cdi-vale-a-pena-em-2027-com-ir-nas-letras-papel-ganha-forca",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-26T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2024/04/foto-169.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a405be4cba9835bf",
+      "headline": "Moçambique: Ataque a Comunidade cristã de Nipepe deixa 32 mortos no Niassa",
+      "subtitle": "Uma comunidade cristã foi atacada no distrito de Nipepe, província do Niassa, norte de Moçambique, num episódio que resultou em 32 mortos e cerca de 700 deslocados.",
+      "body": "O Arcebispo de Nampula e Presidente da Conferência Episcopal de Moçambique, Dom Inácio Saúre, denuncia um autêntico massacre e alerta para o alastramento do terrorismo.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-25T10:54:50Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/africa/news/2026-12/terrorismo-mocambique-ataque-comunidade-crista-bispos-governo.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-25T10:54:50Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/25/dom-inacio-saure-arcebispo-de-nampula.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "cc77ec2700093996",
+      "headline": "Pedro Frossard canta Jorge Ben, Luiz Gonzaga e Rita Lee na ponte que liga o Brasil à Turquia pelo álbum 'Cirandeiro'",
+      "subtitle": "“Cirandeiro”, álbum que Pedro Frossard planeja lançar nas plataformas de streaming em 2027, nasceu de viagem à Turquia feita em 2022 pelo cantor, compositor e violonista paulistano.",
+      "body": "Na volta ao Brasil, Frossard trouxe na bagagem um saz - instrumento turco de cordas, da família do alaúde - e começou a estudar o instrumento. Instalado desde 2023 em São Bento do Sapucaí, na Serra da Mantiqueira (SP), o artista começou a arquitetar o álbum “Cirandeiro” em 2024 com a colaboração de Luciano Sallun na produção.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-25T11:15:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/25/pedro-frossard-canta-jorge-ben-luiz-gonzaga-e-rita-lee-na-ponte-que-liga-o-brasil-a-turquia-pelo-album-cirandeiro.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T11:15:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.9,
+      "image_url": "https://s2-g1.glbimg.com/sf43qgbgx4t-HHy9eibAWH6apAE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/u/CmbyjWS9ySRFZcpaGJtg/pedrofrossard-bobwolfenson.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "807973e677233815",
+      "headline": "Corinthians recebe aporte de R$ 40 mi da XP e quita parte de dívidas; débitos seguem",
+      "subtitle": "Valor é proveniente do adiantamento de receitas de direitos de transmissão do Brasileirão negociados pela Futebol Forte União (FFU).",
+      "body": "O Corinthians recebeu na quinta-feira (24), em negociação conduzida pelo presidente eleito, Sérgio Janikian, um aporte de R$ 40 milhões da XP Investimentos para o pagamento de compromissos financeiros atrasados, cuja quitação estava prevista para antes do Natal. A informação foi divulgada inicialmente pelo portal Identidade Corinthiana e confirmada pelo Estadão.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-25T14:03:32Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/esportes/corinthians-xp-40-milhoes-pagamento-dividas",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-25T14:03:32Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.4,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/01/corinthians-onde-assistir-1.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "82b96bb37fc04f6b",
+      "headline": "De \"muito cru\" no Cruzeiro ao sonho da Seleção: Igor Thiago conta bastidores com Ancelotti na Copa",
+      "subtitle": "Nos tempos de Cruzeiro, Igor Thiago tinha o hábito de observar os companheiros de treino.",
+      "body": "Prestava atenção na maneira como dominavam a bola, finalizavam e executavam movimentos que, para muitos daqueles garotos, já eram naturais. Anos mais tarde, seria a vez de milhões de brasileiros acompanharem cada movimento do atacante, escolhido por Carlo Ancelotti para comandar o ataque da Seleção na estreia da Copa do Mundo de 2026, no empate em 1 a 1 com o Marrocos. O desempenho do Brasil na Copa não foi o esperado.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-26T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/26/de-muito-cru-no-cruzeiro-ao-sonho-da-selecao-igor-thiago-conta-bastidores-com-ancelotti-na-copa.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-26T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://s2-ge.glbimg.com/a_t0A26geD4tTx4imNlut6PVwhA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/4/gxVkBXQ1aUJxow57sBrw/103.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a717d9f9520d428b",
+      "headline": "Noroeste anuncia a contratação do lateral Eric Melo, ex-Cuiabá e Ceará",
+      "subtitle": "O Noroeste anunciou a contratação do lateral-esquerdo Eric Melo nesta sexta-feira de Natal.",
+      "body": "O jogador, que também pode atuar como volante, defendeu o Ceará e o Cuiabá nesta temporada. Foram 22 jogos no Dourado e três no Vozão, tendo atuado dez vezes como titular e 15 vindo do banco de reservas, na soma de todas as partidas de 2026. Ele fez um gol na Série B do Brasileiro. Revelado pelo Grêmio São-Carlense, o defensor de 26 anos também acumula passagens por Itapirense, Tupynambás, Nação, Jacuipense, Vila Nova e Ferroviária. Ele é irmão do volante Raniele, do Corinthians.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-26T08:02:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/26/noroeste-anuncia-a-contratacao-do-lateral-eric-melo-ex-cuiaba-e-ceara.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-26T08:02:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/X4aYPZEM_Js1KoPAczH0mdYetGA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/s/o/y97H3GTg22g4AuU50g7Q/54848740299-b7c8cdc735-k.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b6a2c52ea96c724e",
+      "headline": "Inter aposta em reforços conhecidos de Jair Ventura e executivo para 2027",
+      "subtitle": "O Inter aposta em jogadores conhecidos da nova comissão técnica e da direção de futebol para montar o elenco de 2027.",
+      "body": "As contratações encaminhadas têm um ponto em comum: a maioria dos atletas trabalhou com o técnico Jair Ventura ou com o executivo Júlio Rondinelli. A estratégia facilita a busca por reforços em meio às dificuldades financeiras do clube. A direção alinhou as chegadas do goleiro Tadeu, do Goiás, do lateral-esquerdo Djalma, também do Goiás, dos atacantes Dadá Belmonte, do CRB, e Pedro Raul, do Corinthians, e do zagueiro Lyncon, do Vasco.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-26T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/26/inter-aposta-em-reforcos-conhecidos-de-jair-ventura-e-executivo-para-2027.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-26T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/pMilkbP-BUPP3mQhHVhzlY6ZZ_8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/h/u5evzlQL2jHF5mBLjBkA/31.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d5a3d5a986f9727a",
+      "headline": "Canto de Maria Rita volta a atingir a dimensão do início da carreira da artista",
+      "subtitle": "Maria Rita já surgiu grande ao ser apresentada ao Brasil por Milton Nascimento em 2002.",
+      "body": "Mas, se a grandeza do canto saltou aos ouvidos de forma imediata, fazendo da artista a unanimidade de 2003, ano do primeiro avassalador álbum de Maria Rita, também ficou evidente que a cantora vinha se apequenando nos últimos anos com discos e shows menores do que a voz e o talento da filha de Elis Regina (1945 - 1982).",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-26T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/26/canto-de-maria-rita-volta-a-atingir-a-dimensao-do-inicio-da-carreira-da-artista.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-26T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-g1.glbimg.com/_ECIuuO_aqgmRM4Xhv2IfKhfXpg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/u/rq3G1yRFCQ0fNaBfkmXA/mariaritaperfilface.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "dcd379ca45680c5f",
+      "headline": "Campeão por Aracruz e Vitória-ES, Cal Santos terá primeira experiência como técnico no Vilavelhense",
+      "subtitle": "A temporada de 2027 vai marcar um novo capítulo na trajetória de Cal Santos no futebol.",
+      "body": "Aos 46 anos, o ex-volante terá a primeira oportunidade como treinador principal de uma equipe profissional ao assumir o comando do Vilavelhense. O desafio chega depois de um ano de aprendizado no próprio clube: em 2026, ele trabalhou como auxiliar de Jonílson Veloso e participou da comissão técnica que conduziu o Vila à melhor temporada em duas décadas. O time canela-verde chegou às semifinais do Campeonato Capixaba e da Copa Espírito Santo. No Estadual, foi eliminado pelo Serra.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-26T07:06:58Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/es/futebol/times/vilavelhense/noticia/2026/12/26/campeao-por-aracruz-e-vitoria-es-cal-santos-tera-primeira-experiencia-como-tecnico-no-vilavelhense.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-26T07:06:58Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/YdEPEoEWbdTEWnjIHauMQyBekrA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/P/12WEhOTCqZz7n3WFkY6w/whatsapp-image-2026-12-10-at-21.38.25-6-.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c16eb1a765afa85d",
+      "headline": "Ozempic pode se tornar menos eficaz cada vez que você o para e reinicia",
+      "subtitle": "",
+      "body": "Um novo estudo em ratos sugere que parar e reiniciar repetidamente o Ozempic ou o Wegovy pode minar os seus benefícios de perda de peso, potencialmente desencadeando um mecanismo biológico oculto que protege a massa muscular. Mesmo depois de dois meses de tratamento consistente retomado, os ratos que receberam a droga de forma intermitente permaneceram 20% mais pesados do que aqueles tratados continuamente.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-25T08:56:25Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+          "domain": "sciencedaily.com",
+          "quality": "B",
+          "published_at": "2026-12-25T08:56:25Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.7,
+      "image_url": "https://www.sciencedaily.com/images/1920/ozempic-semaglutide-injection-pens.webp",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c609773a8e561fdd",
+      "headline": "Onda de calor põe mais de 100 milhões de pessoas sob alerta de grande perigo no país",
+      "subtitle": "Trabalhar sob um sol escaldante, voltar para casa em um ônibus abafado e não conseguir dormir à noite: o calor virou uma prova de resistência neste fim de ano.",
+      "body": "Um levantamento do g1 mostra que quase metade da população do país está, neste momento, em alguma cidade sob alerta de grande perigo. São 106,4 milhões de pessoas, moradoras de 2.257 municípios onde os termômetros podem chegar a 41°C. O aviso é o mais alto da escala do Instituto Nacional de Meteorologia (Inmet) e atinge 16 estados e o Distrito Federal. A previsão é de que siga assim até a próxima segunda-feira (28). As temperaturas extremas ameaçam não só o conforto, mas a saúde.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-25T14:15:19Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/25/onda-de-calor-extremo-poe-mais-de-100-milhoes-de-pessoas-sob-alerta-de-grande-perigo-no-pais.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-25T14:15:19Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.4,
+      "image_url": "https://s2-g1.glbimg.com/buE1ZINzEpCmUBr0__y86cUncBQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/w/XzBWmoReK1f1nVbx6BYw/jhoje-limpo-20260116-1315-frame-101036.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e15d6575d314e00f",
+      "headline": "Duas galáxias intensamente formadoras de estrelas confirmadas nos primeiros bilhões de anos do universo",
+      "subtitle": "",
+      "body": "Num novo estudo liderado por Shuowen Jin do Institut d'Astrophysique Spatiale:Université Paris-Saclay, os astrónomos confirmaram duas galáxias excepcionalmente luminosas e obscurecidas por poeira, de quando o Universo tinha menos de mil milhões de anos. As duas galáxias, AzTECC63 e S2COS-84, estão formando estrelas a taxas excepcionais de cerca de 1.000 e 2.300 vezes a massa do Sol todos os anos, respectivamente. O artigo foi postado no servidor de pré-impressão arXiv em 22 de novembro.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-25T14:30:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-25T14:30:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração. Verificação HTTP retornou código 403; link mantido conforme registro do feed.",
+      "editorial_score": 75.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/two-intensely-star-for.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "08162aa98908eb60",
+      "headline": "Pequenos rastreadores estão desbloqueando a vida dos insetos",
+      "subtitle": "Em um aplicativo em seu telefone, Jaret Daniels pôde ver a linha de pequenos pontos azuis indo para o norte a partir do centro da Flórida.",
+      "body": "Eles começaram perto de Gainesville e reapareceram perto de Atlanta, no leste do Tennessee, e finalmente no sudeste de Ohio. Daniels, entomologista da Universidade da Flórida, estava observando uma única borboleta-monarca migrar para o norte, viajando centenas de quilômetros do México. Daniels está entre um número crescente de pesquisadores que estão construindo uma espécie de internet de insetos, alimentada por redes de pequenos rastreadores ligados a criaturas como borboletas e abelhas.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-25T10:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects",
+          "domain": "technologyreview.com",
+          "quality": "B",
+          "published_at": "2026-12-25T10:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "47a617d342deded9",
+      "headline": "Meu alarme de fumaça expirou como uma caixa de leite: seus dispositivos de férias não precisam",
+      "subtitle": "Nesta época de festas, dê o presente da reparabilidade.",
+      "body": "Nesta época de festas, muitos de nós compraremos eletrônicos para as pessoas que amamos. Antes de fazer isso, deixe-me contar sobre meu alarme de fumaça. Em setembro, meu alarme de fumaça anunciou pelo alto-falante que estava prestes a expirar. Nunca pensei que um alarme de fumaça morresse como uma caixa de leite. O alarme era um Google Nest Protect, e o Google explica que seu sensor de monóxido de carbono está desgastado.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-25T11:00:28Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to",
+          "domain": "arstechnica.com",
+          "quality": "B",
+          "published_at": "2026-12-25T11:00:28Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e070ac37e103f4a2",
+      "headline": "Experimentei o Negroni de $ 300 do Adam Mosseri e infelizmente é muito bom",
+      "subtitle": "Eu estava navegando preguiçosamente nas histórias do Instagram no início deste ano, quando uma receita de Negroni me parou no meio do caminho.",
+      "body": "Adam Mosseri, chefe do Instagram da Meta, foi o autor da postagem. Ele e seus amigos, dizia, estavam trabalhando em uma receita “discada” de Negroni. Para os não iniciados, o Negroni é um coquetel famoso e simples. Possui três ingredientes em porções iguais: gim, vermute doce e Campari. O Negroni de Adam Mosseri, conforme descrito na receita do post, contém sete ingredientes - nenhum deles é Campari.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-25T13:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-25T13:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ce9187a5e702eb97",
+      "headline": "Day trade: dominar a técnica basta? O que levou 200 traders ao Código Mental",
+      "subtitle": "Imersão de Nelson Lee reúne hipnose, relaxamento e reflexões sobre como a preparação mental influencia as decisões dos traders.",
+      "body": "As batidas intensas de um Daego, tambor tradicional trazido da Coreia, ecoavam pelo auditório à meia-luz, acompanhadas pela melodia de uma flauta. Entre momentos de hipnose, relaxamento e reflexão, 200 traders deixaram os gráficos de lado para explorar um território tão desafiador quanto o próprio mercado financeiro: a mente humana.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-25T15:50:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/day-trade-mentalidade-traders-nelson-lee-imersao-codigo-mental",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-25T15:50:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Nelson-Lee-–-Day-trade-alem-dos-graficos-na-Imersao-Codigo-Mental.jpeg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "970758a5e9be4f2c",
+      "headline": "Expert Trader XP 2027 vem aí: relembre 10 momentos marcantes da primeira edição",
+      "subtitle": "Da estreia marcada por grandes nomes do mercado à expectativa para 2027, Expert Trader XP já tem ingressos à venda para sua segunda edição.",
+      "body": "De lendas de Wall Street aos principais nomes do trading brasileiro, passando por histórias de superação, mentorias presenciais e um campeonato decidido nos últimos segundos, a primeira edição da Expert Trader XP reuniu diferentes gerações de operadores do mercado financeiro em dois dias de imersão no universo do trading.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-25T14:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/expert-trader-xp-2027-destaques-edicao-2026",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-25T14:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Expert-Trader-XP-2026-Imagem-Bruno-Nadai.jpeg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "86fbad20b2a472d3",
+      "headline": "Como o calor extremo afeta a saúde dos trabalhadores e a economia",
+      "subtitle": "Elineuza Gomes Ferreira, 40, trabalha como mototaxista em Manacapuru, no Amazonas.",
+      "body": "Todos os dias, às 7h, sai às ruas da cidade em busca de passageiros. Roda até as 13h, faz um intervalo para almoço e descanso e retoma as atividades das 16h até as 19h. Nos dias de calor, precisa lidar com o desconforto de usar calça jeans, camisa de manga longa, luvas, máscara, capacete e o colete da profissão. É justamente quando as temperaturas sobem, segundo Ferreira, que a procura por corridas aumenta. Nessas horas, ela diz que abre mão da pausa para não perder dinheiro.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-26T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/26/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-26T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/MfnqhoNXmU7oreyHwQe0Sgnt294=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/i/f1dlQuR4GHxMkJD7irOw/80271515-1004.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2d46fa607953dd08",
+      "headline": "Como é calculada a sensação térmica",
+      "subtitle": "",
+      "body": "A onda de calor que vem atigindo diversas regiões do Brasil na reta final de dezembro voltou a destacar que, além da temperatura, um número que vem sendo considerado para dar dimensão à intensidade do calor é a sensação térmica. A sensação térmica indica qual temperatura uma pessoa está sentindo na pele exposta. Não há uma fórmula padronizada para o cálculo, e empresas que oferecem serviço de meteorologia podem usar equações distintas.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-26T03:00:03Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/26/como-e-calculada-a-sensacao-termica.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-26T03:00:03Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/eAV7dP2QlKmr5CNDRQFLJKlgWFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/M/w7i4tPR6GqOTY8H3ZDDA/67412030-1004.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8ec4c433e7971a18",
+      "headline": "Como sobreviver ao calor extremo sem ar-condicionado",
+      "subtitle": "O verão na Cidade do Kuwait é opressivo.",
+      "body": "Um calor escaldante irradia de todos os cantos da capital, tornando excruciante até mesmo o exercício mais leve. Quer dizer, a menos que você tenha a sorte de viver em uma bolha de ar-condicionado. \"No Kuwait, ou você está em seu apartamento com ar-condicionado ou em seu carro com ar-condicionado a caminho de seu local de trabalho com ar-condicionado ou do shopping com ar-condicionado\", conta Alexander Nasir, que morava no país do Golfo Pérsico.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-26T03:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/26/como-sobreviver-ao-calor-extremo-sem-ar-condicionado.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-26T03:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/RJqndJ0Jb4ccdW0AkZERex4Hvqs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/B/8PpL2WScOu1dTeYEqy1g/62314600-1004.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "1aa7f6dd01d6035a",
+      "headline": "Aos 12 anos, ele capturou uma cobra com as próprias mãos. Hoje, ajuda Porto Rico a combater espécies invasoras",
+      "subtitle": "\"Hoje acordei bem cedinho e tomei café da manhã.",
+      "body": "Não foi um café da manhã comum, mas arroz com feijão e frango assado.\" Antes de começar uma entrevista, nós, jornalistas, costumamos fazer uma pergunta simples, como: \"Como foi seu dia? O que você comeu no café da manhã?\". Normalmente, a resposta também é simples. Mas, no caso de José Luis Morales Berríos, mais conhecido como Gongo, o cardápio do café da manhã foi a parte menos incomum da história. Gongo tem um hobby peculiar: tornou-se, extraoficialmente, o capturador de cobras de Porto Rico.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-26T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/26/aos-12-anos-ele-capturou-uma-cobra-com-as-proprias-maos-hoje-ajuda-porto-rico-a-combater-especies-invasoras.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-26T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/zvC_dfCnJHORmtzhlrE8PF2hJ4o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/k/JwAI5MSBWRiLYHaPFAiQ/jose-luis-morales-berrios-conhecido-como-gongo-recebe-ligacoes-para-ajudar-na-captura-de-serpentes.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0c8f809f6673dbf4",
+      "headline": "Interações interrompidas da proteína TDP-43 desencadeiam alterações semelhantes às da ELA em camundongos",
+      "subtitle": "Condições neurodegenerativas, distúrbios que causam deterioração progressiva e perda de células nervosas no sistema nervoso central (SNC), afetam milhões de pessoas em todo o mundo.",
+      "body": "Algumas destas condições, incluindo a esclerose lateral amiotrófica (ELA) e a demência frontotemporal (DFT), têm sido associadas a anomalias que afectam uma proteína chamada TDP-43.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-25T15:10:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-disrupted-tdp-protein-interactions-trigger.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-25T15:10:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/disrupted-tdp-43-prote.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "abc1bea5b0acee6e",
+      "headline": "Estudo de especialistas diz que terremotos gêmeos na Venezuela podem ter matado quase 35 mil",
+      "subtitle": "",
+      "body": "Os dois terremotos que atingiram a Venezuela em junho podem ter matado quase 35 mil pessoas, cerca de cinco vezes o número oficial, disse à AFP a empresa de consultoria Anova, que examinou 1.000 edifícios atingidos, na quinta-feira.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-25T11:40:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-25T11:40:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração. Verificação HTTP retornou código 403; link mantido conforme registro do feed.",
+      "editorial_score": 73.4,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/the-twin-earthquakes-t.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b8d4276ba4feec7f",
+      "headline": "Quais propriedades moleculares nos permitem detectar cheiros? Depende do cheiro",
+      "subtitle": "Os cheiros são registrados no cérebro quando moléculas transportadas pelo ar ativam receptores no nariz e o cérebro interpreta o padrão de sinais resultante.",
+      "body": "Mas os cientistas debatem há muito tempo quais propriedades moleculares se traduzem em sinais de odor. De acordo com um novo estudo, publicado na Physical Review E, diferentes categorias de cheiros dependem de diferentes propriedades para detecção: e alguns dependem de uma combinação distinta de propriedades.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-25T12:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-molecular-properties.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-25T12:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração. Verificação HTTP retornou código 403; link mantido conforme registro do feed.",
+      "editorial_score": 73.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/which-molecular-proper.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0a91acbabfbe77d0",
+      "headline": "4 dicas para aproveitar ao máximo seu novo MacBook Pro com tela sensível ao toque OLED",
+      "subtitle": "O primeiro laptop com tela sensível ao toque da Apple pode ser personalizado para funcionar da maneira que você deseja.",
+      "body": "Você pode até alterar o brilho do logotipo da Apple na tampa do MacBook Pro. Se você ficou tentado a investir no novo MacBook Pro lançado pela Apple em outubro, você saberá que ele marca várias inovações para um laptop Apple: é o primeiro MacBook a ter uma tela OLED, o primeiro MacBook a ter uma tela sensível ao toque e o primeiro MacBook a ter uma Ilha Dinâmica estilo iPhone como parte da interface.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-25T12:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro",
+          "domain": "wired.com",
+          "quality": "B",
+          "published_at": "2026-12-25T12:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://media.wired.com/photos/6b21c8a015c134591680d428/master/pass/02-display.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "24cb38fea41a3e64",
+      "headline": "Análise do projetor inteligente Element Roku TV: simplesmente orçamento",
+      "subtitle": "O projetor inteligente Element Roku TV é básico, com recursos mínimos e desempenho perfeito, mas o sistema operacional do Roku facilita o uso.",
+      "body": "Projetores de baixo custo não ganharão nenhum prêmio na noite de cinema. Eles normalmente fazem alguns compromissos importantes em termos de brilho, contraste e até mesmo resolução. O projetor inteligente Element Roku TV não é diferente, rodando com apenas 800 lúmens de brilho e resolução HD (1080p) em vez do 4K muito mais comum.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-25T11:15:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/review/element-roku-tv-smart-projector",
+          "domain": "wired.com",
+          "quality": "B",
+          "published_at": "2026-12-25T11:15:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://media.wired.com/photos/6b2b210544802f3fb7dc989e/master/pass/Review--Element-Roku-TV-Smart-Projector.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "96ea9682bbf33be6",
+      "headline": "O ano em que todas as marcas prometeram resolver seu problema de rolagem",
+      "subtitle": "Em 2026, eu não poderia passar algum tempo online sem ver anúncios de “hobbies anti-destruição”.",
+      "body": "Mas será que comprar um diário, um frisbee ou um novelo de lã pode realmente nos salvar de nossos telefones? O que passeios de bicicleta, romances, videogames, livros para colorir e mergulhos no frio têm em comum? Nenhum deles acontece no seu telefone. E se há algo que as marcas queriam vender para você este ano, era uma alternativa à rolagem do apocalipse: mesmo que elas tivessem que aumentar seu tempo de exibição para fazer isso.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-25T11:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies",
+          "domain": "wired.com",
+          "quality": "B",
+          "published_at": "2026-12-25T11:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://media.wired.com/photos/6b230a3c5f2aae450956957b/master/pass/Doomscrolling%20hobbies%20final.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "79c260753c3f6adb",
+      "headline": "Tudo o que você deve procurar ao comprar um novo laptop agora mesmo",
+      "subtitle": "Comprar um laptop pode ser irritante.",
+      "body": "Veja como examinar siglas, opções de armazenamento e recursos extras para encontrar o melhor para você. A maioria das pessoas ficará feliz em comprar o MacBook Air mais recente: e estamos felizes por eles. Mas você não é a maioria das pessoas. Mesmo que você acabe comprando o mesmo MacBook, você quer saber se seu dinheiro não está sendo desperdiçado ou se você não está perdendo as maiores e mais recentes inovações tecnológicas.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-25T10:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you",
+          "domain": "wired.com",
+          "quality": "B",
+          "published_at": "2026-12-25T10:30:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://media.wired.com/photos/6b25ceb154df3c21f8f5c573/master/pass/IMG_3982.JPG",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a07b9e2574c497dd",
+      "headline": "Fósseis revelam um minúsculo mamífero com cascos que vagou pela Índia há milhões de anos",
+      "subtitle": "Veados, porcos, gado e vários outros animais com cascos pertencem a um grupo de mamíferos chamados artiodáctilos.",
+      "body": "Embora a maioria dos artiodáctilos vivos sejam animais de médio ou grande porte, alguns de seus parentes extintos eram excepcionalmente pequenos.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-25T20:20:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-25T20:20:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração. Verificação HTTP retornou código 403; link mantido conforme registro do feed.",
+      "editorial_score": 71.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/study-uncovers-tiny-ho.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "5825fc4f4c2ffd1b",
+      "headline": "Novo mapa cerebral de camundongos oferece uma imagem mais clara de como os cérebros dos mamíferos estão conectados",
+      "subtitle": "Os cientistas passaram décadas a trabalhar para compreender como milhares de milhões de células cerebrais interligadas produzem tudo, desde movimento e memória até pensamento e comportamento.",
+      "body": "Agora, uma equipe internacional que inclui investigadores da Universidade George Mason num papel de liderança deu um passo importante em direcção a esse objectivo.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-25T16:00:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-25T16:00:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração. Verificação HTTP retornou código 403; link mantido conforme registro do feed.",
+      "editorial_score": 71.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/george-mason-researche-1.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "463fa3002251e4eb",
+      "headline": "Luzes noturnas mais brilhantes na vizinhança estão ligadas ao envelhecimento cerebral mais rápido",
+      "subtitle": "O ritmo circadiano do nosso corpo está ajustado ao ciclo claro e escuro de um dia de 24 horas.",
+      "body": "À medida que o dia passa do meio-dia claro para o anoitecer suave e depois para uma noite escura, esse ritmo prepara nosso corpo para uma boa noite de sono. As noites, no entanto, estão ficando mais claras do que nunca devido à luz artificial externa à noite (ALAN) em bairros urbanos.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-25T18:40:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-25T18:40:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 71.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/brighter-night-lights.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e98678d872d96d63",
+      "headline": "Ossos antigos sugerem que os Neandertais podem não ter sido os canibais que pensávamos que eram",
+      "subtitle": "Nossos primos neandertais têm uma reputação um tanto sombria por comerem sua própria espécie.",
+      "body": "Embora possam ter feito isso em alguns casos, a visão deles como canibais ocasionais poderia ser repensada após as descobertas de um novo estudo publicado na revista Science Advances.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-25T17:20:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-25T17:20:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração. Verificação HTTP retornou código 403; link mantido conforme registro do feed.",
+      "editorial_score": 71.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/ancient-bones-suggest.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ce1204752d9b63f5",
+      "headline": "Sydney, na Austrália, estremece no Natal mais frio dos últimos anos",
+      "subtitle": "",
+      "body": "Moradores da maior cidade da Austrália, Sydney, estremeceram durante o Natal mais frio dos últimos anos na sexta-feira, com alertas sobre ventos perigosos e chuvas fortes.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-25T11:20:35Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-australia-sydney-coldest-christmas-years.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-25T11:20:35Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração. Verificação HTTP retornou código 403; link mantido conforme registro do feed.",
+      "editorial_score": 69.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/swimmers-hold-onto-a-r.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f3c2c687815eb335",
+      "headline": "Tempo péssimo nos EUA provoca caos nas viagens de férias",
+      "subtitle": "",
+      "body": "Uma forte tempestade de inverno ameaçou interromper as celebrações do feriado nos Estados Unidos na sexta-feira, depois que fortes chuvas, neve e ventos causaram interrupções nos voos em todo o país.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-25T11:19:41Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-25T11:19:41Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração. Verificação HTTP retornou código 403; link mantido conforme registro do feed.",
+      "editorial_score": 69.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/flood-warnings-were-is.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "headlines": [
+    {
+      "id": "e4a78f48ace65407",
+      "headline": "Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos",
+      "subtitle": "Com estoque recorde e vendas mais fracas na classe média, comprador ganha poder de barganha; financiamento, porém, deve continuar caro.",
+      "body": "O ano de 2027 pode oferecer uma combinação peculiar para quem pretende comprar a casa própria: mais oportunidades para negociar preços, mas poucas perspectivas de alívio imediato nos juros do financiamento imobiliário. Com a expectativa de desaceleração das vendas e dos lançamentos, especialmente nos segmentos de médio e alto padrão, compradores com capacidade financeira para assumir um financiamento poderão encontrar vendedores mais dispostos a negociar.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-26T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-26T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 84.5,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2025/12/cropped-19907.jpg?fit=225%2C300&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "60c20ea0aa1db3f2",
+      "headline": "Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?",
+      "subtitle": "Da contratação de serviços às compras feitas por agentes virtuais, cinco tendências podem mudar a forma como as empresas utilizam a inteligência artificial.",
+      "body": "O número de aplicações de inteligência artificial (IA) nas empresas cresceu mais de 400% em um ano. Apesar desse avanço, apenas um em cada cinco projetos apresenta retorno positivo sobre o investimento (ROI), segundo dados do Gartner apresentados na CIO & IT Executive Conference 2026. A distância entre as expectativas e os resultados também aparece na produtividade.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-25T15:27:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/inteligencia-artificial-2027-retorno-investimentos",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-25T15:27:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Cinco-chips-e-um-retorno-dourado.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "935a789dc5b14db1",
+      "headline": "Pesquisadores encontram árvore considerada extinta na Mata Atlântica",
+      "subtitle": "Uma espécie de árvore considerada extinta no mundo foi encontrada na Mata Atlântica, no estado do Rio de Janeiro.",
+      "body": "Pesquisadores afirmam que a descoberta representa um marco para a preservação de uma das florestas mais ameaçadas do planeta. A Mata Atlântica ocupa cerca de 15% do território brasileiro, em 17 estados. É um dos biomas mais ricos e ameaçados do planeta. No Brasil, é a floresta mais devastada, mas ainda surpreende. A reportagem esteve na Reserva Biológica Poço das Antas, em Silva Jardim, na Baixada Litorânea do estado do Rio, com uma imensa diversidade de plantas e animais.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-26T00:57:52Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/pesquisadores-encontram-arvore-considerada-extinta-na-mata-atlantica.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-26T00:57:52Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 80.0,
+      "image_url": "https://s2-g1.glbimg.com/LjTQywTf_fgPvAWE70wOPPuy7lo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/9/1JtUT1QHmZS2fgV5jWCg/globo-canal-4-20261225-2000-frame-96165.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "278f19f9a722a54f",
+      "headline": "Estudo encontra outros estudos com dados gerados “aleatoriamente”",
+      "subtitle": "Investigação identificou centenas de trabalhos com números gerados por computador.",
+      "body": "Centenas de artigos científicos contêm dados aparentemente gerados por computador, em vez de serem coletados durante as pesquisas. A descoberta partiu de dois investigadores que conseguiram reproduzir os números desses trabalhos usando algoritmos de geração de números aleatórios. A investigação, segundo o Ars Techcnica, desenvolveu ferramentas para detectar erros e possíveis fraudes em publicações científicas.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-25T13:26:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/estudo-encontra-outros-estudos-com-dados-gerados-aleatoriamente",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-25T13:26:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.9,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2025/10/ai-inteligencia-articial-edited-1060x596.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f6f7ac43e7c99b1b",
+      "headline": "Patrão o viu como rival e o demitiu; hoje ele fatura R$ 150 milhões com eventos",
+      "subtitle": "Leonardo Ferreira queria alugar o equipamento à empresa onde trabalhava, mas o chefe viu ali um concorrente; anos depois, ele comanda o Grupo Pleno.",
+      "body": "No dia em que foi demitido, Leonardo Ferreira trabalhou normalmente. Ao voltar das férias, conversou com o chefe e ouviu que podia ir embora. Saiu da sala, arrumou uma prateleira e deixou as coisas em ordem. No fim do expediente, o chefe o chamou para uma nova conversa. “Eu entendi que eu tinha sido mandado embora, mas sabe quando você não quer aceitar a demissão?”, conta o fundador do Grupo Pleno. O que ele de fato não tinha entendido era o motivo.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-26T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/grupo-pleno-demissao-origem",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-26T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.0,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/ZAT-Pleno-2b.png?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "editorial_summary": "Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos (Mercados e negócios, score 84,5). Com estoque recorde e vendas mais fracas na classe média, comprador ganha poder de barganha; financiamento, porém, deve continuar caro.",
+  "trends": [],
+  "discoveries": [
+    {
+      "title": "Estudo encontra outros estudos com dados gerados “aleatoriamente”",
+      "summary": "Centenas de artigos científicos contêm dados aparentemente gerados por computador, em vez de serem coletados durante as pesquisas.",
+      "category_name": "Tecnologia e inteligência artificial",
+      "source_name": "Tecnoblog",
+      "source_url": "https://tecnoblog.net/noticias/estudo-encontra-outros-estudos-com-dados-gerados-aleatoriamente"
+    },
+    {
+      "title": "Ozempic pode se tornar menos eficaz cada vez que você o para e reinicia",
+      "summary": "Um novo estudo em ratos sugere que parar e reiniciar repetidamente o Ozempic ou o Wegovy pode minar os seus benefícios de perda de peso, potencialmente desencadeando um mecanismo biológico oculto que protege a massa muscular.",
+      "category_name": "Saúde e biotecnologia",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm"
+    },
+    {
+      "title": "Duas galáxias intensamente formadoras de estrelas confirmadas nos primeiros bilhões de anos do universo",
+      "summary": "Num novo estudo liderado por Shuowen Jin do Institut d'Astrophysique Spatiale:Université Paris-Saclay, os astrónomos confirmaram duas galáxias excepcionalmente luminosas e obscurecidas por poeira, de quando o Universo tinha menos de mil…",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html"
+    },
+    {
+      "title": "Pequenos rastreadores estão desbloqueando a vida dos insetos",
+      "summary": "Eles começaram perto de Gainesville e reapareceram perto de Atlanta, no leste do Tennessee, e finalmente no sudeste de Ohio.",
+      "category_name": "Tecnologia e inteligência artificial",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects"
+    },
+    {
+      "title": "Estudo de especialistas diz que terremotos gêmeos na Venezuela podem ter matado quase 35 mil",
+      "summary": "Os dois terremotos que atingiram a Venezuela em junho podem ter matado quase 35 mil pessoas, cerca de cinco vezes o número oficial, disse à AFP a empresa de consultoria Anova, que examinou 1.000 edifícios atingidos, na quinta-feira.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html"
+    }
+  ],
+  "market_quotes": [],
+  "source_audit": [
+    {
+      "source_name": "Nature",
+      "source_type": "rss",
+      "url_or_query": "https://www.nature.com/nature.rss",
+      "status": "ERROR",
+      "items_collected": 0,
+      "error_message": "Server error '503 Backend is unhealthy' for url 'https://www.nature.com/nature.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+    },
+    {
+      "source_name": "ScienceDaily",
+      "source_type": "rss",
+      "url_or_query": "https://www.sciencedaily.com/rss/all.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "source_type": "rss",
+      "url_or_query": "https://www.technologyreview.com/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Ars Technica",
+      "source_type": "rss",
+      "url_or_query": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "The Verge",
+      "source_type": "rss",
+      "url_or_query": "https://www.theverge.com/rss/index.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Wired",
+      "source_type": "rss",
+      "url_or_query": "https://www.wired.com/feed/rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "IEEE Spectrum",
+      "source_type": "rss",
+      "url_or_query": "https://spectrum.ieee.org/feeds/feed.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "TechCrunch",
+      "source_type": "rss",
+      "url_or_query": "https://techcrunch.com/feed/",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "NASA Breaking News",
+      "source_type": "rss",
+      "url_or_query": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Phys.org",
+      "source_type": "rss",
+      "url_or_query": "https://phys.org/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Pesquisa FAPESP",
+      "source_type": "rss",
+      "url_or_query": "https://revistapesquisa.fapesp.br/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Tecnoblog",
+      "source_type": "rss",
+      "url_or_query": "https://tecnoblog.net/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "InfoMoney",
+      "source_type": "rss",
+      "url_or_query": "https://www.infomoney.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Vatican News (Português)",
+      "source_type": "rss",
+      "url_or_query": "https://www.vaticannews.va/pt.rss.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ge (Esportes)",
+      "source_type": "rss",
+      "url_or_query": "https://ge.globo.com/rss/ge/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MegaWhat",
+      "source_type": "rss",
+      "url_or_query": "https://megawhat.uol.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Medical Xpress",
+      "source_type": "rss",
+      "url_or_query": "https://medicalxpress.com/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Saúde",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/saude/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Música",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/musica/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Cinema",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/cinema/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Agência Brasil Cultura",
+      "source_type": "rss",
+      "url_or_query": "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Carros",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/carros/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Meio Ambiente",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/meio-ambiente/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    }
+  ],
+  "html_path": "/home/runner/work/novo-nexo-journal/novo-nexo-journal/output/NOVO_NEXO_2026-12-26.html",
+  "pdf_path": null,
+  "edition_type": "real",
+  "ai_enabled": false,
+  "metadata": {}
+}
