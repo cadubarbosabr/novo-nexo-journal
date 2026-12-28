@@ -143,7 +143,6 @@ def _build_archive_meta(
             "year": date_slug[0:4] if _DATE_SLUG_RE.match(date_slug) else "",
             "month": date_slug[5:7] if _DATE_SLUG_RE.match(date_slug) else "",
             "label": format_date_label(date_slug),
-            "stories_count": len(ed.stories),
             "path": edition_site_path(date_slug, "html"),
             "archived": is_archived,
         }
@@ -326,7 +325,6 @@ def build_pages(
                 "month": date_slug[5:7] if _DATE_SLUG_RE.match(date_slug) else "",
                 "id": edition.id,
                 "created_at": edition.created_at.isoformat(),
-                "stories_count": len(edition.stories),
                 "edition_type": edition.edition_type.value,
                 "archived": date_slug in archived_dates,
                 "html_url": f"./{edition_site_path(date_slug, 'html')}",

@@ -20,6 +20,7 @@ import StoryMedia from '../components/StoryMedia';
 import SectionStories from '../components/SectionStories';
 import FolhinhaCatolica from '../components/FolhinhaCatolica';
 import ArchiveSearchResults from '../components/ArchiveSearchResults';
+import EditionCalendarPicker from '../components/EditionCalendarPicker';
 import {
   getCategoryPalette,
   groupStoriesByCategory,
@@ -29,7 +30,6 @@ import {
   splitTrendField,
   fixHeadlineBreaks,
   getSiteRootPrefix,
-  getEditionHref,
   isInEditionsDir,
 } from '../data/edition';
 
@@ -224,38 +224,13 @@ export default function AtlasBroadsheet({
             <span>Edição digital</span>
           </div>
           <div className="flex items-center gap-3">
-            {archiveList.length > 0 && (
-              <label className="relative inline-flex items-center shrink-0">
-                <span className="sr-only">Edições anteriores</span>
-                <select
-                  aria-label="Selecionar edição anterior"
-                  title={
-                    hasOlderArchived
-                      ? `Mostrando os últimos ${archiveWindowDays} dias. Edições mais antigas podem ser encontradas pela busca.`
-                      : 'Selecionar edição'
-                  }
-                  value={currentArchiveDate}
-                  onChange={(e) => {
-                    const selected = e.target.value;
-                    if (!selected) return;
-                    const item = archiveList.find((entry) => entry.date === selected);
-                    window.location.href = getEditionHref(item || selected, edition.metadata);
-                  }}
-                  className="bg-[#faf6ee] border border-[#c8bfad] px-2 h-6 text-[0.75rem] font-editorial-sans font-semibold normal-case tracking-normal text-[#141413] focus:outline-none focus:border-[#141413] cursor-pointer"
-                >
-                  {archiveList.map((item, i) => (
-                    <option key={item.date} value={item.date}>
-                      {item.archived
-                        ? `Arquivo · ${item.label}`
-                        : i === 0
-                          ? `Hoje · ${item.label}`
-                          : item.label}{' '}
-                      ({item.stories_count})
-                    </option>
-                  ))}
-                </select>
-              </label>
-            )}
+            <EditionCalendarPicker
+              archiveList={archiveList}
+              currentDate={currentArchiveDate}
+              metadata={edition.metadata}
+              hasOlderArchived={hasOlderArchived}
+              archiveWindowDays={archiveWindowDays}
+            />
 
             <div className="relative w-44 lg:w-52 shrink-0">
               <Search className="w-3 h-3 text-[#756e62] absolute left-2 top-1/2 -translate-y-1/2 pointer-events-none" />
@@ -436,7 +411,7 @@ export default function AtlasBroadsheet({
               </button>
             </h1>
             <div className="md:hidden text-[0.75rem] font-editorial-sans font-semibold uppercase tracking-[0.1em] text-[#1b2a41] mb-1">
-              {longDate} · {allStories.length} matérias
+              {longDate}
             </div>
             <p className="mt-1.5 md:mt-2.5 text-xs sm:text-sm font-editorial-serif italic text-[#4d4840] max-w-xl mx-auto">
               Ciência, tecnologia, mercados, energia e cultura com fontes primárias e zero ruído partidário.
@@ -1091,38 +1066,17 @@ export default function AtlasBroadsheet({
 
             {archiveList.length > 0 && (
               <div className="px-4 py-3 border-b border-[#cbc2af] bg-[#f5f0e6]">
-                <label className="block">
-                  <span className="block text-[0.75rem] font-editorial-sans font-bold uppercase tracking-[0.14em] text-[#666055] mb-1.5">
-                    Edições anteriores
-                  </span>
-                  <select
-                    aria-label="Selecionar edição anterior"
-                    value={currentArchiveDate}
-                    onChange={(e) => {
-                      const selected = e.target.value;
-                      if (!selected) return;
-                      const item = archiveList.find((entry) => entry.date === selected);
-                      window.location.href = getEditionHref(item || selected, edition.metadata);
-                    }}
-                    className="w-full bg-[#faf6ee] border border-[#c8bfad] px-2.5 min-h-[40px] text-xs font-editorial-sans font-semibold text-[#141413] focus:outline-none focus:border-[#141413]"
-                  >
-                    {archiveList.map((item, i) => (
-                      <option key={item.date} value={item.date}>
-                        {item.archived
-                          ? `Arquivo · ${item.label}`
-                          : i === 0
-                            ? `Hoje · ${item.label}`
-                            : item.label}{' '}
-                        ({item.stories_count})
-                      </option>
-                    ))}
-                  </select>
-                  {hasOlderArchived && (
-                    <span className="block text-[0.7rem] font-editorial-sans text-[#666055] mt-1.5">
-                      Últimos {archiveWindowDays} dias. Use a busca para encontrar edições mais antigas.
-                    </span>
-                  )}
-                </label>
+                <span className="block text-[0.75rem] font-editorial-sans font-bold uppercase tracking-[0.14em] text-[#666055] mb-2">
+                  Calendário de edições
+                </span>
+                <EditionCalendarPicker
+                  archiveList={archiveList}
+                  currentDate={currentArchiveDate}
+                  metadata={edition.metadata}
+                  hasOlderArchived={hasOlderArchived}
+                  archiveWindowDays={archiveWindowDays}
+                  inline
+                />
               </div>
             )}
 

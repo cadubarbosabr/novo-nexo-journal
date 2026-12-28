@@ -78,6 +78,7 @@ def test_dropdown_keeps_only_last_20_days_and_search_keeps_all() -> None:
     assert len(dropdown_entries) == 20
     assert len(archived_dates) == 5
     assert dropdown_entries[-1]["date"] == "2026-12-09"
+    assert "stories_count" not in dropdown_entries[0]
     assert "2026-12-08" in archived_dates
 
     index = _build_search_index(loaded, archived_dates)
