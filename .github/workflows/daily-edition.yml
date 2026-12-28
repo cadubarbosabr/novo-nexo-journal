@@ -69,10 +69,13 @@ jobs:
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
           TODAY=$(date +%Y-%m-%d)
+          YEAR=$(date +%Y)
+          MONTH=$(date +%m)
           FORCE="${{ inputs.force_collect }}"
           DEPLOY_ONLY="${{ inputs.deploy_only }}"
           PERIOD="${{ inputs.period || '24h' }}"
-          TARGET="editions/${TODAY}.json"
+          TARGET_DIR="editions/${YEAR}/${MONTH}"
+          TARGET="${TARGET_DIR}/${TODAY}.json"
 
           if [ "$DEPLOY_ONLY" = "true" ]; then
             echo "Modo deploy_only ativo: pulando coleta e commit, executando build e deploy SSH/rsync."
@@ -97,7 +100,7 @@ jobs:
             exit 0
           fi
 
-          mkdir -p editions data output logs
+          mkdir -p "$TARGET_DIR" data output logs
           python main.py generate --period "$PERIOD"
           cp data/latest_edition.json "$TARGET"
           echo "skip=false" >> "$GITHUB_OUTPUT"

@@ -518,7 +518,7 @@ class RadarWorkflow:
         current_date_str: str,
         logger: logging.Logger,
     ) -> tuple[list[Article], int]:
-        """Remove qualquer artigo já publicado em edições anteriores em `editions/*.json`."""
+        """Remove qualquer artigo já publicado em edições anteriores em `editions/**/*.json`."""
         editions_dir = Path(self.config.project_root) / "editions"
         if not editions_dir.exists():
             return representatives, 0
@@ -531,7 +531,7 @@ class RadarWorkflow:
 
         seen_urls: set[str] = set()
         seen_titles: set[str] = set()
-        for path in sorted(editions_dir.glob("*.json")):
+        for path in sorted(editions_dir.rglob("*.json")):
             if path.name.lower() == "index.json" or path.stem >= current_date_str:
                 continue
             try:

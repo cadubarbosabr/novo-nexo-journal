@@ -19,6 +19,7 @@ import {
 import StoryMedia from '../components/StoryMedia';
 import SectionStories from '../components/SectionStories';
 import FolhinhaCatolica from '../components/FolhinhaCatolica';
+import ArchiveSearchResults from '../components/ArchiveSearchResults';
 import {
   getCategoryPalette,
   groupStoriesByCategory,
@@ -27,6 +28,9 @@ import {
   estimateReadMinutes,
   splitTrendField,
   fixHeadlineBreaks,
+  getSiteRootPrefix,
+  getEditionHref,
+  isInEditionsDir,
 } from '../data/edition';
 
 function Sparkline({ points, positive, slug, darkMode }) {
@@ -74,7 +78,17 @@ export default function AtlasBroadsheet({
   const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
   const [scrollProgress, setScrollProgress] = useState(0);
   const [showBackToTop, setShowBackToTop] = useState(false);
+  const [archiveIndex, setArchiveIndex] = useState(null);
+  const [archiveLoading, setArchiveLoading] = useState(false);
+  const [archiveFetchAttempted, setArchiveFetchAttempted] = useState(false);
   const paletteFor = (slug) => getCategoryPalette(slug, darkMode ? 'dark' : 'light');
+
+  const rootPrefix = getSiteRootPrefix(edition.metadata);
+  const archiveList = Array.isArray(edition.metadata?.archive) ? edition.metadata.archive : [];
+  const currentArchiveDate = edition.metadata?.archive_current || archiveList[0]?.date || '';
+  const archiveTotalCount = Number(edition.metadata?.archive_total_count || archiveList.length);
+  const archiveWindowDays = Number(edition.metadata?.archive_window_days || 20);
+  const hasOlderArchived = archiveTotalCount > archiveList.length;
 
   const tz = edition.timezone || 'America/Sao_Paulo';
   const longDate = formatLongDateBR(edition.created_at, tz);
@@ -131,6 +145,40 @@ export default function AtlasBroadsheet({
       .filter((sec) => sec.stories.length > 0);
   }, [sections, activeCategory, query]);
 
+  useEffect(() => {
+    if (query.trim().length < 2 || archiveFetchAttempted) return;
+    setArchiveFetchAttempted(true);
+    setArchiveLoading(true);
+    fetch(`${rootPrefix}/data/search_index.json`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data && Array.isArray(data.items)) {
+          setArchiveIndex(data.items);
+        }
+      })
+      .catch(() => {
+        // Offline ou file://: mantém busca apenas na edição atual
+      })
+      .finally(() => {
+        setArchiveLoading(false);
+      });
+  }, [query, archiveFetchAttempted, rootPrefix]);
+
+  const archiveResults = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    if (q.length < 2 || !Array.isArray(archiveIndex)) return [];
+    return archiveIndex.filter((item) => {
+      if (item.d === currentArchiveDate) return false;
+      if (activeCategory !== 'all' && item.c !== activeCategory) return false;
+      return (
+        (item.h || '').toLowerCase().includes(q) ||
+        (item.s || '').toLowerCase().includes(q) ||
+        (item.cn || '').toLowerCase().includes(q) ||
+        (Array.isArray(item.src) && item.src.some((name) => name.toLowerCase().includes(q)))
+      );
+    });
+  }, [archiveIndex, query, currentArchiveDate, activeCategory]);
+
   const showFrontPage = activeCategory === 'all' && !query.trim() && Boolean(leadStory);
   const totalVisible = filteredSections.reduce((acc, s) => acc + s.stories.length, 0);
   const hasRadar = (edition.discoveries?.length || 0) > 0 || (edition.trends?.length || 0) > 0;
@@ -176,25 +224,33 @@ export default function AtlasBroadsheet({
             <span>Edição digital</span>
           </div>
           <div className="flex items-center gap-3">
-            {Array.isArray(edition.metadata?.archive) && edition.metadata.archive.length > 0 && (
+            {archiveList.length > 0 && (
               <label className="relative inline-flex items-center shrink-0">
                 <span className="sr-only">Edições anteriores</span>
                 <select
                   aria-label="Selecionar edição anterior"
-                  value={edition.metadata.archive_current || edition.metadata.archive[0].date}
+                  title={
+                    hasOlderArchived
+                      ? `Mostrando os últimos ${archiveWindowDays} dias. Edições mais antigas podem ser encontradas pela busca.`
+                      : 'Selecionar edição'
+                  }
+                  value={currentArchiveDate}
                   onChange={(e) => {
                     const selected = e.target.value;
                     if (!selected) return;
-                    const inEditionsDir = window.location.pathname.includes('/editions/');
-                    window.location.href = inEditionsDir
-                      ? `./${selected}.html`
-                      : `./editions/${selected}.html`;
+                    const item = archiveList.find((entry) => entry.date === selected);
+                    window.location.href = getEditionHref(item || selected, edition.metadata);
                   }}
                   className="bg-[#faf6ee] border border-[#c8bfad] px-2 h-6 text-[0.75rem] font-editorial-sans font-semibold normal-case tracking-normal text-[#141413] focus:outline-none focus:border-[#141413] cursor-pointer"
                 >
-                  {edition.metadata.archive.map((item, i) => (
+                  {archiveList.map((item, i) => (
                     <option key={item.date} value={item.date}>
-                      {i === 0 ? `Hoje · ${item.label}` : item.label} ({item.stories_count})
+                      {item.archived
+                        ? `Arquivo · ${item.label}`
+                        : i === 0
+                          ? `Hoje · ${item.label}`
+                          : item.label}{' '}
+                      ({item.stories_count})
                     </option>
                   ))}
                 </select>
@@ -207,8 +263,8 @@ export default function AtlasBroadsheet({
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Buscar na edição..."
-                aria-label="Buscar matérias nesta edição"
+                placeholder="Buscar no portal..."
+                aria-label="Buscar matérias no portal e no arquivo"
                 className="w-full bg-[#faf6ee] border border-[#c8bfad] pl-6 pr-6 h-6 text-[0.75rem] font-editorial-sans normal-case tracking-normal text-[#141413] placeholder:text-[#847c6e] focus:outline-none focus:border-[#141413]"
               />
               {query && (
@@ -290,8 +346,8 @@ export default function AtlasBroadsheet({
           <button
             type="button"
             onClick={() => {
-              if (window.location.pathname.includes('/editions/')) {
-                window.location.href = '../index.html';
+              if (isInEditionsDir()) {
+                window.location.href = `${rootPrefix}/index.html`;
               } else {
                 handleSelectCategory('all');
                 window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -314,7 +370,7 @@ export default function AtlasBroadsheet({
             <button
               type="button"
               onClick={() => setMobileSearchOpen((v) => !v)}
-              aria-label="Buscar na edição"
+              aria-label="Buscar no portal"
               className="w-10 h-10 inline-flex items-center justify-center rounded-full active:bg-black/10 text-[#141413] cursor-pointer"
             >
               {mobileSearchOpen ? <X className="w-5 h-5" /> : <Search className="w-5 h-5" />}
@@ -332,8 +388,8 @@ export default function AtlasBroadsheet({
                 autoFocus
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Buscar matérias ou fontes..."
-                aria-label="Buscar matérias nesta edição"
+                placeholder="Buscar no portal e arquivo..."
+                aria-label="Buscar matérias no portal e no arquivo"
                 className="w-full bg-[#faf6ee] border border-[#b9af9c] pl-9 pr-9 py-2.5 text-sm font-editorial-sans text-[#141413] placeholder:text-[#847c6e] focus:outline-none focus:border-[#141413]"
               />
               {query && (
@@ -366,8 +422,8 @@ export default function AtlasBroadsheet({
               <button
                 type="button"
                 onClick={() => {
-                  if (window.location.pathname.includes('/editions/')) {
-                    window.location.href = '../index.html';
+                  if (isInEditionsDir()) {
+                    window.location.href = `${rootPrefix}/index.html`;
                   } else {
                     handleSelectCategory('all');
                     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -779,8 +835,17 @@ export default function AtlasBroadsheet({
               })}
             </div>
 
+            {/* Resultados em edições anteriores e arquivo */}
+            <ArchiveSearchResults
+              query={query}
+              results={archiveResults}
+              loading={archiveLoading}
+              rootPrefix={rootPrefix}
+              darkMode={darkMode}
+            />
+
             {/* Busca sem resultados */}
-            {filteredSections.length === 0 && (
+            {filteredSections.length === 0 && !archiveLoading && archiveResults.length === 0 && (
               <div className="py-16 text-center">
                 <p className="font-editorial-display text-2xl font-bold text-[#141413] mb-2">
                   Nenhuma matéria encontrada
@@ -1024,7 +1089,7 @@ export default function AtlasBroadsheet({
               </button>
             </div>
 
-            {Array.isArray(edition.metadata?.archive) && edition.metadata.archive.length > 0 && (
+            {archiveList.length > 0 && (
               <div className="px-4 py-3 border-b border-[#cbc2af] bg-[#f5f0e6]">
                 <label className="block">
                   <span className="block text-[0.75rem] font-editorial-sans font-bold uppercase tracking-[0.14em] text-[#666055] mb-1.5">
@@ -1032,23 +1097,31 @@ export default function AtlasBroadsheet({
                   </span>
                   <select
                     aria-label="Selecionar edição anterior"
-                    value={edition.metadata.archive_current || edition.metadata.archive[0].date}
+                    value={currentArchiveDate}
                     onChange={(e) => {
                       const selected = e.target.value;
                       if (!selected) return;
-                      const inEditionsDir = window.location.pathname.includes('/editions/');
-                      window.location.href = inEditionsDir
-                        ? `./${selected}.html`
-                        : `./editions/${selected}.html`;
+                      const item = archiveList.find((entry) => entry.date === selected);
+                      window.location.href = getEditionHref(item || selected, edition.metadata);
                     }}
                     className="w-full bg-[#faf6ee] border border-[#c8bfad] px-2.5 min-h-[40px] text-xs font-editorial-sans font-semibold text-[#141413] focus:outline-none focus:border-[#141413]"
                   >
-                    {edition.metadata.archive.map((item, i) => (
+                    {archiveList.map((item, i) => (
                       <option key={item.date} value={item.date}>
-                        {i === 0 ? `Hoje · ${item.label}` : item.label} ({item.stories_count})
+                        {item.archived
+                          ? `Arquivo · ${item.label}`
+                          : i === 0
+                            ? `Hoje · ${item.label}`
+                            : item.label}{' '}
+                        ({item.stories_count})
                       </option>
                     ))}
                   </select>
+                  {hasOlderArchived && (
+                    <span className="block text-[0.7rem] font-editorial-sans text-[#666055] mt-1.5">
+                      Últimos {archiveWindowDays} dias. Use a busca para encontrar edições mais antigas.
+                    </span>
+                  )}
                 </label>
               </div>
             )}

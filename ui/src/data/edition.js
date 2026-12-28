@@ -158,6 +158,36 @@ export function getStoryFromHash(stories) {
   return (id && stories.find((s) => s.id === id)) || null;
 }
 
+/** Prefixo relativo para a raiz do site ('.', '..' ou '../../..'). */
+export function getSiteRootPrefix(metadata) {
+  if (typeof metadata?.archive_root_prefix === 'string' && metadata.archive_root_prefix.length > 0) {
+    return metadata.archive_root_prefix;
+  }
+  const path = window.location.pathname || '';
+  if (/\/editions\/\d{4}\/\d{2}\//.test(path)) return '../../..';
+  if (path.includes('/editions/')) return '..';
+  return '.';
+}
+
+/** URL relativa para abrir uma edição a partir da página atual. */
+export function getEditionHref(entryOrSlug, metadata) {
+  const root = getSiteRootPrefix(metadata);
+  if (entryOrSlug && typeof entryOrSlug === 'object' && entryOrSlug.path) {
+    return `${root}/${entryOrSlug.path}`;
+  }
+  const slug = typeof entryOrSlug === 'string' ? entryOrSlug : '';
+  const match = slug.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (match) {
+    return `${root}/editions/${match[1]}/${match[2]}/${slug}.html`;
+  }
+  return `${root}/editions/${slug}.html`;
+}
+
+/** Verifica se a página atual está dentro de /editions/ (e não na capa index.html). */
+export function isInEditionsDir() {
+  return (window.location.pathname || '').includes('/editions/');
+}
+
 export function formatDateBR(isoString, tz = 'America/Sao_Paulo') {
   if (!isoString) return 'Data não informada';
   const d = new Date(isoString);

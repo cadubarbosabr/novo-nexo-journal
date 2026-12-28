@@ -29,7 +29,7 @@ def test_share_page_has_story_preview_and_opens_story_in_edition() -> None:
     assert 'og:description" content="Linha fina da matéria."' in html
     assert 'og:image" content="https://nature.com/f.jpg?a=1&amp;b=2"' in html
     assert f'og:url" content="{SITE_URL}/materias/2026-12-26/abc123.html"' in html
-    assert 'location.replace("../../editions/2026-12-26.html#materia=abc123")' in html
+    assert 'location.replace("../../editions/2026/12/2026-12-26.html#materia=abc123")' in html
 
 
 def test_share_page_without_photo_uses_newspaper_image() -> None:
