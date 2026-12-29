@@ -1,0 +1,1880 @@
+{
+  "id": "ed_20261229_084603",
+  "created_at": "2026-12-29T08:47:27.411911Z",
+  "period_start": "2026-12-28T08:46:03.665258Z",
+  "period_end": "2026-12-29T08:46:03.665258Z",
+  "timezone": "America/Sao_Paulo",
+  "stories": [
+    {
+      "id": "3acc8784d25a0c38",
+      "headline": "Casas Bahia tem prejuízo de R$ 661 milhões em outubro e diz que “operação encolheu”",
+      "subtitle": "Perda caiu 63,6% ante setembro, mas receita recuou 12% e patrimônio líquido negativo chegou a R$ 13,3 bilhões.",
+      "body": "O Grupo Casas Bahia (BHIA3) registrou prejuízo de R$ 661,2 milhões em outubro, uma melhora de 63,6% ante setembro de 2026, quando apresentou prejuízo de R$ 1,82 bilhão. Em relação à receita líquida, a companhia teve uma piora de 12% na mesma base de comparação, fechando o mês dez com R$ 782,5 milhões. De acordo com a companhia, os números demonstram que “a operação encolheu”.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-29T02:11:46Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/casas-bahia-tem-prejuizo-de-r-661-milhoes-em-outubro-e-diz-que-operacao-encolheu",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-29T02:11:46Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 85.0,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/08/Captura-de-tela-2026-08-17-093508-e1786971936467.png?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a9b695d21f357099",
+      "headline": "Série de “Harry Potter” alcança recorde de 47 milhões de espectadores, diz HBO",
+      "subtitle": "",
+      "body": "A estreia da nova série de “Harry Potter” da HBO atraiu um recorde de 46,8 milhões de espectadores durante o feriado de Natal, justificando o investimento de alto risco da empresa na adaptação dos livros de J.K. Rowling para a televisão. A HBO afirmou que a produção teve a maior estreia de uma série na história da emissora e gerou um número “sem precedentes” de novas assinaturas do serviço de streaming HBO Max.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-28T20:52:13Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/serie-de-harry-potter-alcanca-recorde-de-47-milhoes-de-espectadores-diz-hbo",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-28T20:52:13Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 84.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-17T033226Z_1723838258_RC259PAZ34M7_RTRMADP_3_TELEVISION-HARRY-POTTER-PREMIERE-INTERVIEWS.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "fbc10f5b99a34058",
+      "headline": "Da aquisição às aplicações: como o programa CSDA avalia dados comerciais de satélite",
+      "subtitle": "O processo de avaliação liderado por especialistas no assunto da CSDA garante que os dados comerciais de satélite sejam avaliados habilmente quanto à precisão e utilidade.",
+      "body": "A frota de satélites de observação da Terra da NASA fornece observações globais, inéditas, com dados abertos e validados que formam a espinha dorsal das missões científicas e de aplicações do sistema terrestre da agência. Ao mesmo tempo, a NASA reconhece que os dados de satélites comerciais podem aumentar a sua capacidade de monitorizar, prever e responder aos sistemas dinâmicos da Terra, oferecendo dados e imagens complementares com maior resolução espacial e conjuntos únicos de bandas…",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-28T15:25:51Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-28T15:25:51Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 84.2,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/image%20(9).png?w=1800&h=1030&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c8d00f7141bda8c3",
+      "headline": "Fé e tradição: milhares de ucranianos participam de procissão natalina recorde",
+      "subtitle": "Em meio à invasão russa, 10.888 pessoas participaram da tradicional procissão dos portadores de estrelas natalinas em Lviv estabelecendo um novo recorde no país.",
+      "body": "A manifestação reuniu fé, cultura e esperança pelas ruas da cidade. A tradição dos portadores da estrela de Natal, chamada em ucraniano de звіздарі (zvizdari), também foi celebrada em outras cidades da Ucrânia, como Kiev, Ternopil e Lutsk.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-28T10:16:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-natal-procissao-estrelas-fe-tradicao-participacao-record.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-28T10:16:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 84.2,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/27/15/1798383116538.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "5a79255bcc2f23cd",
+      "headline": "NASA e parceiros do Artemis Accords criam impulso para a exploração lunar",
+      "subtitle": "A NASA entrará em 2027 com 40% das nações do mundo trabalhando com a agência por meio dos Acordos Artemis para promover a exploração espacial transparente, pacífica, responsável e segura.",
+      "body": "Com este crescimento, cerca de dois terços dos países que são partes do Tratado do Espaço Exterior de 1967 também assinaram os Acordos Artemis. Um número recorde de 20 nações que representam regiões de todo o mundo e programas espaciais de todas as dimensões assinaram os acordos em 2026, elevando o total para 79 no final do ano com a assinatura do Cazaquistão em Dezembro.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-28T20:58:44Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-28T20:58:44Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 84.0,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2bc8735d856b2411",
+      "headline": "IA propõe 270 descobertas em biologia ainda por comprovar",
+      "subtitle": "Catálogo da Anthropic reúne ideias promissoras, mas ineditismo e relevância são incertos, avaliam pesquisadores brasileiros.",
+      "body": "Em setembro de 2026, a Anthropic, empresa norte-americana de inteligência artificial (IA) responsável pelo Claude, anunciou seu laboratório de biologia. Quase três meses depois, em 17 de dezembro, a companhia publicou um calhamaço de conjecturas biológicas, junto à oferta de até US$100 milhões em grants (auxílios à pesquisa) para que cientistas aprofundem os estudos nos tópicos apresentados.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-28T20:31:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/ia-propoe-270-descobertas-em-biologia-ainda-por-comprovar",
+          "domain": "revistapesquisa.fapesp.br",
+          "quality": "B",
+          "published_at": "2026-12-28T20:31:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.9,
+      "image_url": "https://revistapesquisa.fapesp.br/wp-content/thumbs/a3509b406fd27d6a67af4f2cc43c0c40c36bf9a5_1200-630.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "316ecfa4bb74dfef",
+      "headline": "Os 10 filmes que marcaram 2026",
+      "subtitle": "Os 10 filmes que marcaram 2026 bateram recordes de bilheteria e até têm, entre eles, aquele que pode ser o melhor da década.",
+      "body": "\"Hamnet\" é de 2025, mas foi lançado por aqui só 2026. O drama fez muita gente chorar como há muito não se via numa sala de cinema. Graças à ótima direção de Chloé Zhao e a atuação fantástica de Jessie Buckley, que ganhou o Oscar e um monte de outros prêmios de melhor atriz. Leia a crítica completa. O novo filme da superequipe da Marvel dividiu público e crítica, mas bateu recordes de arrecadação e já é uma das maiores bilheterias do ano.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-29T05:01:36Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Cinema",
+          "url": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/29/os-10-filmes-que-marcaram-2026.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T05:01:36Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.7,
+      "image_url": "https://s2-g1.glbimg.com/4rJtqjIYdbc9tJzEvlcx2Z_qFmc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/3/d5Ld55SLKqNGcC8AIXkg/filmes-de-2026-top.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8199f79ab43a3379",
+      "headline": "A computação semelhante ao cérebro chegará aos consumidores em 2027",
+      "subtitle": "",
+      "body": "Computadores neuromórficos: que se inspiram nas ligações do cérebro e na sua capacidade de fazer muito com apenas um pouco de energia: até agora permaneceram em grande parte no domínio da investigação e de aplicações de nicho. Mas o próximo ano poderá marcar uma mudança, na qual os chips neuromórficos chegarão aos consumidores num novo mercado.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-28T15:00:03Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+          "domain": "spectrum.ieee.org",
+          "quality": "A",
+          "published_at": "2026-12-28T15:00:03Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.2,
+      "image_url": "https://spectrum.ieee.org/media-library/stylized-pink-microchip-with-organic-neuron-like-pattern-on-dark-blue-background.png?id=68941512&width=980",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "1d107bde81bfa2d3",
+      "headline": "Telescópio Webb traz à luz estrelas ocultas",
+      "subtitle": "NGC 602, um aglomerado de estrelas na Pequena Nuvem de Magalhães, é apresentado nesta imagem de 18 de dezembro do Telescópio Espacial James Webb da NASA.",
+      "body": "Esta região provavelmente começou a sua jornada de formação estelar há 8 milhões de anos, quando duas camadas de gás hidrogênio colidiram uma com a outra. As primeiras estrelas aqui começaram a brilhar há 4 ou 5 milhões de anos, com outra explosão de novas estrelas há 2 milhões de anos.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-28T15:13:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-28T15:13:01Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.2,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "94745c93691a5041",
+      "headline": "Como montar uma carteira moderada em 2027: renda fixa na base, Bolsa com cautela",
+      "subtitle": "Com juro real perto de 8%, especialistas mantêm de 60% a 90% da carteira na renda fixa, mas divergem sobre o espaço para a Bolsa.",
+      "body": "O investidor moderado entra em 2027 diante de uma conta difícil: quanto vale arriscar quando a renda fixa paga tanto? A Selic está em 13,75% ao ano. Enquanto isso, o Ibovespa segue longe do patamar recorde de 209 mil pontos alcançado no início de outubro. “Qualquer ativo de risco precisa provar que paga mais do que isso”, diz Fernando Benavenuto, sócio da Anvex Capital. Para o moderado, ele recomenda alongar parte da renda fixa e manter exposição seletiva a ações e ao exterior.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-29T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/como-montar-uma-carteira-moderada-em-2027-renda-fixa-na-base-bolsa-com-cautela",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-29T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/pexels-steppewalker-41550561.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "5790bb36e4b9feff",
+      "headline": "Bill Gates cria organização filantrópica e destina US$ 10,2 bilhões à nova entidade",
+      "subtitle": "Estruturada para poder atuar mais diretamente na política, Gates Global Philanthropy pretende combater a pobreza, melhorar a saúde e enfrentar as mudanças climáticas.",
+      "body": "Bill Gates criou discretamente uma nova organização sem fins lucrativos e a dotou com mais de US$ 10 bilhões no ano passado, de acordo com a declaração fiscal da entidade, chamada Gates Global Philanthropy Inc. Aos 71 anos, Gates é um dos maiores filantropos bilionários do mundo. Até então, porém, quase todo o seu trabalho beneficente havia sido realizado por meio da Fundação Gates, criada por ele e sua ex-esposa, Melinda French Gates, em 2000.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-28T22:09:40Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/bill-gates-cria-organizacao-filantropica-e-destina-us-102-bilhoes-a-nova-entidade",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-28T22:09:40Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.0,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/480335224.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "12d0d7673b021232",
+      "headline": "RDC: para o cardeal Ambongo, “governar é prever e antecipar”",
+      "subtitle": "Após as devastadoras inundações e deslizamentos de terra que atingiram Kinshasa, o cardeal Fridolin Ambongo expressa sua profunda dor diante de uma tragédia humana recorrente.",
+      "body": "Em entrevista concedida aos meios de comunicação do Vaticano neste sábado, 26 de dezembro, ele questiona diretamente as autoridades sobre suas responsabilidades, apontando as deficiências estruturais, a urbanização desordenada e a urgência de uma política de prevenção.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-28T12:10:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/rd-congo-cardeal-ambongo-inundacoes-deslizamentos-governanca.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-28T12:10:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 80.2,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/25/15/1798207913531.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "48bd7a1469f9ec59",
+      "headline": "Nova proposta do Santos e recuo do Cruzeiro destravam negociação por Gabigol; veja bastidores",
+      "subtitle": "",
+      "body": "Detalhes da situação de Gabigol. Fica no Santos ou volta pro Cruzeiro? As conversas entre Santos e Cruzeiro avançaram, e a permanência de Gabriel Barbosa no Peixe depende agora apenas de detalhes. Os clubes negociam um novo empréstimo do atacante para 2027, com gatilho de compra obrigatória e taxa de vitrine. Abaixo, o ge explica os principais pontos da negociação. O Cruzeiro recuou e agora aceita emprestar Gabigol novamente.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-29T07:06:20Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/29/nova-proposta-do-santos-e-recuo-do-cruzeiro-destravam-negociacao-por-gabigol-veja-bastidores.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T07:06:20Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.7,
+      "image_url": "https://s2-ge.glbimg.com/SHESP7ZOwmoktd-xvo9-GRScwOg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/R/fU9JAASvWZaNgloFaTlQ/rib9278.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "18cacd57fc42e64d",
+      "headline": "Zeca Veloso canta Chico Buarque com sentimento em single com o piano de Cristovão Bastos e produção de Kassin",
+      "subtitle": "Uma das músicas mais famosas de Chico Buarque, “Todo o sentimento” completará 40 anos em 2027 como uma das composições mais gravadas do cancioneiro autoral do artista carioca.",
+      "body": "São muitos e bonitos os registros da canção composta por Chico em parceria com o pianista Cristovão Bastos e lançada em 1987 na voz do próprio Chico no álbum “Francisco”. Desde a noite de ontem, 28 de dezembro, uma nova (bela) gravação de “Todo o sentimento” se soma aos registros fonográficos da canção já abordada por intérpretes do quilate de Elizeth Cardoso (1920 - 1990), Ney Matogrosso, Maria Bethânia, Nana Caymmi (1941 - 2025), Cida Moreira e Selma Reis (1960 - 2015).",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-29T03:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/29/zeca-veloso-canta-chico-buarque-com-sentimento-em-single-com-o-piano-de-cristovao-bastos-e-producao-de-kassin.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T03:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.5,
+      "image_url": "https://s2-g1.glbimg.com/9gbJibTTLu2Ic7YG2wdIcjLUZjc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/s/awal0VSvmf6r2F3hsAzg/zeca-e-cristovao-credito-vinicf.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "bf0b5a3aec25eb02",
+      "headline": "Imagem astronômica do dia: Os anéis e luas de Urano",
+      "subtitle": "“Oh, não jure pela lua, a lua inconstante”, Julieta implora a Romeu, desejando seu amor inabalável.",
+      "body": "Embora vejamos a mudança de fase da Lua à medida que orbita a Terra, as luas são mais consistentes do que Juliet imagina. A imagem de hoje, obtida pelo Telescópio Espacial James Webb, mostra Urano rodeado pelos seus anéis verticais e nove das suas vinte e nove luas em luz infravermelha. A maioria das luas de Urano tem nomes de personagens de Shakespeare e Alexander Pope.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-29T05:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-29T05:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.2,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3811437e48146d70",
+      "headline": "Contagem regressiva para 2027: três",
+      "subtitle": "A borda da calota polar Vatnajökull da Islândia curva-se como o número “3” ao lado da lava que irrompeu em 2014 e 2015.",
+      "body": "Nota do editor: A história de hoje faz parte de uma contagem decrescente até 2027, que apresenta imagens de satélite de fenômenos naturais que têm a forma de números. A imagem acima foi cortada da borda de uma cena publicada pela primeira vez em 10 de abril de 2015. O conteúdo original está republicado abaixo. Para obter mais números e letras terrestres da NASA, consulte a coleção ABCs e 123s e Seu nome no Landsat.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-29T05:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-29T05:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.2,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdown_three_oli_20140906.jpg?w=1440&h=1600&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "1c9c921a4d016735",
+      "headline": "GE Vernova obtém aval do Cade para aquisição de R$ 51,7 bilhões",
+      "subtitle": "",
+      "body": "A GE Vernova obteve aval do Conselho Administrativo de Defesa Econômica (Cade) para comprar a fabricante alemã de equipamentos elétricos Trench Group Holdings por aproximadamente R$ 51,7 bilhões.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-28T17:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/economia-e-politica/negocios/ge-vernova-obtem-aval-do-cade-para-aquisicao-de-r-517-bilhoes",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-28T17:30:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.7,
+      "image_url": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2025/11/GE-Vernova-Divulgacao.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "146ffaed37b7c37b",
+      "headline": "Com onda de calor, país volta a bater recordes de consumo de energia",
+      "subtitle": "",
+      "body": "A carga média diária de energia elétrica do Sistema Interligado Nacional (SIN) atingiu um novo recorde histórico na quarta-feira, 23 de dezembro, de 99.771 MW médios, segundo dados preliminares do Operador Nacional do Sistema Elétrico (ONS).",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-28T16:38:47Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/mercado-energetico/consumo/com-onda-de-calor-pais-volta-a-bater-recordes-de-consumo-de-energia",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-28T16:38:47Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.7,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/termometro_temperatura_alta.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9371edd094fb4e9e",
+      "headline": "México, Natal dos migrantes às portas dos Estados Unidos",
+      "subtitle": "Marijose deixou seus quatro filhos na Guatemala, enquanto Raimelys atravessou a selva com seus três filhos.",
+      "body": "Elas compartilham o sonho de chegar aos Estados Unidos, frustrado pelo fechamento da fronteira. Na periferia de Cidade do México, entre migrantes acolhidos por missionários scalabrinianos, a segunda etapa da viagem com a organização católica alemã Adveniat para descobrir histórias que remetem ao conto evangélico do Natal.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-28T11:29:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-mexico-belem-desaparecidos-reportagem-igreja-cristaos.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-28T11:29:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.4,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/05/img-7753.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ca9142cdc735a95d",
+      "headline": "VibePhoto: Microsoft refez galeria do Windows com IA",
+      "subtitle": "Agentes de IA escreveram a maior parte da nova interface do aplicativo Fotos.",
+      "body": "A galeria de fotos do Windows 11 foi refeita com uso de agentes de inteligência artificial pela própria Microsoft. A empresa usou principalmente modelos da Anthropic e da OpenAI para desenvolver a nova interface, que funciona como um app web integrado ao sistema.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-28T15:28:28Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/vibephoto-microsoft-refez-galeria-do-windows-com-ia",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-28T15:28:28Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/12/all-new-gallery-1024x654-1-767x490-1.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "02b38e7696921e14",
+      "headline": "Um jato voador acelera em direção ao primeiro vôo em 2027",
+      "subtitle": "Uma aeronave de demonstração em escala real em forma de arraia está tomando forma em um hangar no deserto de Mojave, na Califórnia.",
+      "body": "JetZero, uma startup com sede em Long Beach, Califórnia, diz que esta asa voadora poderia reduzir o uso de combustível em aviões comerciais pela metade. A empresa pretende pilotar o demonstrador, denominado Jet1, até o final de 2027. Jet1 é uma prova de conceito para um futuro avião de passageiros. Um voo bem-sucedido ajudaria a JetZero a arrecadar dinheiro para projetar, construir e certificar seu planejado sucessor comercial, o Z4.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-27T15:00:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+          "domain": "spectrum.ieee.org",
+          "quality": "A",
+          "published_at": "2026-12-27T15:00:02Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.0,
+      "image_url": "https://spectrum.ieee.org/media-library/a-silver-metallic-aircraft-shaped-like-a-manta-ray-with-engines-mounted-on-its-tail-flies-above-a-body-of-water.jpg?id=68900116&width=980",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "79be9b7a84dece86",
+      "headline": "Mogi x Brasília pelo NBB: horário e onde assistir ao vivo",
+      "subtitle": "",
+      "body": "Mogi e Brasília medem forças pela última rodada do primeiro turno da temporada regular do NBB 2026/27 nesta terça-feira (29), às 20h, no Ginásio Hugo Ramos, em Mogi das Cruzes, na Grande São Paulo. O jogo terá transmissão ao vivo pelo canal do NBB e do Mogi Basquete no YouTube. O Mogi chega embalado após vencer o Pato por 88 a 69 e conquistar a quinta vitória consecutiva no NBB.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-29T07:06:24Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/basquete/nbb/noticia/2026/12/29/mogi-x-brasilia-pelo-nbb-horario-e-onde-assistir-ao-vivo.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T07:06:24Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.0,
+      "image_url": "https://s2-ge.glbimg.com/_ZL5Pi-BKb_iOUVpD8W5UT8uUI4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/v/o7I2dgTSebbtsNdrj0jQ/gasp6397.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3fc36b82590eb24b",
+      "headline": "Por que o São Paulo buscou Adson no Vasco para a vaga de Artur",
+      "subtitle": "O São Paulo está muito perto de contratar o atacante Adson, do Vasco, para substituir um dos pilares do seu time na última temporada: o também atacante Artur.",
+      "body": "Mas por que o clube preferiu buscar um novo jogador em vez de tentar manter em seu elenco um que já era titular absoluto? Para ficar com Artur, o São Paulo precisaria pagar 6 milhões de euros (cerca de R$ 36 milhões). O atacante pertence ao Botafogo e está emprestado apenas até o fim desta temporada. Em grave crise financeira, o clube não teria condições de pagar o valor estipulado em contrato.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-29T07:06:10Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/29/por-que-o-sao-paulo-buscou-adson-no-vasco-para-a-vaga-de-artur.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T07:06:10Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.0,
+      "image_url": "https://s2-ge.glbimg.com/2onoD0BTlHCCap7-lECNS4X-cpY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/O/ST8bHjRJSaiBZ6bbPtPQ/dur-3294.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "bef89d9518f856a3",
+      "headline": "O Pixel Tag é quase o melhor rastreador Android que existe",
+      "subtitle": "O Google sempre se atrasou em relação aos rastreadores inteligentes.",
+      "body": "Ela só lançou sua rede de rastreamento, agora chamada Find Hub, em abril de 2024 - três anos depois que a Apple lançou o AirTag e mais de uma década após o primeiro Tile. Demorou mais dois anos e meio para lançar seu próprio hardware: o Pixel Tag. Valeu a pena esperar? O Pixel Tag não faz nada que nunca vimos antes, então não é como se o Google tivesse aproveitado esse tempo para reinventar o rastreador.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-28T12:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-28T12:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.9,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "95c37afb7ef4f279",
+      "headline": "Novo fone de ouvido over-ear da Samsung já pode vir ao Brasil",
+      "subtitle": "Galaxy Studio passa pela homologação da Anatel.",
+      "body": "Empresa deve retornar ao formato após 12 anos. A Samsung prepara o terreno para lançar novos fones de ouvido Bluetooth no Brasil: o Galaxy Studio, com formato over-ear, foi homologado pela Anatel. Ele deve servir como “sucessor espiritual” do Level Over, lançado em 2014 e concorrer com outros fones do tipo, como os AirPods Max 2 da Apple, o JBL Tour One M3 e o Sony WH-1000XM6, entre outros tantos.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-28T19:20:26Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/galaxy-studio-fone-de-ouvido-over-ear-da-samsung-ja-pode-vir-ao-brasil",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-28T19:20:26Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.9,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/12/image-31-1060x596.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "26b703b8866b0c5c",
+      "headline": "Câmeras de vigilância mais focadas em comunidades diversas, revela estudo",
+      "subtitle": "",
+      "body": "Dirija até a Home Depot para comprar tinta, deixe seus filhos na escola ou atravesse a cidade para uma consulta médica, e é provável que seus movimentos estejam sendo registrados em um banco de dados acessível à polícia.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-28T20:28:43Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-surveillance-cameras-focused-diverse-communities.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-28T20:28:43Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2022/surveillance-camera.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "69a41ea6033498a6",
+      "headline": "Recuperações judiciais e extrajudiciais crescem em 2026; relembre grandes casos",
+      "subtitle": "Raízen, Casas Bahia e Grupo Pão de Açúcar estão entre as companhias que precisaram renegociar suas dívidas.",
+      "body": "O avanço dos pedidos de recuperação judicial e extrajudicial em 2026 mostra um cenário de empresas de diferentes setores pressionadas pelo ciclo de juros, aumento de despesas financeiras, estrutura de capital e geração de caixa. Em casos como o das varejistas, há ainda um importante elemento de endividamento e perda do poder de compra das famílias.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-29T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/recuperacoes-judiciais-e-extrajudiciais-crescem-em-2026-relembre-grandes-casos",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-29T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2021/10/985a34ca-raizen1-1024x681-1.jpeg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "055b7172d6f575ff",
+      "headline": "Evangelho de 29 de dezembro",
+      "subtitle": "Dom Mário Spaki, bispo de Paranavaí, comenta o Evangelho de Lucas 2,22-35.",
+      "body": "Quando se completaram os dias para a purificação da mãe e do filho, Maria e José levaram Jesus a Jerusalém a fim de apresentá-lo ao Senhor. Pode-se imaginar o que passava pelo coração de Maria e de José quando subiram para a esplanada do templo carregando no colo o próprio Deus, que só eles sabiam que estava ali? Seguramente os seus passos deslizavam sobre o chão, a alegria não cabia no peito, afinal, aquele Menino era o esperado das nações, há séculos.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-29T07:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-de-29-dezembro-2026-dom-mario-spaki.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-29T07:30:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/12/06/wwww.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "562c5d0cc02da23b",
+      "headline": "Natal dos desaparecidos, quando Belém está no México",
+      "subtitle": "No país latino-americano, pelo menos 130 mil pessoas desapareceram.",
+      "body": "Viajando com a organização católica alemã Adveniat, conhecemos Javier e Tránsito, dois professores cujos filhos foram mortos por traficantes de drogas. A busca pela verdade e pela justiça, a dor das famílias dos desaparecidos e o compromisso dos jesuítas em promover um diálogo nacional pela paz.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-28T12:28:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-mexico-belem-desaparecidos-reportagem-igreja-cristao.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-28T12:28:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/05/zu-m-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "cbaf506b92ccb7b3",
+      "headline": "Fundação JPII premia hospice de Vilnius pela assistência aos doentes",
+      "subtitle": "A Fundação Vaticana comunica que o Prêmio São João Paulo II de 2026 foi concedido à unidade de cuidados paliativos do Beato padre Michał Sopoćko, de Vilnius.",
+      "body": "Fundada e dirigida pela irmã Michaela Rak ZSJM, a instituição atende anualmente mais de 300 pessoas, oferecendo apoio também às suas famílias. A cerimônia de entrega do prêmio será realizada no Palácio Apostólico em 2027.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-28T12:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/vaticano-fundacao-joao-paulo-ii-premio-hospice-lituania.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-28T12:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/premio-2026-2-aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "bac2427265ca050e",
+      "headline": "Encontro de Taizé em Łódź reúne 9 mil jovens de toda a Europa",
+      "subtitle": "Na Polônia, teve início a 49ª edição do encontro de oração e comunhão.",
+      "body": "São 58 paróquias envolvidas e 500 voluntários que rezaram juntos e distribuíram refeições, com a ajuda do arcebispo Krajewski. Oração matutina nas paróquias locais, encontros ao meio-dia em seis igrejas do centro de Łódź e oração comunitária à noite na Atlas Arena. O 49º Encontro Europeu de Jovens de Taizé começa hoje, 28 de dezembro. Cerca de 9 mil pessoas provenientes da Europa e de outros continentes passarão cinco dias em Łódź e nas cidades vizinhas.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-28T09:42:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/polonia-lofz-encontro-taize-jovens-volontarios.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-28T09:42:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/jira-08.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "41eba837b604c995",
+      "headline": "O tempo fecundado pelo Verbo que armou tenda",
+      "subtitle": "“Porque todo ser humano tornou-se sacramento do Filho, e todo lugar e cultura tornaram-se sacramento da manjedoura de Belém.",
+      "body": "Universal não é o presépio, é sim o mistério da vida que só tem uma morada: o coração humano... \". Ao celebrar o Natal, a Igreja contempla o mistério do Verbo que se fez carne e armou sua tenda entre nós, conferindo um novo sentido ao tempo, à história e à própria existência humana. Na mística franciscana do presépio, a Encarnação revela a proximidade de um Deus que assume nossa condição e nos convida a reconhecê-lo em cada pessoa, sobretudo na fragilidade e na simplicidade da vida.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-28T09:06:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/tempo-fecundado-pelo-verbo-que-armou-tenda-pe-gerson-schmidt.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-28T09:06:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/07/19/1796666530885.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "07a1777960a5982e",
+      "headline": "Solví busca controle integral de duas produtoras de biometano no Rio Grande do Sul",
+      "subtitle": "A Solví Essencis Ambiental pretende assumir o controle integral de duas empresas responsáveis pela produção e processamento de biometano no Rio Grande do Sul.",
+      "body": "A operação, aprovada pelo Conselho Administrativo de Defesa Econômica (Cade), envolve a aquisição da totalidade das ações detidas pela Arpoador Biopar nas duas companhias.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-28T18:30:57Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/economia-e-politica/negocios/solvi-busca-controle-integral-de-duas-produtoras-de-biometano-no-rio-grande-do-sul",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-28T18:30:57Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.7,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/biocombustivel-biogas-biometano-producao-santa-helena-parana-cibiogas-new-holland-cortesia-19-scaled-1.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "aa7f9ff3163b1398",
+      "headline": "Claude fazia varreduras secretas no PC dos usuários",
+      "subtitle": "Módulo oculto coletava dados de hardware e segurança sem aviso.",
+      "body": "Anthropic diz que recurso servia para combater a revenda de acesso à IA. A Anthropic desativou um recurso do Claude Desktop que verificava informações do computador sem avisar o usuário. Batizado de Umber Finch, o módulo podia identificar o modelo do processador, verificar se o antivírus estava ativo e até contar as interações com o teclado e o mouse.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-28T14:35:27Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/claude-fazia-varreduras-secretas-no-pc-dos-usuarios",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-28T14:35:27Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.4,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/07/capas_anthropic-claude-6-1060x596.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "007fb5e070464e47",
+      "headline": "Microsoft quer deixar seu SSD 34% mais rápido no Windows",
+      "subtitle": "Empresa prepara driver nativo que elimina etapas na comunicação com SSDs NVMe para acelerar a leitura e gravação de dados.",
+      "body": "A Microsoft prepara uma mudança no Windows 11 que pode acelerar a leitura e a gravação de dados em SSDs NVMe e reduzir o uso do processador. A empresa vai levar aos PCs o suporte nativo ao protocolo, recurso que chegou ao Windows Server 2025 em dezembro de 2025. Em testes, o ganho foi de 34%. O engenheiro de sistemas da Microsoft, Greg Garbern, detalhou os planos em agosto, durante a conferência Future of Memory and Storage (FMS).",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-28T13:11:44Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/microsoft-quer-deixar-seu-ssd-34-mais-rapido-no-windows",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-28T13:11:44Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.4,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/03/ssd-m2-2280-1060x596.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e0ee44a6e812a70a",
+      "headline": "Harry Potter: saiba fazer o teste oficial para descobrir sua casa em Hogwarts",
+      "subtitle": "Todos já sabem que a casa de Harry é a Grifinória (Gryffindor); faça o quiz oficial em português e descubra a qual casa de Hogwarts você pertenceria.",
+      "body": "A cada início de ano letivo em Hogwarts, os novos alunos encaram o chapéu seletor. O artefato mágico revela a qual das quatro casas o estudante pertence: Grifinória, Sonserina, Corvinal ou Lufa-Lufa. Nesse artigo, o Tecnoblog mostra como você pode fazer o teste oficial em português para descobrir a qual casa da escola de Harry Potter você seria enviado se encarasse as perguntas do chapéu seletor. Para iniciar o quiz das casas de Hogwarts, acesse o site oficial harrypotter.com/pt/.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-28T16:42:26Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/responde/como-descobrir-sua-casa-de-harry-potter-teste-oficial",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-28T16:42:26Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2021/07/harry-potter-hbo-serie-hat.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d300348d9f65b56e",
+      "headline": "Falecida há 25 anos, Cássia Eller é uma presença bem viva na música do Brasil",
+      "subtitle": "Nem parece que hoje, terça-feira, faz 25 anos que Cássia Rejane Eller (10 de dezembro de 1962 - 29 de dezembro de 2001) saiu definitivamente de cena.",
+      "body": "Falecida há um quarto de século, em decorrência de parada cardíaca atribuída a uma má formação do coração, Cássia Eller é uma presença tão viva na música do Brasil que fica difícil acreditar que a cantora está morta há tanto tempo. Com 4,9 milhões de ouvintes mensais no Spotify, a plataforma de streaming mais popular da era digital, Cássia Eller vive porque foi uma artista absolutamente original que nunca se pareceu com ninguém.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-29T08:15:18Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/29/falecida-ha-25-anos-cassia-eller-e-uma-presenca-bem-viva-na-musica-do-brasil.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T08:15:18Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://s2-g1.glbimg.com/408dTiuSU-gvV0DmxbnfujMWdu8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/5/yh8Tr9TgiuU0mvB1HI3g/cassiaellerinsta.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9b363500c7cbc68d",
+      "headline": "Saiba onde nascem e como são produzidos os gramados dos principais estádios do Brasil",
+      "subtitle": "",
+      "body": "O ambiente tranquilo e o silêncio da vida rural, às vezes interrompidos por barulhos de tratores e caminhões, chega a confundir a finalidade do que está sendo produzido em uma fazenda de Jardinópolis-SP, na região de Ribeirão Preto-SP, com cerca de 170 hectares. Quem vê de longe, e até mesmo quem entra no local desavisado, não imagina que o produto final tem como objetivo ser protagonista do esporte mais popular do país.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-29T07:06:17Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/noticia/2026/12/29/saiba-onde-nascem-e-como-sao-produzidos-os-gramados-dos-principais-estadios-do-brasil.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T07:06:17Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/cASokmiHPKQOW-YLD3Re7x9AAnw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/T/Dn0ET2TDuTLIOyvibH8g/whatsapp-image-2026-12-03-at-18.16.37.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9a8d34db2bd66fed",
+      "headline": "Treze vive impasse jurídico com o Foz do Iguaçu para tentar manter o meia Hiago Monteiro",
+      "subtitle": "O Treze tenta resolver um impasse com o Foz do Iguaçu para garantir a permanência do meia Hiago Monteiro, de 24 anos, para a temporada 2027.",
+      "body": "O jogador voltou ao clube paranaense após a Copa Paraíba, mas o Galo entende que exerceu o direito de renovar o empréstimo e acionou a arbitragem para definir quem tem razão no caso. Hiago chegou ao Treze por empréstimo do Foz do Iguaçu para a disputa da competição estadual. Conforme apurado pelo ge, o contrato previa um vínculo temporário, com opção de prorrogação pelo clube paraibano ao fim da Copa Paraíba e possibilidade de compra de parte dos direitos do jogador.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-29T07:06:11Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pb/futebol/times/treze/noticia/2026/12/29/treze-vive-impasse-juridico-com-o-foz-do-iguacu-para-tentar-manter-o-meia-hiago-monteiro.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T07:06:11Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/gJS1jNHdl-EiEZeB3ur6nr5-KMQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/l/OtywW0S8G2MDePM9DFeQ/saveclip.app-944756518-18115710620463166-8170913091081463744-n-1200x800.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3d2d7c99b8b40ee4",
+      "headline": "Sou jovem, devo me preocupar com a doença de Alzheimer?",
+      "subtitle": "Embora a doença de Alzheimer geralmente seja diagnosticada clinicamente em pessoas com mais de 60 anos, o início dessa doença neurodegenerativa ocorre muito antes.",
+      "body": "Mais especificamente, estudos em famílias com formas hereditárias indicam que as primeiras alterações no cérebro ocorrem entre 15 e 25 anos antes do surgimento dos sintomas. Nesse período, ocorre uma disfunção vascular progressiva e, em certas regiões cerebrais, acumulam-se duas proteínas anômalas: a beta-amilóide e a tau. Ambas vão danificando, aos poucos, as sinapses e o funcionamento dos neurônios, o que acaba levando ao seu desaparecimento.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-29T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/29/sou-jovem-devo-me-preocupar-com-a-doenca-de-alzheimer.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-g1.glbimg.com/K6n4lGDiqUX5Z98dUXn2gphDJjQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/o/vq5TJ0TaSAMd9pPoBHFg/captura-de-tela-2026-07-12-193119.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "5f1f92544d5a8b95",
+      "headline": "Cientistas desenvolvem tratamento com nanopartículas para ativar ataque imunológico ao câncer",
+      "subtitle": "Pesquisadores da Universidade Nacional de Cingapura desenvolveram uma nova abordagem para superar as defesas imunológicas do câncer e, ao mesmo tempo, atacar diretamente os tumores.",
+      "body": "A descoberta poderá melhorar a imunoterapia contra o câncer, um tratamento emergente que aproveita o sistema imunitário do corpo para combater o câncer. Ao superar os mecanismos que as células cancerígenas utilizam para escapar à detecção imunitária, a nova abordagem poderá ajudar o sistema imunitário a montar um ataque mais forte contra os tumores.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-28T16:20:06Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-scientists-nanoparticle-treatment-immune-cancer.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-28T16:20:06Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.4,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-develop-nan-2.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "12520d0e0483f47d",
+      "headline": "Cientistas descobrem mecanismo natural de segurança em células imunológicas que combatem o câncer",
+      "subtitle": "",
+      "body": "Cientistas da UCLA descobriram um mecanismo biológico que ajuda a explicar por que um tipo promissor de imunoterapia contra o câncer pode ser mais seguro do que a terapia convencional com células T CAR, sem sacrificar sua capacidade de combater o câncer.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-28T17:40:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-scientists-uncover-natural-safety-mechanism.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-28T17:40:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/three-colorful-immune.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b21585d39480528b",
+      "headline": "Temperaturas vão voltar a subir em SP nesta terça, e Sul pode ter temporais; onda de calor segue até 2027",
+      "subtitle": "As temperaturas devem voltar a subir no estado de São Paulo nesta terça-feira (29), depois do breve alívio no calor provocado pela passagem de uma frente fria no último fim de semana.",
+      "body": "Já no Sul do país, há previsão de temporais nos três estados da região. Segundo a Climatempo, a onda de calor que atinge boa parte do Brasil desde o último dia 23 deve persistir até pelo menos a próxima sexta-feira, primeiro dia de 2027. O Instituto Nacional de Meteorologia (Inmet) mantém um aviso vermelho de grande perigo para o fenômeno até as 23h59 desta terça-feira. Ao todo, 1.940 municípios de 10 estados e do Distrito Federal estão na área do aviso.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-28T19:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/28/temperaturas-vao-voltar-a-subir-em-sp-nesta-terca-e-sul-pode-ter-temporais-onda-de-calor-segue-ate-2027.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-28T19:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://s2-g1.glbimg.com/nh5f3iPQtnoLEg0Mmh2Acsk4fwo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/W/znVtBOQrm8KN1SS0Dmpw/imagem-cortada.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0de8a8bb8950db82",
+      "headline": "Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027",
+      "subtitle": "Maior parte dos estrategistas projetam valorização, embora o cenário exija cautela diante das incertezas fiscais e da trajetória dos juros.",
+      "body": "As projeções de grandes bancos e corretoras para o Ibovespa no fim de 2027 variam de 160 mil a 210 mil pontos. A diferença de 50 mil pontos entre a estimativa mais pessimista e a mais otimista revela a falta de consenso sobre o futuro da Bolsa brasileira, em um cenário de juros elevados, desaceleração econômica e incertezas fiscais. Inter, XP Investimentos e JPMorgan têm as maiores projeções, enquanto o Morgan Stanley prevê queda do índice.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-29T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-a-160-mil-ou-210-mil-pontos-o-que-os-bancos-esperam-para-a-bolsa-em-2027",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-29T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Designer-24.png?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "fe14a8994ecfb465",
+      "headline": "Conta de luz deve ficar sem cobrança extra em 2027, projeta CCEE",
+      "subtitle": "Bandeira verde pode durar até o início de 2028, mas um dos cenários prevê acionamento da amarela em outubro e novembro.",
+      "body": "O consumidor de energia elétrica brasileiro deve conviver com a bandeira tarifária verde ao longo de todo ano de 2027 e até o início de 2028, de acordo com projeções da Câmara de Comercialização de Energia Elétrica (CCEE) apresentadas nesta segunda-feira, 28.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-29T01:54:14Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/conta-de-luz-deve-ficar-sem-cobranca-extra-em-2027-projeta-ccee",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-29T01:54:14Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2024/07/energia.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a4feef1a6ab59aba",
+      "headline": "Aneel prevê aumento de 44% no orçamento para suas atividades em 2027",
+      "subtitle": "",
+      "body": "Após enfrentar cortes e contingenciamentos no seu orçamento nos últimos anos, a Agência Nacional de Energia Elétrica (Aneel) tem previsão de contar com mais recursos para suas atividades em 2027.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-28T19:52:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/regulacao/aneel-preve-aumento-de-44-no-orcamento-para-suas-atividades-em-2027",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-28T19:52:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.9,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/ANEEL_Sede-33.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e996c6c1f87d034f",
+      "headline": "Urca negocia compra da gestora América Energia do Santander",
+      "subtitle": "",
+      "body": "O grupo Urca Energia pretende adquirir o controle da Vora Gestão e Consultoria de Energia e Gás, antiga América Gestão Serviços em Energia, com a compra de 70% do capital social da companhia.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-28T19:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/economia-e-politica/negocios/urca-negocia-compra-da-gestora-america-energia-do-santander",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-28T19:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.9,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Sede-Santander-SP-foto-divulgacao.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "7ac702346380fae6",
+      "headline": "Aneel adia para maio simplificação de regras de migração para mercado livre",
+      "subtitle": "",
+      "body": "A Câmara de Comercialização de Energia Elétrica (CCEE) obteve aval da Agência Nacional de Energia Elétrica (Aneel) para adiar em quatro meses a entrada em vigor dos novos procedimentos de comercialização varejista de energia elétrica.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-28T16:11:12Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/destaques-do-diario/aneel-adia-para-maio-simplificacao-de-regras-de-migracao-para-mercado-livre",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-28T16:11:12Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Acoes-mercado-financeiro-financas-Foto-Pixabay-37.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "fe4d82b5ad7fc759",
+      "headline": "Testes organizados de câncer de próstata reduzem esperas por ressonância magnética e biópsia em mais da metade em Estocolmo",
+      "subtitle": "",
+      "body": "Os homens do programa organizado de testes ao câncer da próstata em Estocolmo receberam importantes exames de acompanhamento mais cedo quando havia suspeita de câncer da próstata do que os homens testados fora do programa, de acordo com um estudo do Karolinska Institutet.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-28T21:00:03Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-prostate-cancer-mri-biopsy-stockholm.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-28T21:00:03Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.5,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/prostate-cancer-4.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0971a8480600032c",
+      "headline": "Esta luz invisível pode tornar o ar interior mais seguro",
+      "subtitle": "Pegando carona em uma partícula respiratória microscópica, um vírus influenza se aventura dos pulmões de uma pessoa infectada.",
+      "body": "Antes que alguém a inspire, um filtro de ar poderá capturá-la, a ventilação poderá transportá-la para fora ou, se novas lâmpadas eliminadoras de doenças se acenderem, um feixe de luz ultravioleta invisível poderá matá-la. Essas lâmpadas, que usam uma luz chamada UVC distante, podem eliminar continuamente os patógenos do ar interno. Mas à medida que passam do laboratório para o mercado, os cientistas discordam sobre se estão realmente prontos para uso generalizado.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-28T10:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer",
+          "domain": "technologyreview.com",
+          "quality": "B",
+          "published_at": "2026-12-28T10:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8923c15206c903b0",
+      "headline": "Com o Echo Show 16, a Amazon finalmente colocou um computador na minha cozinha",
+      "subtitle": "O novo Echo Show 16 da Amazon mostra exatamente o que você pode fazer com um computador familiar em sua cozinha.",
+      "body": "O mais novo display inteligente é melhor para ajudar a manter minha família organizada, servindo como um painel de controle doméstico inteligente, mostrando minhas fotos e me dando acesso a um assistente de voz mais inteligente e conversacional com Alexa Plus. Mas seu tamanho e alto custo serão um obstáculo para muitos. Estou testando a casa do Show 16 há uma semana e uma coisa já está clara: a Amazon finalmente foi além da ideia de um assistente de voz com uma tela anexada.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-28T14:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-28T14:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "28b239415e39b6a0",
+      "headline": "Um mineral comum pode ser a chave para acabar com a inflamação intestinal",
+      "subtitle": "Os pesquisadores descobriram que o selênio ajuda a ativar um interruptor biológico que permite ao sistema imunológico resolver a inflamação e restaurar a saúde dos tecidos.",
+      "body": "A descoberta poderá levar a tratamentos mais direcionados para doenças inflamatórias intestinais e outras condições inflamatórias crónicas.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-28T15:23:23Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+          "domain": "sciencedaily.com",
+          "quality": "B",
+          "published_at": "2026-12-28T15:23:23Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.9,
+      "image_url": "https://www.sciencedaily.com/images/1920/human-body-digestive-system-boost.webp",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0792d0b1940d94ea",
+      "headline": "Terapia com células T CAR: novos insights sobre processos na medula óssea",
+      "subtitle": "A terapia com células T CAR alcançou um sucesso notável, mesmo em pacientes com cânceres difíceis de tratar.",
+      "body": "No entanto, alguns pacientes apresentam um efeito secundário grave e persistente: a medula óssea não consegue recuperar totalmente, deixando a produção de células sanguíneas prejudicada a longo prazo.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-28T20:27:45Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-car-cell-therapy-insights-bone.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-28T20:27:45Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/t-cells-2.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "36746a919314c952",
+      "headline": "Exame de sangue aprovado pela FDA ajuda a melhorar a precisão do diagnóstico de Alzheimer",
+      "subtitle": "",
+      "body": "Um exame de sangue da C2N Diagnostics, com sede em St. Louis, uma startup da Universidade de Washington, pode detectar com precisão uma das alterações cerebrais da doença de Alzheimer em pessoas com problemas de memória e pensamento, e pode melhorar substancialmente a capacidade dos médicos de diagnosticar a doença. Isto está de acordo com um grande estudo internacional liderado por pesquisadores da WashU Medicine.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-28T16:00:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-fda-blood-accuracy-alzheimer-diagnosis.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-28T16:00:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/fda-cleared-blood-test.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f17d026d8ce20c68",
+      "headline": "Elba Ramalho e Geraldo Azevedo festejam a interação entre os artistas em show com clima de bailão nordestino",
+      "subtitle": "O show de Elba Ramalho e Geraldo Azevedo na Brava Arena Jockey já se aproximava do fim quando Geraldo ressaltou a interação entre os cantores.",
+      "body": "Lá pelo meio da apresentação realizada na noite de ontem, domingo, 27 de dezembro, Elba já tinha celebrado “a honra de ser a cantora brasileira que mais gravou músicas de Geraldo Azevedo”. De fato, o rascante canto torto de Elba sempre se harmonizou em cena com a doçura do timbre vocal de Geraldo. E ontem não foi diferente.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-28T14:19:40Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/28/elba-ramalho-e-geraldo-azevedo-festejam-a-interacao-entre-os-artistas-em-bailao-feito-com-vivacidade-no-rio.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-28T14:19:40Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.4,
+      "image_url": "https://s2-g1.glbimg.com/aOhiaJHYGu8qXJ3576YV0k3Yt6Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/w/DHgLSPR82zRfgoEdfRfA/elbarena2.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "140d66477ec7448a",
+      "headline": "CMSE avalia ampliação da oferta de potência de Itaipu e Belo Monte",
+      "subtitle": "",
+      "body": "O Comitê de Monitoramento do Setor Elétrico (CMSE) aprovou, na quarta-feira, 23 de dezembro, a criação de um grupo de trabalho para estudar alternativas de ampliação da oferta de potência da hidrelétrica de Itaipu e recomendou diretrizes para a definição das vazões de operação de Belo Monte.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-28T17:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/geracao/cmse-avalia-ampliacao-da-oferta-de-potencia-de-itaipu-e-belo-monte",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-28T17:30:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/TQVfLRiD-UHE-Belo-Monte-Divulgacao-Norte-Energia-jpg.webp",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "50568c143abf3e4e",
+      "headline": "Casa dos Ventos tem pedido de utilidade pública negado para subestação de data center no Ceará",
+      "subtitle": "",
+      "body": "A diretoria da Agência Nacional de Energia Elétrica (Aneel) negou o pedido da Casa dos Ventos de Declaração de Utilidade Pública (DUP) para a implantação da subestação 500/34,5 kV Data Center Pecém II e de sua estrada de acesso, em Caucaia, no Ceará.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-28T16:24:19Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/destaques-do-diario/casa-dos-ventos-tem-pedido-de-utilidade-publica-negado-para-subestacao-de-data-center-no-ceara",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-28T16:24:19Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Lucas-Araripe-divulgacao-Casa-dos-Ventos.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "61d4464439a8389f",
+      "headline": "Um suplemento comum para a saúde ocular pode turbinar os tratamentos contra o câncer",
+      "subtitle": "Um nutriente natural comumente consumido para proteger a visão também pode potencializar a capacidade do sistema imunológico de combater o câncer.",
+      "body": "As primeiras experiências sugerem que a zeaxantina pode tornar a imunoterapia contra o câncer mais eficaz, embora os seus benefícios nos pacientes ainda não tenham sido comprovados. As descobertas, publicadas na Cell Reports Medicine, sugerem que este suplemento dietético barato e amplamente disponível poderia potencialmente tornar a imunoterapia contra o câncer mais eficaz.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-28T10:42:26Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+          "domain": "sciencedaily.com",
+          "quality": "B",
+          "published_at": "2026-12-28T10:42:26Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 71.9,
+      "image_url": "https://www.sciencedaily.com/images/1920/cell-explosion-cancer-destruction.webp",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "headlines": [
+    {
+      "id": "3acc8784d25a0c38",
+      "headline": "Casas Bahia tem prejuízo de R$ 661 milhões em outubro e diz que “operação encolheu”",
+      "subtitle": "Perda caiu 63,6% ante setembro, mas receita recuou 12% e patrimônio líquido negativo chegou a R$ 13,3 bilhões.",
+      "body": "O Grupo Casas Bahia (BHIA3) registrou prejuízo de R$ 661,2 milhões em outubro, uma melhora de 63,6% ante setembro de 2026, quando apresentou prejuízo de R$ 1,82 bilhão. Em relação à receita líquida, a companhia teve uma piora de 12% na mesma base de comparação, fechando o mês dez com R$ 782,5 milhões. De acordo com a companhia, os números demonstram que “a operação encolheu”.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-29T02:11:46Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/casas-bahia-tem-prejuizo-de-r-661-milhoes-em-outubro-e-diz-que-operacao-encolheu",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-29T02:11:46Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 85.0,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/08/Captura-de-tela-2026-08-17-093508-e1786971936467.png?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a9b695d21f357099",
+      "headline": "Série de “Harry Potter” alcança recorde de 47 milhões de espectadores, diz HBO",
+      "subtitle": "",
+      "body": "A estreia da nova série de “Harry Potter” da HBO atraiu um recorde de 46,8 milhões de espectadores durante o feriado de Natal, justificando o investimento de alto risco da empresa na adaptação dos livros de J.K. Rowling para a televisão. A HBO afirmou que a produção teve a maior estreia de uma série na história da emissora e gerou um número “sem precedentes” de novas assinaturas do serviço de streaming HBO Max.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-28T20:52:13Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/serie-de-harry-potter-alcanca-recorde-de-47-milhoes-de-espectadores-diz-hbo",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-28T20:52:13Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 84.7,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-17T033226Z_1723838258_RC259PAZ34M7_RTRMADP_3_TELEVISION-HARRY-POTTER-PREMIERE-INTERVIEWS.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "fbc10f5b99a34058",
+      "headline": "Da aquisição às aplicações: como o programa CSDA avalia dados comerciais de satélite",
+      "subtitle": "O processo de avaliação liderado por especialistas no assunto da CSDA garante que os dados comerciais de satélite sejam avaliados habilmente quanto à precisão e utilidade.",
+      "body": "A frota de satélites de observação da Terra da NASA fornece observações globais, inéditas, com dados abertos e validados que formam a espinha dorsal das missões científicas e de aplicações do sistema terrestre da agência. Ao mesmo tempo, a NASA reconhece que os dados de satélites comerciais podem aumentar a sua capacidade de monitorizar, prever e responder aos sistemas dinâmicos da Terra, oferecendo dados e imagens complementares com maior resolução espacial e conjuntos únicos de bandas…",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-28T15:25:51Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-28T15:25:51Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 84.2,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/image%20(9).png?w=1800&h=1030&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c8d00f7141bda8c3",
+      "headline": "Fé e tradição: milhares de ucranianos participam de procissão natalina recorde",
+      "subtitle": "Em meio à invasão russa, 10.888 pessoas participaram da tradicional procissão dos portadores de estrelas natalinas em Lviv estabelecendo um novo recorde no país.",
+      "body": "A manifestação reuniu fé, cultura e esperança pelas ruas da cidade. A tradição dos portadores da estrela de Natal, chamada em ucraniano de звіздарі (zvizdari), também foi celebrada em outras cidades da Ucrânia, como Kiev, Ternopil e Lutsk.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-28T10:16:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-natal-procissao-estrelas-fe-tradicao-participacao-record.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-28T10:16:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 84.2,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/27/15/1798383116538.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "5a79255bcc2f23cd",
+      "headline": "NASA e parceiros do Artemis Accords criam impulso para a exploração lunar",
+      "subtitle": "A NASA entrará em 2027 com 40% das nações do mundo trabalhando com a agência por meio dos Acordos Artemis para promover a exploração espacial transparente, pacífica, responsável e segura.",
+      "body": "Com este crescimento, cerca de dois terços dos países que são partes do Tratado do Espaço Exterior de 1967 também assinaram os Acordos Artemis. Um número recorde de 20 nações que representam regiões de todo o mundo e programas espaciais de todas as dimensões assinaram os acordos em 2026, elevando o total para 79 no final do ano com a assinatura do Cazaquistão em Dezembro.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-28T20:58:44Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-28T20:58:44Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 84.0,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "editorial_summary": "Casas Bahia tem prejuízo de R$ 661 milhões em outubro e diz que “operação encolheu” (Mercados e negócios, score 85,0). Perda caiu 63,6% ante setembro, mas receita recuou 12% e patrimônio líquido negativo chegou a R$ 13,3 bilhões.",
+  "trends": [],
+  "discoveries": [
+    {
+      "title": "Da aquisição às aplicações: como o programa CSDA avalia dados comerciais de satélite",
+      "summary": "A frota de satélites de observação da Terra da NASA fornece observações globais, inéditas, com dados abertos e validados que formam a espinha dorsal das missões científicas e de aplicações do sistema terrestre da agência.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data"
+    },
+    {
+      "title": "NASA e parceiros do Artemis Accords criam impulso para a exploração lunar",
+      "summary": "Com este crescimento, cerca de dois terços dos países que são partes do Tratado do Espaço Exterior de 1967 também assinaram os Acordos Artemis.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration"
+    },
+    {
+      "title": "IA propõe 270 descobertas em biologia ainda por comprovar",
+      "summary": "Em setembro de 2026, a Anthropic, empresa norte-americana de inteligência artificial (IA) responsável pelo Claude, anunciou seu laboratório de biologia.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Pesquisa FAPESP",
+      "source_url": "https://revistapesquisa.fapesp.br/ia-propoe-270-descobertas-em-biologia-ainda-por-comprovar"
+    },
+    {
+      "title": "A computação semelhante ao cérebro chegará aos consumidores em 2027",
+      "summary": "Computadores neuromórficos: que se inspiram nas ligações do cérebro e na sua capacidade de fazer muito com apenas um pouco de energia: até agora permaneceram em grande parte no domínio da investigação e de aplicações de nicho.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/neuromorphic-gadgets"
+    },
+    {
+      "title": "Telescópio Webb traz à luz estrelas ocultas",
+      "summary": "Esta região provavelmente começou a sua jornada de formação estelar há 8 milhões de anos, quando duas camadas de gás hidrogênio colidiram uma com a outra.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light"
+    }
+  ],
+  "market_quotes": [],
+  "source_audit": [
+    {
+      "source_name": "Nature",
+      "source_type": "rss",
+      "url_or_query": "https://www.nature.com/nature.rss",
+      "status": "ERROR",
+      "items_collected": 0,
+      "error_message": "Server error '503 Backend is unhealthy' for url 'https://www.nature.com/nature.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+    },
+    {
+      "source_name": "ScienceDaily",
+      "source_type": "rss",
+      "url_or_query": "https://www.sciencedaily.com/rss/all.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "source_type": "rss",
+      "url_or_query": "https://www.technologyreview.com/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Ars Technica",
+      "source_type": "rss",
+      "url_or_query": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "The Verge",
+      "source_type": "rss",
+      "url_or_query": "https://www.theverge.com/rss/index.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Wired",
+      "source_type": "rss",
+      "url_or_query": "https://www.wired.com/feed/rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "IEEE Spectrum",
+      "source_type": "rss",
+      "url_or_query": "https://spectrum.ieee.org/feeds/feed.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "TechCrunch",
+      "source_type": "rss",
+      "url_or_query": "https://techcrunch.com/feed/",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "NASA Breaking News",
+      "source_type": "rss",
+      "url_or_query": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Phys.org",
+      "source_type": "rss",
+      "url_or_query": "https://phys.org/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Pesquisa FAPESP",
+      "source_type": "rss",
+      "url_or_query": "https://revistapesquisa.fapesp.br/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Tecnoblog",
+      "source_type": "rss",
+      "url_or_query": "https://tecnoblog.net/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "InfoMoney",
+      "source_type": "rss",
+      "url_or_query": "https://www.infomoney.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Vatican News (Português)",
+      "source_type": "rss",
+      "url_or_query": "https://www.vaticannews.va/pt.rss.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ge (Esportes)",
+      "source_type": "rss",
+      "url_or_query": "https://ge.globo.com/rss/ge/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MegaWhat",
+      "source_type": "rss",
+      "url_or_query": "https://megawhat.uol.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Medical Xpress",
+      "source_type": "rss",
+      "url_or_query": "https://medicalxpress.com/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Saúde",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/saude/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Música",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/musica/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Cinema",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/cinema/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Agência Brasil Cultura",
+      "source_type": "rss",
+      "url_or_query": "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Carros",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/carros/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Meio Ambiente",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/meio-ambiente/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    }
+  ],
+  "html_path": "/home/runner/work/novo-nexo-journal/novo-nexo-journal/output/NOVO_NEXO_2026-12-29.html",
+  "pdf_path": null,
+  "edition_type": "real",
+  "ai_enabled": false,
+  "metadata": {}
+}
