@@ -44,6 +44,8 @@ Todo novo caderno (`slug`) deve ser adicionado simultaneamente em:
 ## 6. Doodles Comemorativos no Banner
 - O banner da home troca de arte por data (fuso America/Sao_Paulo). Fora dos períodos cadastrados, ele fica exatamente como o normal.
 - Nova data: 1 item em `ui/src/doodles/config.js` + a arte em `ui/src/doodles/art/<id>.jsx`. Nenhum outro arquivo muda, além de recompilar o template.
+- Datas móveis (Carnaval, Páscoa, Mães, Pais) são calculadas em `ui/src/doodles/dates.js`. Peças comuns às artes ficam em `ui/src/doodles/kit.jsx`.
+- A regra de zero política não se aplica aos doodles: datas cívicas (Tiradentes, Dia do Trabalho, Independência, República) são permitidas no banner. Matérias e demais conteúdos seguem a regra normalmente.
 - Arte sempre original, em SVG, nas cores dos cadernos, com versão clara e escura e sem marcas ou personagens de terceiros.
 - Simular um dia: abrir a home com `?data=AAAA-MM-DD`. Testes: `npm test` em `ui/`.
 

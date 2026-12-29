@@ -9,7 +9,7 @@ Este projeto implementa o **NOVO NEXO**, um jornal digital local em Python com i
 ---
 
 ## 1. Regras Editoriais Inegociáveis
-1. **Exclusão absoluta de política:** rejeitar eleições, partidos, candidatos, governos, autoridades políticas, parlamentos, tribunais, disputas institucionais, ideologias, leis em discussão, sanções/tarifas políticas, decisões regulatórias/multas de órgãos governamentais ou matérias cuja substância dependa de conflito político (mesmo como contexto secundário relevante). Na dúvida, rejeitar ou manter em `NEEDS_REVIEW` (nunca publicar automaticamente).
+1. **Exclusão absoluta de política:** rejeitar eleições, partidos, candidatos, governos, autoridades políticas, parlamentos, tribunais, disputas institucionais, ideologias, leis em discussão, sanções/tarifas políticas, decisões regulatórias/multas de órgãos governamentais ou matérias cuja substância dependa de conflito político (mesmo como contexto secundário relevante). Na dúvida, rejeitar ou manter em `NEEDS_REVIEW` (nunca publicar automaticamente). Única exceção: os doodles comemorativos do banner podem tratar de datas cívicas (ver `DESIGN_RULES.md`).
 2. **Fidelidade factual:** nunca inventar notícias, URLs, datas, números, citações ou segunda confirmação. Toda matéria publicada deve ter fonte verificável (Nível A, B ou C; Nível D é proibido).
 3. **Sem spam comercial:** bloquear cupons, códigos promocionais, ofertas de afiliados e boletins agregadores.
 4. **Redação:** português brasileiro claro, direto e sem sensacionalismo; **sem travessões**; números em algarismos; separar claramente Fato, Contexto, Análise e Hipótese.
