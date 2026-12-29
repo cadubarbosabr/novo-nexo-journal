@@ -41,7 +41,13 @@ Todo novo caderno (`slug`) deve ser adicionado simultaneamente em:
 - Os botões (E-mail, WhatsApp, LinkedIn, Facebook e X) ficam na leitura da matéria, em `ui/src/components/ShareButtons.jsx`, com as logos em SVG embutido. Nunca usar widgets ou scripts das redes.
 - O link compartilhado é `/materias/DATA/ID.html`, gerado por `scripts/build_pages.py` com título, resumo e foto da matéria para a prévia das redes. Ele abre a edição em `#materia=ID`.
 
-## 6. Checklist Pré-Push
+## 6. Doodles Comemorativos no Banner
+- O banner da home troca de arte por data (fuso America/Sao_Paulo). Fora dos períodos cadastrados, ele fica exatamente como o normal.
+- Nova data: 1 item em `ui/src/doodles/config.js` + a arte em `ui/src/doodles/art/<id>.jsx`. Nenhum outro arquivo muda, além de recompilar o template.
+- Arte sempre original, em SVG, nas cores dos cadernos, com versão clara e escura e sem marcas ou personagens de terceiros.
+- Simular um dia: abrir a home com `?data=AAAA-MM-DD`. Testes: `npm test` em `ui/`.
+
+## 7. Checklist Pré-Push
 1. Se qualquer arquivo em `ui/` for alterado, recompilar `radar/templates/atlas_broadsheet.html` via `ui/build.ps1`.
 2. Verificar responsividade mobile-first (`360px` a desktop), sem overflow horizontal.
 3. Aplicar, commitar e enviar sempre para `cadubarbosabr/novo-nexo-journal` (`main`).

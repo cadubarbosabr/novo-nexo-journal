@@ -19,6 +19,8 @@ import {
 import StoryMedia from '../components/StoryMedia';
 import SectionStories from '../components/SectionStories';
 import FolhinhaCatolica from '../components/FolhinhaCatolica';
+import Doodle from '../doodles/Doodle';
+import { pickDoodle, resolveDate } from '../doodles/schedule';
 import ArchiveSearchResults from '../components/ArchiveSearchResults';
 import EditionCalendarPicker from '../components/EditionCalendarPicker';
 import {
@@ -92,6 +94,9 @@ export default function AtlasBroadsheet({
 
   const tz = edition.timezone || 'America/Sao_Paulo';
   const longDate = formatLongDateBR(edition.created_at, tz);
+  // Doodle comemorativo só na home; edições antigas mantêm o banner normal
+  const [doodleDate] = useState(() => resolveDate(window.location.search));
+  const doodle = isInEditionsDir() ? null : pickDoodle(doodleDate);
   const isDemo = edition.edition_type === 'demo';
   const allStories = edition.stories || [];
   const headlines = edition.headlines?.length ? edition.headlines : allStories.slice(0, 5);
@@ -384,7 +389,8 @@ export default function AtlasBroadsheet({
 
       {/* Masthead clássico centralizado */}
       <header className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 md:pt-8 pb-4">
-        <div className="border-b-[2px] md:border-b-[3px] border-[#141413] pb-4 md:pb-5">
+        <div className={`${doodle ? 'relative ' : ''}border-b-[2px] md:border-b-[3px] border-[#141413] pb-4 md:pb-5`}>
+          {doodle && <Doodle doodle={doodle} date={doodleDate} darkMode={darkMode} />}
           <div className="text-center">
             <div className="flex items-center justify-center gap-2 sm:gap-3 mb-1.5 md:mb-2">
               <span className="h-px w-6 sm:w-16 bg-[#9c9280]" />
