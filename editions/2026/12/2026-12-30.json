@@ -1,0 +1,1880 @@
+{
+  "id": "ed_20261230_084604",
+  "created_at": "2026-12-30T08:47:15.900965Z",
+  "period_start": "2026-12-29T08:46:04.561045Z",
+  "period_end": "2026-12-30T08:46:04.561045Z",
+  "timezone": "America/Sao_Paulo",
+  "stories": [
+    {
+      "id": "9e3bbf5f008363be",
+      "headline": "Análise do programa de prêmios da NASA, contrato de serviços de suporte",
+      "subtitle": "A NASA selecionou a X3M Systems, LLC para a concessão do contrato de serviços de suporte VI de Análise e Controle de Programa (PAAC).",
+      "body": "O contrato básico de entrega indefinida/quantidade indefinida com ordens de tarefa de custo mais taxa fixa tem um valor de pedido mínimo de US$ 1 milhão e um valor de pedido máximo de US$ 495 milhões. O período de pedidos de cinco anos do contrato está previsto para começar em 1º de abril de 2027, após um período de implementação progressiva de 45 dias.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-29T21:05:59Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-29T21:05:59Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 82.0,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "aa28667f0c754dce",
+      "headline": "Por que Bill Gates destinou US$ 10,2 bilhões a uma entidade fora da Fundação Gates",
+      "subtitle": "",
+      "body": "Criada em 2024, organização tem mais liberdade para fazer lobby nos Estados Unidos, mas doou só US$ 5 milhões em 2025; equipe do bilionário diz que promessa de doar quase tudo até 2045 está mantida. Quando Bill Gates estabeleceu, em maio de 2025, o prazo de 20 anos para doar quase toda a sua fortuna, também indicou para onde o dinheiro iria: à Fundação Gates, organização filantrópica que criou em 2000 com sua então esposa, Melinda French Gates.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-30T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/global/bill-gates-cria-organizacao-de-us-102-bi-sem-funcionarios-e-livre-para-fazer-lobby",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/BILL-GATES-NEW-102-BILLION-NONPROFIT-HAS-NO-EMPLOYEES-TWO-UNPAID-DIRECTORS-AND-THE-FREEDOM-TO-LOBBY.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "df3bc8e64b9f7fe4",
+      "headline": "Janeiro deve ter temperaturas acima da média em boa parte do país; últimos dias de 2026 podem registrar novos recordes",
+      "subtitle": "",
+      "body": "O primeiro mês de 2027 deve ser mais quente que o normal em boa parte do Brasil, principalmente em áreas das regiões Norte e Nordeste, onde as temperaturas médias podem superar em mais de 2°C os valores esperados para janeiro. É o que indica uma previsão climática divulgada nesta segunda-feira (28) pelo Instituto Nacional de Meteorologia (Inmet).",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-29T11:44:25Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/29/janeiro-temperaturas-acima-da-media-ultimos-dias-de-2026-recordes.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T11:44:25Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.2,
+      "image_url": "https://s2-g1.glbimg.com/ks3lRyj5cc3GNviJShtqCm8CJeg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/x/1qeuo7QC2HrwN2F0WAGA/1000017567-0.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b72cebb810b6aa6b",
+      "headline": "Mentores adolescentes abrem a porta para pesquisas STEM",
+      "subtitle": "",
+      "body": "Tejaswini Adivi, aluna da sétima série, ficou em frente a uma sala lotada do Stata Center em outubro e apresentou um trabalho de pesquisa de sua coautoria sobre degeneração axonal na Conferência de Tecnologia de Pesquisa de Graduação do IEEE MIT.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-29T19:00:03Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+          "domain": "spectrum.ieee.org",
+          "quality": "A",
+          "published_at": "2026-12-29T19:00:03Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://spectrum.ieee.org/media-library/a-classroom-of-middle-school-students-working-on-origami-at-their-desks.jpg?id=69028399&width=980",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a5bdf8d830cf2733",
+      "headline": "Cena dramática e colorida em Orion A",
+      "subtitle": "Orion A, uma nuvem gigante de gás e poeira interestelar, é apresentada nesta imagem divulgada em 16 de dezembro de 2026.",
+      "body": "Nuvens como esta são locais ideais para a formação de estrelas. Os raios X do Observatório de Raios X Chandra e do XMM-Newton da ESA (Agência Espacial Europeia) (rosa e roxo) revelam estrelas jovens que enviam rajadas de raios X e ventos fortes para o complexo de nuvens. O Telescópio Espacial James Webb da NASA (vermelho, verde, ciano e azul) mostra a estrutura espetacular do gás que serve como matéria-prima para futuras gerações de estrelas.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-29T15:23:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-29T15:23:02Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2aaaefee91cb6655",
+      "headline": "A psicose ligada à cannabis mostra um padrão distinto de sintomas",
+      "subtitle": "A euforia que acompanha a cannabis tornou-a a substância ilícita mais utilizada em todo o mundo.",
+      "body": "Estima-se que 256 milhões de pessoas com idades entre os 15 e os 64 anos, ou 4,8% da população mundial nessa faixa etária, consumiram cannabis em 2024. Este uso generalizado também traz preocupações sobre os seus efeitos na saúde mental. A psicose associada à cannabis (PAC) é uma dessas preocupações, uma vez que o consumo de cannabis é um factor de risco bem estabelecido e dependente da dose para perturbações psicóticas.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-29T11:20:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-cannabis-linked-psychosis-distinct-pattern.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-29T11:20:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.4,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/cannabis-linked-psycho.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "603db2bca874808d",
+      "headline": "Foto astronômica do dia: Geminídeos acima do caminho para o ano novo",
+      "subtitle": "",
+      "body": "Como a Terra chove? A imagem composta de hoje captura a Chuva de Meteoros Geminídeos percorrendo o céu do sul da China durante 40 minutos em 15 de dezembro de 2026. À medida que a Terra orbita o Sol, ela passa pela poeira e rocha deixadas por cometas e asteróides. Para os Geminídeos, o corpo parental é o asteróide 3200 Phaethon. Cada grão atinge a atmosfera da Terra a dezenas de quilómetros por segundo, ou dezenas de milhares de quilómetros por hora, aquecendo o ar e brilhando brevemente.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-30T05:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-30T05:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.2,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=2048&h=2048&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e8a3261bb74373b9",
+      "headline": "Contagem regressiva para 2027: dois",
+      "subtitle": "Uma nuvem de sedimentos forma um redemoinho na forma do número “2” no Lago Skadar, na Península Balcânica.",
+      "body": "Nota do editor: A história de hoje faz parte de uma contagem regressiva até 2027, que apresenta imagens de satélite e fotografias de astronautas de fenômenos naturais que têm a forma de números. A imagem acima foi recortada de uma cena publicada pela primeira vez em 31 de maio de 2020. O conteúdo original está republicado abaixo. Para obter mais números e letras terrestres da NASA, consulte a coleção ABCs e 123s e Seu nome no Landsat.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-30T05:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-30T05:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.2,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1440&h=1600&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "12050c42365d51f6",
+      "headline": "Ray Dalio diz que IA é uma “nova espécie” com mente própria e faz alerta à humanidade",
+      "subtitle": "Em ensaio de fim de ano, fundador da Bridgewater afirma que tecnologia deve superar o homem em inteligência e poder e lembra que 99% das espécies já foram extintas.",
+      "body": "O bilionário investidor Ray Dalio chega a 2027 mais cético em relação à inteligência artificial (IA) e convencido de que a tecnologia se assemelha a uma criatura com mente própria. Na segunda-feira, o fundador da Bridgewater Associates, a maior gestora de hedge funds do mundo, publicou no Substack um texto abrangente que aborda espiritualidade, a natureza do bem e do mal e o bem-estar coletivo da humanidade.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-30T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/global/ray-dalio-alerta-que-a-ia-pode-se-tornar-uma-nova-especie-superior-aos-humanos",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.0,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/RAY-DALIO-WARNS-HUMANS-HAVE-INVENTED-A-NEW-SPECIES-THAT-COULD-ECLIPSE-THEM-AS-AI-AGENTS-BECOME-INCREASINGLY-AUTONOMOUS.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3f7707649dbd5509",
+      "headline": "Magalu (MGLU3) cai mais de 19% após negar tratativas com JD; entenda o caso",
+      "subtitle": "JPMorgan espera que ganho da véspera seja desfeito, mas diz que balanço alavancado e mudanças no estatuto mantêm aumento de capital no radar.",
+      "body": "As ações do Magazine Luiza (MGLU3) caíram mais de 19% nesta terça-feira (29) e devolveram os ganhos da véspera, depois que a companhia negou ter acordo ou tratativas em andamento com a varejista chinesa JD.com. Os papéis fecharam com queda de 19%, a R$ 8,08, perto da mínima do dia, em R$ 8,02. Na segunda-feira (28), a ação subiu 12,39%, a R$ 10,07, e liderou os ganhos do Ibovespa.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-29T22:17:24Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/magalu-mglu3-cai-apos-negar-tratativas-com-jd",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-29T22:17:24Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.0,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-02-134916.png?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8d55c1b8cd3d0b84",
+      "headline": "Lusofonias - Paz, com a inspiração da Mãe",
+      "subtitle": "O Ano Novo inicia com a proteção especial de Santa Maria Mãe de Deus e, desde há muito, o primeiro de Janeiro é o Dia Mundial da Paz.",
+      "body": "Assim, juntando as peças, olhamos para Maria como Rainha da Paz. Estamos bem. A maioria dos documentos dos Papas terminam com uma referência a Maria. E, regra geral, as homilias e outros discursos que o Papa faz também concluem com um pedido de proteção especial à Mãe. Permitam-me que regresse ao Uruguai e vá de encontro à invocação de Nossa Senhora que, até hoje, achei mais original: Nossa Senhora dos Trinta e Três!",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-29T15:05:11Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-papa-leao-dia-mundial-paz-conflitos-solidariedade.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-29T15:05:11Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/29/jira-31.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2fa22907cf8e589e",
+      "headline": "Cooperação missionária entre Brasil e Irlanda pode aumentar em 2027",
+      "subtitle": "Moderador-geral da Comunidade Católica Nova Aliança celebra o Natal com brasileiros na Irlanda e estuda a possibilidade de uma missão no país.",
+      "body": "O Natal deste ano abriu caminho para uma nova ponte missionária entre o Brasil e a Irlanda. O moderador da Comunidade Católica Nova Aliança, padre Cássio Marques Caitano, foi ao encontro dos brasileiros que vivem no país para celebrar com eles o nascimento de Jesus, em Kilbeggan, Edenderry, Ballymahon e Roscommon. A visita incluiu também uma reunião com o bispo das dioceses de Elphin e Achonry, Dom Kevin Doran, na qual se estudou a possibilidade de uma missão da Nova Aliança.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-29T10:26:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/cooperacao.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-29T10:26:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/29/jira-09.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "137d3b2efcf298a4",
+      "headline": "Qual é a maior operadora de telefonia no seu estado?",
+      "subtitle": "Vivo tem a maior base de telefonia móvel em 12 estados brasileiros.",
+      "body": "Provedores regionais superam as grandes teles em 11 estados na banda larga fixa. A briga das operadoras de telefonia móvel segue interessante no país. A gigante Vivo dominou 12 estados brasileiros, segundo dados da Anatel registrados em outubro. A companhia é seguida pela Claro, com nove estados e o Distrito Federal, e vê a TIM distante: além de ter perdido mais de 1,7 milhão de linhas no último ano, ela lidera em apenas cinco regiões.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-29T10:40:26Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/qual-e-a-maior-operadora-de-telefonia-no-seu-estado",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-29T10:40:26Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.4,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2024/05/capa-claro-tim-vivo_tb-3-1060x596.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "748e573e0971894b",
+      "headline": "Moçambique, presidente dos bispos: a perseguição contra os cristãos está aumentando",
+      "subtitle": "No norte do país, a violência jihadista se espalha, continuando a provocar o deslocamento de populações e a fragilizar as comunidades cristãs.",
+      "body": "Após o ataque a Nipepe, dom Inácio Saúre, arcebispo de Nampula, denuncia as \"perseguições agora evidentes contra os cristãos\". Junto com a Caritas, ele se mobiliza, nesta terça-feira, 29 de dezembro, para prestar ajuda a cerca de mil pessoas deslocadas acolhidas em sua diocese, que não possuem nada.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-29T12:34:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/mocambique-arcebispo-nampula-denuncia-perseguicoes-cristaos.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-29T12:34:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.4,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2024/02/28/08/1709104663917.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "534817e757d5a06a",
+      "headline": "ANP renova autorização especial para venda de gás do Rota 1",
+      "subtitle": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) renovou, em caráter especial, a comercialização do gás natural escoado pelo gasoduto Rota 1.",
+      "body": "A infraestrutura liga a Plataforma de Mexilhão, na Bacia de Santos, à Unidade de Processamento de Gás Natural de Caraguatatuba, localizada em São Paulo.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-29T14:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/destaques-do-diario/anp-renova-autorizacao-especial-para-venda-de-gas-do-rota-1",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-29T14:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/02/Barbosa_Lima_Sobrinho_002-1.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "dce98a025fdc92d3",
+      "headline": "Galaxy S27 Ultra pode perder câmera com zoom óptico de 3x",
+      "subtitle": "Samsung deve recorrer ao sensor principal de 200 MP para compensar a falta da teleobjetiva.",
+      "body": "A Samsung pode lançar o Galaxy S27 Ultra sem a câmera com zoom óptico de 3x, presente na linha desde o S21 Ultra, de 2021. A opção de aproximação deve continuar disponível, mas a mudança poderia comprometer a qualidade das fotos. As informações foram publicadas nessa segunda-feira (28/12) pelo perfil especializado em vazamentos Ice Universe, no X. Ele afirma que as imagens com zoom de 3x teriam ficado piores que as capturadas pela teleobjetiva do S26 Ultra.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-29T17:03:17Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/galaxy-s27-ultra-pode-perder-camera-com-zoom-optico-de-3x",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-29T17:03:17Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.9,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/02/s26-ultra-cameras-1060x597.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "32563c7f03c70e9c",
+      "headline": "Motorola provoca Apple em teaser de novo celular dobrável",
+      "subtitle": "Moto Razr Flex 27 é quase 8 mm mais estreito que iPhone Duo.",
+      "body": "Já homologado pela Anatel, aparelho será lançado em janeiro. A Motorola escolheu uma maçã gigante para alfinetar a Apple na divulgação de seu futuro celular dobrável, o suposto Moto Razr Flex 27. Em um teaser publicado no X, a divisão japonesa da fabricante mostra uma maçã que mal cabe na mão ao lado do novo dobrável. “Não é grande?”, diz o material, em tradução livre do japonês.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-29T14:53:44Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/motorola-provoca-apple-em-teaser-de-novo-celular-dobravel",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-29T14:53:44Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.9,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/12/moto-razr-flex-apple-1060x596.webp",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a35e3d60e17f9eb1",
+      "headline": "Avanço histórico: há 40 anos, telescópios na Suécia e nos EUA provaram que as placas tectónicas da Terra estão em movimento",
+      "subtitle": "O telescópio de 20 metros do Observatório Espacial Onsala, na Suécia, desempenhou um papel fundamental na prova de que as placas tectônicas da Terra estão em movimento.",
+      "body": "Há quarenta anos, uma equipe de investigação norte-americana e sueca, composta por membros da Chalmers University of Technology e do MIT, conseguiu pela primeira vez medir o movimento das placas tectónicas da Terra: um deslocamento de apenas 1,7 centímetros por ano. Desde então, as medições de precisão dos radiotelescópios tornaram-se críticas para a cronometragem global, navegação e monitoramento climático.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-29T18:40:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-29T18:40:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.4,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/historic-breakthrough.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e303deccc4217a99",
+      "headline": "O chefe de IA da Meta chamou os humanos de “estúpidos” e previu uma sociedade pós-IA onde os humanos não trabalham",
+      "subtitle": "",
+      "body": "Alexandr Wang, chefe de IA da Meta, de 29 anos, disse a uma sala de fundadores de startups em um evento privado este ano que a IA que sua empresa e outras estão desenvolvendo \"obviamente\" ultrapassaria suas capacidades em algum momento, relata o The New York Times. Em uma gravação obtida pelo jornal, ele disse: \"Somos tão retardados. Os humanos são tão estúpidos. A IA definitivamente será melhor na construção de negócios do que os humanos\".",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-29T22:44:41Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-29T22:44:41Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.2,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "07bc388986e25462",
+      "headline": "Como montar uma carteira arrojada em 2027: até 35% em ações e um pé no exterior",
+      "subtitle": "Com a Bolsa descontada e o CDI pagando juro real perto de 8%, especialistas sugerem de 10% a 35% em ações e cobram seletividade de cada aposta.",
+      "body": "Com a Bolsa em promoção e a segurança da renda fixa remunerando bem os brasileiros, o investidor arrojado chega em 2027 com alguns dilemas para resolver ao montar seu portfólio de investimentos. “Juro alto não é motivo para sair da Bolsa, mas é motivo para ser muito mais seletivo” diz Fernando Benavenuto, sócio da Anvex Capital. Gabriel Magno, head de alocação de investimentos e sócio da AW Capital, resume a exigência numa regra: cada ativo da carteira precisa bater os 13,75% da Selic.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-30T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/como-montar-uma-carteira-arrojada-em-2027-ate-35-em-acoes-e-um-pe-no-exterior",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/10/raf0993_1-1-1.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9d62c944017c0f4e",
+      "headline": "Crédito para empresas deve crescer menos que o previsto em 2027 e seguir caro",
+      "subtitle": "Banco Central ainda vê alta no volume de empréstimos, mas cortou a projeção de 7,7% para 5,7%.",
+      "body": "As empresas brasileiras devem encontrar um mercado de crédito ainda mais restritivo em 2027. Com economia mais fraca, juros elevados e risco de aumento da inadimplência, a expectativa é que os bancos mantenham o rigor na concessão de empréstimos, especialmente para negócios com menos garantias, segundo economistas ouvidos pelo InfoMoney. O cenário levou o Banco Central a reduzir de 7,7% para 5,7% sua projeção de crescimento do crédito a pessoas jurídicas em 2027.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-30T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/credito-para-empresas-deve-crescer-menos-em-2027-e-permanecer-caro",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2021/03/pexels-ksenia-chernaya-loja-roupas.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "07d8c8bdf01dfad6",
+      "headline": "A artrite do ombro é frequentemente encontrada em radiografias, mesmo em adultos sem dor",
+      "subtitle": "",
+      "body": "Um estudo de base populacional descobriu que a osteoartrite glenoumeral radiográfica, ou artrite do ombro encontrada nas radiografias, é comum entre adultos de meia-idade e mais velhos, mas a maioria dos adultos com a doença não sente dor no ombro. Os pesquisadores descobriram que 85% dos ombros com evidência radiográfica de osteoartrite não apresentavam sintomas atuais, sugerindo que as alterações relacionadas à idade observadas nos exames de imagem podem não ser necessariamente a causa da dor no ombro.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-29T13:20:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-shoulder-arthritis-rays-adults-pain.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-29T13:20:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/shoulder-x-ray-1.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9df45de0673188a7",
+      "headline": "Laboratórios da China adotam “No Claude” e se posicionam contra Anthropic",
+      "subtitle": "Desenvolvedores de IA no país optam por limitar acesso de modelos proprietários à tecnologia da empresa estadunidense.",
+      "body": "Laboratórios chineses vão passar a restringir o acesso das suas IAs às tecnologias da Anthropic. A medida foi adotada por times de pesquisa da Ant Group, fintech afiliada ao grupo Alibaba. A decisão envolve o uso da licença MITNC-1.0, limitando o acesso da empresa estadunidense aos dados trabalhados pelo modelo-base da gigante chinesa. Ao todo, 4,1 mil desenvolvedores já adotaram as restrições da licença “MIT + No Claude”, disponível em código aberto no GitHub.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-29T23:07:46Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/laboratorios-da-china-adotam-no-claude-e-se-posicionam-contra-anthropic",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-29T23:07:46Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.0,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/07/capas_anthropic-claude-3-1060x596.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f1b696f5125479da",
+      "headline": "Evangelho de 30 de dezembro",
+      "subtitle": "Dom Mário Spaki, bispo de Paranavaí, comenta o Evangelho de Lucas 2,36-40.",
+      "body": "O Evangelho nos fala da profetisa Ana. Ela era de idade avançada, viúva e com 84 anos não saía do templo de Jerusalém. Ela chegou no momento em que o Menino Jesus foi trazido ao templo por Maria e José. Ana louvava a Deus e falava a todos do Menino. Surpreende que Ana com aquela idade apenas viu Jesus saiu anunciando e falava a todos do Menino! Ana nos ensina que quando alguém encontra Deus, sua vida é transformada e não pode mais ficar parado: sai anunciando! Que isto aconteça conosco também.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-30T07:57:49Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-30-dezembro-2026-dom-mario-spaki.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-30T07:57:49Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/12/06/wwww.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "923e1f68318ac25d",
+      "headline": "Leão XIV em 2026, o Papa em missão pelo mundo, entre fragilidade e beleza",
+      "subtitle": "",
+      "body": "Do fechamento da Porta Santa do Jubileu à bênção Urbi et Orbi no Natal: doze meses cheios de compromissos e viagens, que viram Leão XIV percorrer as fronteiras da Igreja com sua mensagem de paz, unidade e acolhimento, levando a resposta de amor do Evangelho à humanidade ferida de nosso tempo.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-29T13:32:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/2026-leao-papa-missao-mundo-video.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-29T13:32:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/07/04/2026-07-04-visita-pastorale-a-lampedusa---sosta-alla-porta-deuro/1783151461807.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "555e1608418388bc",
+      "headline": "Axia prevê investir até R$ 15 bilhões em 2027",
+      "subtitle": "",
+      "body": "A Axia Energia, antiga Eletrobras, elevou em R$ 1 bilhão sua projeção de investimentos para 2027, que passou de um intervalo entre R$ 12 bilhões e R$ 14 bilhões para R$ 13 bilhões a R$ 15 bilhões, segundo fato relevante divulgado nesta segunda-feira, 28 de dezembro.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-29T19:24:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/economia-e-politica/empresas/axia-preve-investir-ate-r-15-bilhoes-em-2027",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-29T19:24:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.9,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Cedulas-de-dinheiro-Real4-Foto-Marcos-Santos-USP-Imagens-CC-44.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "1996927ce27a22fe",
+      "headline": "Lesoto, a irmã Julia e as abelhas que semeiam esperança",
+      "subtitle": "",
+      "body": "Através da empresa JMM Beekeeping, a irmã Julia ‘Masina Mafike, da Congregação das Servas de Cristo Sacerdote, oferece oportunidades de trabalho a mulheres e jovens, promovendo a salvaguarda do meio ambiente. Criada para apoiar as suas irmãs de hábito, a iniciativa cresceu até envolver comunidades, instituições e agricultores no Lesoto e além das fronteiras do país.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-29T13:06:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/projeto-sister-lesoto-irma-julia-abelhas-semeiam-esperanca.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-29T13:06:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/lesotho-s-ur-julia-masina-mafike-apiculture.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "6a5febf5e8c4af3f",
+      "headline": "Morre o cardeal Julián Herranz. O pesar do Papa Leão",
+      "subtitle": "Presidente emérito do Pontifício Conselho para os Textos Legislativos, foi criado cardeal por São João Paulo II no Consistório de 21 de outubro de 2003.",
+      "body": "O funeral será amanhã, quarta-feira, 30 de dezembro, às 16h, presidido pelo Papa Leão XIV no Altar da Cátedra da Basílica de São Pedro.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-29T11:10:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/morte-cardeal-julian-herranz-exequias.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-29T11:10:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/10/26/00045_21032004.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9d23f26558405212",
+      "headline": "Max, um filhote de Chow Chow acolhido na família pontifícia",
+      "subtitle": "Presente de um doador anônimo destinado ao Papa Leão XIV, Max, um Chow Chow de seis meses, foi confiado aos cuidados de toda a família pontifícia.",
+      "body": "O Vatican News esclarece as circunstâncias de sua chegada e publica fotografias autênticas do filhote. As fotografias de um cachorro a bordo de um automóvel papal despertaram grande interesse nos últimos dias, acompanhadas pela divulgação de diversas informações imprecisas sobre a chegada do animal doméstico ao Vaticano e as circunstâncias de sua presença.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-29T09:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/max-um-filhote-de-chow-chow-acolhido-na-familia-pontificia.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-29T09:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/asset-jpgil-cucciolo-di-chow-chow-di-sei-mesi-affidato-alle-cure-della-famiglia-pontificia.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ed70716b5fe29495",
+      "headline": "O aquecimento climático remodela a composição do carbono orgânico do solo, segundo estudo global",
+      "subtitle": "",
+      "body": "O aquecimento climático pode alterar a composição do carbono orgânico do solo (COS), mesmo quando as alterações nos stocks totais de COS permanecem relativamente pequenas, de acordo com uma síntese global de experiências de aquecimento no terreno. O estudo foi publicado na PNAS.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-29T21:40:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-29T21:40:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.5,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2023/soil-3.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "49c8c327e205edd4",
+      "headline": "Os filmes dos quais não poderíamos parar de falar em 2026",
+      "subtitle": "2026 realmente trouxe um novo significado para “vamos todos ao cinema”.",
+      "body": "Claro, houve (como sempre) sucessos de quatro quadrantes impulsionados por IP com algo para todos - o feito que Hollywood vem tentando alcançar desde aparentemente a era do cinema mudo - mas, o mais interessante, as pessoas pareciam aparecer em massa para coisas menos esperadas, muitas vezes mais desafiadoras. You Can See Everything, um metadocumentário de duas horas e meia, arrecadou US$ 100 milhões de bilheteria.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-29T12:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-29T12:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.4,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b79893c70591d06f",
+      "headline": "O 100HE de Wooting é seu próximo teclado de tamanho normal, chegando em 2027",
+      "subtitle": "Wooting está retornando aos teclados de tamanho normal com o 100HE, o sucessor do Wooting Two HE lançado há quase seis anos.",
+      "body": "O lançamento do 100HE está previsto para o terceiro trimestre de 2027, mas Wooting ainda não anunciou quanto custará. Seu vídeo teaser inclui um vislumbre do design, que parece uma leve atualização do Wooting Two HE, com um novo chassi e teclas de mídia planas acima do teclado numérico. Quando Wooting lançou seu último teclado de tamanho normal, os interruptores de efeito Hall ainda eram um nicho, mas seus teclados menores, como o 60HE, os popularizaram nos anos seguintes.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-29T16:04:50Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-29T16:04:50Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "58957135cf19cb6f",
+      "headline": "O Aeon Pro é um controlador de elite para o jogador que tem todo o resto",
+      "subtitle": "A SteelSeries passou os últimos anos focada em áudio para jogos de última geração, então o Aeon Pro foi uma surpresa quando foi anunciado em setembro.",
+      "body": "O controlador acerta os fundamentos, especialmente para uma empresa que não lança um há algum tempo. Os botões, joysticks e gatilhos são excelentes e há recursos que você não encontrará na maioria dos outros controladores de Xbox/PC, incluindo baterias trocáveis e um display OLED integrado.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-29T14:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-29T14:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "bca6ae0c3607dac1",
+      "headline": "O ano pelas capas de Pesquisa FAPESP",
+      "subtitle": "Super El Niño, cannabis medicinal, fagoterapia e IA na matemática estão entre os temas que estamparam a revista.",
+      "body": "As capas da Revista Pesquisa FAPESP em 2026 contam a história de um ano em que a ciência esteve no centro de debates importantes para o país. Os temas variam de startups brasileiras em busca de mercados no exterior à crise da matemática diante da inteligência artificial. Nesta retrospectiva, relembre cada uma das capas.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-29T11:53:29Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/o-ano-pelas-capas-de-pesquisa-fapesp-3",
+          "domain": "revistapesquisa.fapesp.br",
+          "quality": "B",
+          "published_at": "2026-12-29T11:53:29Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://revistapesquisa.fapesp.br/wp-content/thumbs/a4649d723b9fdadf8611b244aabd434dddec0bc8_1200-630.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "7f11aa879ff6f392",
+      "headline": "Entenda como Scarpa foi de principal reforço a fora dos planos no Atlético-MG",
+      "subtitle": "Gustavo Scarpa passou por três anos agitados no Atlético-MG, indo de números positivos em campo até fechar a temporada com a menor minutagem em sua passagem pelo clube.",
+      "body": "Com o contrato até dezembro de 2027, o meia não consta nos planos do Galo e sequer se apresentou com o grupo principal. O ge explica como o jogador foi de principal contratação a peça negociável. Antes de começar 2024, o Atlético planejou uma janela de contratações pontuais. Sem tantos movimentos, mas com um importante: Scarpa. O meia foi a grande contratação do clube para o início daquela temporada. O clube pagou cerca de cinco milhões de euros (R$ 27 milhões, valores da época).",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-30T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/30/entenda-como-scarpa-foi-de-principal-reforco-a-fora-dos-planos-no-atletico-mg.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-30T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://s2-ge.glbimg.com/OG5_J9N-DUvgKx9lGZk5OWWqlW4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/B/9wHCa6Rl6jknNA6wcg7g/55091295371-c3a5781737-o.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "20468bb444819a6e",
+      "headline": "Wenderson é eleito o melhor do Náutico em 2026; Hélio e Guilherme lideram decepções",
+      "subtitle": "O volante Wenderson foi eleito pelos torcedores do Náutico como o melhor jogador do clube em 2026.",
+      "body": "Em enquete realizada pelo ge, o atleta recebeu 43,51% dos votos, superando outros quatro concorrentes. Já na votação sobre a maior decepção da temporada, a dupla de treinadores Hélio e Guilherme dos Anjos liderou com ampla vantagem, com 58,73% da preferência dos participantes.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-30T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/30/wenderson-e-eleito-o-melhor-do-nautico-em-2026-helio-e-guilherme-lideram-decepcoes.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-30T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://s2-ge.glbimg.com/Hr4_XHLbnM0xsjI8N0pV41kX4F0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/O/Zl3xorTTAY2jx0ULpSpQ/agif2605101705076.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "6064e249c9e56c34",
+      "headline": "Eurico é eleito o melhor jogador do Santa Cruz em 2026; Régis lidera decepções",
+      "subtitle": "O zagueiro Eurico foi eleito pelos torcedores do Santa Cruz como o melhor jogador do clube em 2026.",
+      "body": "Em enquete realizada pelo ge, o atleta recebeu 34,98% dos votos, superando Pedro Favela, segundo colocado com 30,63%. Já na votação sobre a maior decepção da temporada, Régis liderou com 46,21% da preferência dos participantes.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-30T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/30/eurico-e-eleito-o-melhor-jogador-do-santa-cruz-em-2026-regis-lidera-decepcoes.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-30T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://s2-ge.glbimg.com/KppkwET_EznoCFh-IrySQ2pdcho=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/d/FgKsp3SY63Tw1u2rx4gg/agif26022315032717.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "501c9f6ae9229c54",
+      "headline": "Veja como Mandaca se prepara para reforçar o Grêmio enquanto ainda não é anunciado",
+      "subtitle": "Reforço do Grêmio para a próxima temporada, Mandaca está de férias há mais de um mês, mas segue impedido de se apresentar ao novo clube, pelo vínculo com o Juventude até esta quinta-feira.",
+      "body": "Por isso, o volante faz pré-temporada individual em João Pessoa, sua cidade natal. O atleta já segue cronograma de treinos sugerido pelo Tricolor e conta com assessoria para aprimorar a condição física. O responsável por acompanhar o volante é o preparador físico Dayvid Assis. Amigo de longa data, trabalha com Mandaca desde o CSP (Centro Sportivo Paraibano), clube onde o jogador iniciou a carreira.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-30T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/30/veja-como-mandaca-se-prepara-para-reforcar-o-gremio-enquanto-ainda-nao-e-anunciado.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-30T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/LhxoJ01Epj-xsVzoFl4BswC_tQI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/L/jOdLxURiiqRwpcdgIY0Q/whatsapp-image-2026-12-29-at-gg-1-.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "30d659ae173ff165",
+      "headline": "Papa e Plata vão trabalhar pela primeira vez juntos no Flamengo após \"desencontros\" na carreira",
+      "subtitle": "Novo técnico do Flamengo para 2027, Joaquín Papa por enquanto só falou com os jogadores do elenco por telefone.",
+      "body": "Mas a partir de semana que vem ele vai ter a chance de trabalhar com Gonzalo Plata pela primeira vez após algumas coincidências (ou \"desencontros\") na carreira. O Independiente del Valle, clube onde o técnico uruguaio mais fez sucesso até o momento na profissão, por exemplo, foi justamente onde o atacante equatoriano foi revelado. Só que Plata jogou pela última vez no time de Quito em 2018, oito anos antes de Papa conquistar a tríplice coroa no Equador em 2026.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-30T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/30/papa-e-plata-vao-trabalhar-pela-primeira-vez-juntos-no-flamengo-apos-desencontros-na-carreira.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-30T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/il9l96oMWX0tRrrvMMpeX6qV-Zo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/v/SBiROPTMi5lhJ2OZjUNw/whatsapp-image-2026-12-30-at-01.13.45.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4097b427517b61c7",
+      "headline": "Retrospectiva 2026: Suzano Vôlei passa por reformulação e bate na trave no Paulista mais uma vez",
+      "subtitle": "Mudança foi a palavra que ditou o planejamento do Suzano Vôlei para a temporada 2026/27.",
+      "body": "Vice-campeão estadual e eliminado nas quartas da última Superliga Masculina, o time passou por uma ampla reformulação no elenco, a maior desde a retomada do projeto, em 2021, e do acesso à elite nacional, em 2022. Nos últimos anos, Suzano se consolidou pela manutenção da base do elenco. Neste ciclo, porém, o cenário foi diferente. Nove jogadores deixaram o grupo, entre eles o central Mateus Pedroso e o ponteiro Gabriel Pessoa.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-30T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/volei/noticia/2026/12/30/retrospectiva-2026-suzano-volei-passa-por-reformulacao-e-bate-na-trave-no-paulista-mais-uma-vez.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-30T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/IMb3j7O2EsVyqUhsq43IrtSCqN4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/u/5HdLeMSuGqiqPVyBSAMg/55597674719-351206ea84-k.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4cb2e85bc616c899",
+      "headline": "Estudo identifica nova estratégia para superar a resistência ao tratamento no câncer de mama",
+      "subtitle": "",
+      "body": "Pesquisadores do MD Anderson Cancer Center da Universidade do Texas descobriram como alguns cânceres de mama positivos para receptores hormonais (HR) continuam crescendo depois de se tornarem resistentes ao tratamento padrão, e descobriram duas assinaturas genéticas que podem ajudar a identificar os pacientes com maior probabilidade de se beneficiarem de uma nova estratégia de tratamento que se mostrou promissora em modelos pré-clínicos.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-29T13:40:06Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-strategy-treatment-resistance-breast-cancer.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-29T13:40:06Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.4,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/study-identifies-new-s-1.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f6de561149b07e8b",
+      "headline": "Estudo pré-clínico explora um alvo de medicamento para fibrilação atrial relacionada à obesidade",
+      "subtitle": "",
+      "body": "A obesidade é um fator de risco conhecido para fibrilação atrial (AFib), um tipo comum de arritmia cardíaca que pode causar acidente vascular cerebral ou insuficiência cardíaca se não for tratada. No entanto, não existem medicamentos que visem as vias pelas quais a obesidade impacta o risco de AFib.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-29T12:40:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-preclinical-explores-drug-obesity-atrial.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-29T12:40:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.4,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/atrial-fibrillation.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a2a0a9aca36c9714",
+      "headline": "Os pesquisadores descobrem um novo mecanismo que poderia reduzir a gravidade das infecções por Burkholderia",
+      "subtitle": "",
+      "body": "As bactérias do gênero Burkholderia são resistentes a muitos antibióticos, tornando as infecções que causam difíceis de tratar e erradicar, especialmente em pessoas com sistema imunitário enfraquecido, fibrose cística ou outras doenças pulmonares crónicas. Um novo estudo publicado na ACS Infectious Diseases oferece esperança renovada, apontando para uma forma potencial de tratar estas infecções, por vezes graves, sem antibióticos.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-29T14:00:10Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-mechanism-severity-burkholderia-infections.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-29T14:00:10Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/researchers-discover-a-21.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ccd5e271960b9c71",
+      "headline": "Anvisa manda recolher suplementos da marca Amazon Struthio",
+      "subtitle": "",
+      "body": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou nesta terça-feira (29) o recolhimento de todos os lotes de alimentos, incluindo suplementos alimentares, fabricados pela empresa Indústria & Comércio Amazon Struthio Ltda. (CNPJ 11.627.512/0001-07). Além do recolhimento, a agência determinou a suspensão da fabricação, da comercialização, da distribuição e do uso dos produtos atingidos pela medida.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-29T14:38:48Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/29/anvisa-suplementos-amazon-struthio.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T14:38:48Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://s2-g1.glbimg.com/D7k8tla7xTX5SRr2BUembrjMMIg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/7/4o0U5OQMqc67vG4XeUbw/imagem-cortada.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "1f7e41920c3c409a",
+      "headline": "Pianista e maestro João Carlos Martins arquiteta álbum com Gabriel Sater",
+      "subtitle": "O pianista e maestro João Carlos Martins reforça a conexão com o cantor e violeiro Gabriel Sater com álbum previsto para ser gravado e lançado em 2027.",
+      "body": "O álbum se chama “Horizonte” e amplia parceria artística iniciada há cinco anos quando, em 2022, o cantor e o pianista lançaram single com gravação inédita da canção “Amor de índio” (Beto Guedes e Ronaldo Bastos, 1978), produzida para a trilha sonora do remake da novela “Pantanal” (2022), na qual Sater trabalhou como ator, dando voz e vida ao peão Trindade.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-29T14:09:54Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/29/pianista-e-maestro-joao-carlos-martins-arquiteta-album-com-gabriel-sater.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T14:09:54Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://s2-g1.glbimg.com/gRfMtcrkV1D2Lwjr9WA0YbZDP7c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/7/02tCD4TAuRW0BnmUJpCA/joaocarlosgabriel.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a614c6bcb88ef034",
+      "headline": "Onda de calor deve se prolongar até 7 de janeiro; veja áreas afetadas em MAPA",
+      "subtitle": "",
+      "body": "A onda de calor que atinge boa parte do Brasil desde a semana do Natal deve persistir até pelo menos 7 de janeiro, segundo uma atualização da previsão divulgada pela Climatempo nesta terça-feira (29). Inicialmente, a expectativa era de que o fenômeno terminasse no primeiro dia de 2027. Se a nova previsão se confirmar, a onda de calor terá duração de pelo menos 16 dias. Segundo a Climatempo, não se trata de uma nova onda de calor, mas do prolongamento do fenômeno que teve início no último dia 23.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-29T15:05:49Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/29/onda-de-calor-janeiro-areas-afetadas.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T15:05:49Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://s2-g1.glbimg.com/6I3sf6aDsoylrQkBSxxOGLohopg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/w/zvaOa3RH6iCXzDV0b3Hg/13e600e1-18f7-4d7c-b9f9-a41633b331ad.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e4e4634a21504166",
+      "headline": "iFood, Uber, 99 e mais: como impedir que gastos invisíveis corroam o salário em 2027",
+      "subtitle": "Simulação mostra como \"gastos invisíveis\" podem chegar a R$ 15 mil facilmente em um ano; planejadores elaboram passo a passo para não repetir os erros de 2026 em 2027.",
+      "body": "Pequenas despesas do dia a dia, como pedidos de delivery, corridas por aplicativo, cafés e assinaturas digitais, podem consumir uma parcela significativa do orçamento sem que o consumidor perceba. Uma simulação realizada a pedido do InfoMoney mostra que a soma desses gastos pode chegar perto de R$ 15 mil ao ano, mesmo quando os valores individuais parecem pouco expressivos.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-30T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/ifood-uber-99-e-mais-como-impedir-que-gastos-invisiveis-corroam-o-salario-em-2027",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/charlesdeluvio-jt4yQ3yp9Z4-unsplash.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8098932d0896c805",
+      "headline": "J&F amplia fatia em distribuidora e aguarda aval da Aneel",
+      "subtitle": "A J&F, companhia dos irmãos Batista, ampliará sua participação indireta na Âmbar Energia Amazonas, distribuidora de energia elétrica do estado, de 64,09% para 94,09% do capital social.",
+      "body": "A operação será realizada por meio da controlada indireta Futura Venture Capital Participações, que assinou contrato para adquirir uma fatia adicional de 30% da empresa.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-29T18:26:39Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/distribuicao/jf-amplia-fatia-em-distribuidora-e-aguarda-aval-da-aneel",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-29T18:26:39Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.9,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/04/Joesley-e-Wesley-Batista-.-Credito-JF-Divulgacao.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a5db9c0f7d71e592",
+      "headline": "2W alerta para risco de falência e busca aporte de acionistas",
+      "subtitle": "",
+      "body": "A 2W Ecobank, em recuperação judicial desde abril de 2025, informou nesta terça-feira, 29 de dezembro, que não conseguirá cumprir integralmente suas obrigações financeiras, incluindo os pagamentos previstos no plano de recuperação judicial e os parcelamentos tributários, sem novos aportes de capital ou a venda emergencial de ativos.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-29T20:26:30Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/economia-e-politica/empresas/2w-alerta-para-risco-de-falencia-e-busca-aporte-de-acionistas",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-29T20:26:30Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/2w-energia-1.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "95a66d3d2eb6ae8d",
+      "headline": "O que muda na disputa por acesso à transmissão em 2027",
+      "subtitle": "",
+      "body": "Os empreendimentos que perderem a disputa por capacidade de conexão à rede de transmissão poderão ter uma segunda oportunidade de contratação caso algum dos vencedores não pague o prêmio ofertado no processo competitivo. A possibilidade é uma das mudanças nas regras da primeira temporada de acesso de 2027 em relação à edição de 2026.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-29T16:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/transmissao/o-que-muda-na-disputa-por-acesso-a-transmissao-em-2027",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-29T16:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Linha-de-transmissao_Foto-de-pisauikan-na-Unsplash.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b906de11d075e77d",
+      "headline": "Sal debaixo da língua não reverte queda de pressão; saiba reconhecer os sinais no calor e o que fazer",
+      "subtitle": "A cena é conhecida: alguém empalidece no calor, diz que a vista escureceu, e logo aparece quem corra até a cozinha atrás de uma pitada de sal.",
+      "body": "O gesto atravessa gerações, mas não resolve o mal-estar. Quando a pressão cai, o corpo precisa que o sangue volte a chegar ao cérebro em segundos, e o sal demora muito mais do que isso para começar a agir. O que ajuda de imediato é deitar a pessoa, proteger a cabeça dela e elevar as pernas, posição que facilita o retorno do sangue. A água vem depois, quando ela já estiver sentada e bem desperta.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-30T06:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/30/sal-debaixo-da-lingua-nao-reverte-queda-de-pressao-saiba-reconhecer-os-sinais-no-calor-e-o-que-fazer.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-30T06:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/XW8iFgvS0kuPpNGBtKQ_jM54snA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/o/CIweiMRtWxBrnmULqLAg/adobestock-325260311.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ac8adf2fc8dfc8bd",
+      "headline": "Choque térmico no mar: o que pode ter causado o mal súbito que matou dois banhistas em Búzios",
+      "subtitle": "Dois homens morreram no domingo (27) após passar mal ao entrar no mar da Praia da Marina, em Armação dos Búzios, na Região dos Lagos do Rio.",
+      "body": "Ediberto Bastos Tinoco, de 63 anos, e Paulo Cesar Vieira do Nascimento, de 49, foram retirados da água, mas morreram ainda no local. Os bombeiros foram acionados para os dois casos em um intervalo de 22 minutos, em pontos separados por cerca de um quilômetro. As ocorrências foram tratadas inicialmente como afogamento. Na segunda-feira (28), porém, o Instituto Médico Legal de Cabo Frio informou que houve choque térmico e mal súbito em ambas.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-29T22:55:17Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/29/mortes-em-buzios-entenda-como-o-choque-termico-pode-desencadear-um-mal-subito-no-mar.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T22:55:17Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/QvV-RXSG4xo4uCVTwDnEUbvR4Y4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/V/91M5whRnCMF9eTWjhrpA/colagem-1798491081403.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "1c337dcac52a746d",
+      "headline": "Ludmilla, Luísa Sonza e Melody estão no time que grava o álbum audiovisual 'Resenha das amigas 1.0' em janeiro",
+      "subtitle": "",
+      "body": "Projeto audiovisual criado por Giovane Henrique Freire de Lira (conhecido como DG) e Guilherme da Silva (o Batidão Stronda), sócios na produtora cearense Fortal Music, “Resenha dos amigos” ganha edição feminina em 2027. Nada menos do que 18 cantoras do funk, do sertanejo, do forró e de outros gêneros musicais estão confirmadas na gravação do álbum audiovisual “Resenha das amigas 1.0”.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-30T03:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/30/ludmilla-luisa-sonza-e-melody-estao-no-time-que-grava-o-album-audiovisual-resenha-das-amigas-10-em-janeiro.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-30T03:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/rrQbMVno2sHrN6ZJHqRY6Rd-Eh0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/E/A0eQCjSHAzfdF2T7FWNg/resenhaamigas.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "484b881f0c9faf00",
+      "headline": "LISTA: veja 10 carros de até R$ 150 mil com os maiores porta-malas",
+      "subtitle": "Com a chegada das férias, o espaço no porta-malas vira até motivo de briga: quem vai poder levar mais bagagem na viagem?",
+      "body": "Em alguns carros, cabe pouco mais que uma mochila. Em outros, dá até para deitar e dormir. O g1 reuniu os 10 carros de até R$ 150 mil com os maiores porta-malas. O ranking considera veículos de passeio elétricos, híbridos e movidos apenas a combustão. As picapes ficaram de fora porque a caçamba nem sempre protege a bagagem da chuva, mesmo com capota marítima. Na 10ª posição está o Nissan Versa.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-30T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Carros",
+          "url": "https://g1.globo.com/carros/noticia/2026/12/30/lista-veja-10-carros-de-ate-r-150-mil-com-os-maiores-porta-malas.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-30T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/ent78iJvw-J0UJKXki10ygl2zMs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/d/cuANpBSEKabh1qcc4H3A/photo-collage.png.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "280bd936cea01432",
+      "headline": "Ciclone deve provocar temporais no Sul nesta quarta; virada do ano terá calor intenso em boa parte do país",
+      "subtitle": "",
+      "body": "A passagem de uma frente fria associada à formação de um ciclone extratropical próximo à costa do Sul do Brasil deve intensificar as chuvas no Rio Grande do Sul nesta quarta-feira (30), penúltimo dia de 2026. Segundo a Climatempo, há risco de temporais acompanhados de raios, queda de granizo e rajadas de vento superiores a 90 km/h. Em pontos do oeste gaúcho, os acumulados de chuva podem ultrapassar os 120 milímetros em um único dia.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-29T19:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/29/ciclone-quarta-virada-do-ano-calor-intenso.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T19:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.4,
+      "image_url": "https://s2-g1.glbimg.com/13YTy4xv78NxTgvm2Tsp1kCmsNA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/A/0Kft1eQiKPzenja7jO9Q/6159420-8dd62c644fa71122.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8d34ca90d17b3e9e",
+      "headline": "Brasil tem potencial para ampliar indústria nuclear além de Angra 3",
+      "subtitle": "Conteúdo oferecido pela Abdan A busca por segurança energética e o aumento da demanda por eletricidade têm impulsionado a retomada dos investimentos em energia nuclear no mundo.",
+      "body": "Em entrevista ao NuclearCast, analista da BloombergNEF avalia o potencial de expansão da energia nuclear no Brasil e os desafios para tornar a fonte mais competitiva.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-29T19:50:19Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/videos/brasil-tem-potencial-para-ampliar-industria-nuclear-alem-de-angra-3",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-29T19:50:19Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://www.youtube.com/embed/z3G4xOrePBQ",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9165b35ff022820a",
+      "headline": "Ultragaz e CRI GEO Biogás negociam primeiros certificados de biometano",
+      "subtitle": "",
+      "body": "A Ultragaz e a CRI GEO Biogás realizaram, em 17 de dezembro, o que, segundo as empresas, foi a primeira transação comercial de Certificados de Garantia de Origem de Biometano (CGOBs) do Brasil.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-29T19:16:24Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/oleo-e-gas/biometano/ultragaz-e-cri-geo-biogas-negociam-primeiros-certificados-de-biometano",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-29T19:16:24Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/biocombustivel-biogas-biometano-producao-santa-helena-parana-cibiogas-new-holland-cortesia-17.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "90bb363b603553ef",
+      "headline": "Geradores offshore poderiam transformar as ondas do mar em eletricidade, ao mesmo tempo que ajudariam as praias a reter a areia",
+      "subtitle": "As ondas do oceano remodelam constantemente a costa da Austrália.",
+      "body": "Eles varrem a areia ao longo da costa, erodindo algumas praias enquanto constroem outras. Mas à medida que o nível do mar sobe lentamente, a erosão está ganhando terreno em muitas das praias do mundo. Até 2100, o mundo poderá perder metade das suas praias arenosas devido à erosão costeira e à subida do nível do mar.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-29T14:40:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-offshore-generators-ocean-electricity-beaches.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-29T14:40:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 71.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/an-underwater-view-of.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "headlines": [
+    {
+      "id": "9e3bbf5f008363be",
+      "headline": "Análise do programa de prêmios da NASA, contrato de serviços de suporte",
+      "subtitle": "A NASA selecionou a X3M Systems, LLC para a concessão do contrato de serviços de suporte VI de Análise e Controle de Programa (PAAC).",
+      "body": "O contrato básico de entrega indefinida/quantidade indefinida com ordens de tarefa de custo mais taxa fixa tem um valor de pedido mínimo de US$ 1 milhão e um valor de pedido máximo de US$ 495 milhões. O período de pedidos de cinco anos do contrato está previsto para começar em 1º de abril de 2027, após um período de implementação progressiva de 45 dias.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-29T21:05:59Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-29T21:05:59Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 82.0,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "aa28667f0c754dce",
+      "headline": "Por que Bill Gates destinou US$ 10,2 bilhões a uma entidade fora da Fundação Gates",
+      "subtitle": "",
+      "body": "Criada em 2024, organização tem mais liberdade para fazer lobby nos Estados Unidos, mas doou só US$ 5 milhões em 2025; equipe do bilionário diz que promessa de doar quase tudo até 2045 está mantida. Quando Bill Gates estabeleceu, em maio de 2025, o prazo de 20 anos para doar quase toda a sua fortuna, também indicou para onde o dinheiro iria: à Fundação Gates, organização filantrópica que criou em 2000 com sua então esposa, Melinda French Gates.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-30T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/global/bill-gates-cria-organizacao-de-us-102-bi-sem-funcionarios-e-livre-para-fazer-lobby",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/BILL-GATES-NEW-102-BILLION-NONPROFIT-HAS-NO-EMPLOYEES-TWO-UNPAID-DIRECTORS-AND-THE-FREEDOM-TO-LOBBY.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "df3bc8e64b9f7fe4",
+      "headline": "Janeiro deve ter temperaturas acima da média em boa parte do país; últimos dias de 2026 podem registrar novos recordes",
+      "subtitle": "",
+      "body": "O primeiro mês de 2027 deve ser mais quente que o normal em boa parte do Brasil, principalmente em áreas das regiões Norte e Nordeste, onde as temperaturas médias podem superar em mais de 2°C os valores esperados para janeiro. É o que indica uma previsão climática divulgada nesta segunda-feira (28) pelo Instituto Nacional de Meteorologia (Inmet).",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-29T11:44:25Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/29/janeiro-temperaturas-acima-da-media-ultimos-dias-de-2026-recordes.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-29T11:44:25Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.2,
+      "image_url": "https://s2-g1.glbimg.com/ks3lRyj5cc3GNviJShtqCm8CJeg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/x/1qeuo7QC2HrwN2F0WAGA/1000017567-0.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b72cebb810b6aa6b",
+      "headline": "Mentores adolescentes abrem a porta para pesquisas STEM",
+      "subtitle": "",
+      "body": "Tejaswini Adivi, aluna da sétima série, ficou em frente a uma sala lotada do Stata Center em outubro e apresentou um trabalho de pesquisa de sua coautoria sobre degeneração axonal na Conferência de Tecnologia de Pesquisa de Graduação do IEEE MIT.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-29T19:00:03Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+          "domain": "spectrum.ieee.org",
+          "quality": "A",
+          "published_at": "2026-12-29T19:00:03Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://spectrum.ieee.org/media-library/a-classroom-of-middle-school-students-working-on-origami-at-their-desks.jpg?id=69028399&width=980",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a5bdf8d830cf2733",
+      "headline": "Cena dramática e colorida em Orion A",
+      "subtitle": "Orion A, uma nuvem gigante de gás e poeira interestelar, é apresentada nesta imagem divulgada em 16 de dezembro de 2026.",
+      "body": "Nuvens como esta são locais ideais para a formação de estrelas. Os raios X do Observatório de Raios X Chandra e do XMM-Newton da ESA (Agência Espacial Europeia) (rosa e roxo) revelam estrelas jovens que enviam rajadas de raios X e ventos fortes para o complexo de nuvens. O Telescópio Espacial James Webb da NASA (vermelho, verde, ciano e azul) mostra a estrutura espetacular do gás que serve como matéria-prima para futuras gerações de estrelas.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-29T15:23:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-29T15:23:02Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "editorial_summary": "Análise do programa de prêmios da NASA, contrato de serviços de suporte (Ciência e pesquisa, score 82,0). A NASA selecionou a X3M Systems, LLC para a concessão do contrato de serviços de suporte VI de Análise e Controle de Programa (PAAC).",
+  "trends": [],
+  "discoveries": [
+    {
+      "title": "Análise do programa de prêmios da NASA, contrato de serviços de suporte",
+      "summary": "O contrato básico de entrega indefinida/quantidade indefinida com ordens de tarefa de custo mais taxa fixa tem um valor de pedido mínimo de US$ 1 milhão e um valor de pedido máximo de US$ 495 milhões.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract"
+    },
+    {
+      "title": "Mentores adolescentes abrem a porta para pesquisas STEM",
+      "summary": "Tejaswini Adivi, aluna da sétima série, ficou em frente a uma sala lotada do Stata Center em outubro e apresentou um trabalho de pesquisa de sua coautoria sobre degeneração axonal na Conferência de Tecnologia de Pesquisa de Graduação do…",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/teen-mentors-stem-research"
+    },
+    {
+      "title": "Cena dramática e colorida em Orion A",
+      "summary": "Nuvens como esta são locais ideais para a formação de estrelas. Os raios X do Observatório de Raios X Chandra e do XMM-Newton da ESA (Agência Espacial Europeia) (rosa e roxo) revelam estrelas jovens que enviam rajadas de raios X e ventos…",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a"
+    },
+    {
+      "title": "Foto astronômica do dia: Geminídeos acima do caminho para o ano novo",
+      "summary": "Como a Terra chove? A imagem composta de hoje captura a Chuva de Meteoros Geminídeos percorrendo o céu do sul da China durante 40 minutos em 15 de dezembro de 2026.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year"
+    },
+    {
+      "title": "Contagem regressiva para 2027: dois",
+      "summary": "Nota do editor: A história de hoje faz parte de uma contagem regressiva até 2027, que apresenta imagens de satélite e fotografias de astronautas de fenômenos naturais que têm a forma de números.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two"
+    }
+  ],
+  "market_quotes": [],
+  "source_audit": [
+    {
+      "source_name": "Nature",
+      "source_type": "rss",
+      "url_or_query": "https://www.nature.com/nature.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ScienceDaily",
+      "source_type": "rss",
+      "url_or_query": "https://www.sciencedaily.com/rss/all.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "source_type": "rss",
+      "url_or_query": "https://www.technologyreview.com/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Ars Technica",
+      "source_type": "rss",
+      "url_or_query": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "The Verge",
+      "source_type": "rss",
+      "url_or_query": "https://www.theverge.com/rss/index.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Wired",
+      "source_type": "rss",
+      "url_or_query": "https://www.wired.com/feed/rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "IEEE Spectrum",
+      "source_type": "rss",
+      "url_or_query": "https://spectrum.ieee.org/feeds/feed.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "TechCrunch",
+      "source_type": "rss",
+      "url_or_query": "https://techcrunch.com/feed/",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "NASA Breaking News",
+      "source_type": "rss",
+      "url_or_query": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Phys.org",
+      "source_type": "rss",
+      "url_or_query": "https://phys.org/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Pesquisa FAPESP",
+      "source_type": "rss",
+      "url_or_query": "https://revistapesquisa.fapesp.br/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Tecnoblog",
+      "source_type": "rss",
+      "url_or_query": "https://tecnoblog.net/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "InfoMoney",
+      "source_type": "rss",
+      "url_or_query": "https://www.infomoney.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Vatican News (Português)",
+      "source_type": "rss",
+      "url_or_query": "https://www.vaticannews.va/pt.rss.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ge (Esportes)",
+      "source_type": "rss",
+      "url_or_query": "https://ge.globo.com/rss/ge/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MegaWhat",
+      "source_type": "rss",
+      "url_or_query": "https://megawhat.uol.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Medical Xpress",
+      "source_type": "rss",
+      "url_or_query": "https://medicalxpress.com/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Saúde",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/saude/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Música",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/musica/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Cinema",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/cinema/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Agência Brasil Cultura",
+      "source_type": "rss",
+      "url_or_query": "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Carros",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/carros/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Meio Ambiente",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/meio-ambiente/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    }
+  ],
+  "html_path": "/home/runner/work/novo-nexo-journal/novo-nexo-journal/output/NOVO_NEXO_2026-12-30.html",
+  "pdf_path": null,
+  "edition_type": "real",
+  "ai_enabled": false,
+  "metadata": {}
+}
