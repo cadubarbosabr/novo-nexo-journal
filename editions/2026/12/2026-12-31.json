@@ -1,0 +1,1932 @@
+{
+  "id": "ed_20261231_084608",
+  "created_at": "2026-12-31T08:47:29.724294Z",
+  "period_start": "2026-12-30T08:46:08.469538Z",
+  "period_end": "2026-12-31T08:46:08.469538Z",
+  "timezone": "America/Sao_Paulo",
+  "stories": [
+    {
+      "id": "45cdf0a743a4abca",
+      "headline": "Luanda encerra ano pastoral com balanço positivo e perspectiva novos desafios para 2027",
+      "subtitle": "",
+      "body": "Sacerdotes da Arquidiocese de Luanda, em Angola, destacam o cumprimento das actividades pastorais, a dinamização da acção missionária e a necessidade de reforçar a presença da Igreja nas comunidades, num contexto de crescimento acelerado da população da capital angolana. No final de mais um ano pastoral, vários sacerdotes fazem um balanço das actividades de 2026, apontando também os desafios enfrentados e as perspectivas para o novo ano pastoral de 2027.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-31T08:12:41Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/africa/news/2026-12/evangelizacao-participacao-fieis-catequese-ano-pastoral-jovens.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-31T08:12:41Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 82.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/sacerdotes-de-luanda-3aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "92d66dbbead2022f",
+      "headline": "TB 26-11: Tecido para uso em ambiente com alto teor de oxigênio",
+      "subtitle": "Para obter mais informações, entre em contato com Kamili J. Shaw, Centro de Pesquisa Langley, kamili.j.shaw@nasa.gov.",
+      "body": "Os resultados dos testes de inflamabilidade são relatados para um tecido comercial pronto para uso (COTS) para uso em ambientes com alto teor de oxigênio previsto para futuras missões lunares e marcianas. Um tecido de sarja cinza da Techs Santanderina na Espanha composto por 93% de fibra Teijin Aramid Teijinconex® Dope Dyed do Japão, 5% Teijin Aramid Twaron® e 2% de fibra antiestática passou no teste de inflamabilidade de acordo com o Teste 1 NASA-STD-6001B em J blindado e testes de ignição de…",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-30T19:07:59Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-30T19:07:59Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.2,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "74067d62bfeeabab",
+      "headline": "Foto astronômica do dia: um ano de lançamentos",
+      "subtitle": "Esta noite haverá celebrações e fogos de artifício em muitas partes do mundo.",
+      "body": "Uma exibição profissional normalmente pode ter dezenas a centenas de fogos de artifício por minuto ou mais. Em contraste, a imagem em destaque de hoje apresenta uma exibição muito mais lenta. Como assim? Os rastros de fogo no céu mostrados aqui foram causados por lançamentos de foguetes em diferentes dias do ano, cada um observado durante cerca de cinco minutos a partir de um telhado em Orlando, Flórida, EUA. Foram 27 lançamentos capturados pelas câmeras durante 2026 e registrados nesta imagem.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-31T05:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-31T05:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b1a541d2ecb0322c",
+      "headline": "Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA",
+      "subtitle": "",
+      "body": "Antes da missão Artemis III enviar os astronautas da NASA Randy Bresnik, Andre Douglas, Frank Rubio e o astronauta da ESA (Agência Espacial Europeia) Luca Parmitano para testar uma série de objetivos de encontro e ancoragem na órbita baixa da Terra com versões de teste de sistemas comerciais de pouso humano, a equipe de lançamento do Centro Espacial Kennedy da NASA na Flórida e equipes de apoio em todo o país realizarão um teste de tanque não antes de quarta-feira, 6 de janeiro, do foguete SLS (Sistema de…",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-30T19:21:39Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-30T19:21:39Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "30412994f80a5ee5",
+      "headline": "Motiva assume trecho da BR-101 em SC com R$ 5 bi em investimentos",
+      "subtitle": "Aditivo incorpora 66,89 km do Eixão e do Morro dos Cavalos à concessão e prevê alta real média de 19,1% ao ano no pedágio até 2033.",
+      "body": "A Motiva (MOTV3) informou que sua controlada Motiva Costeira assinou nesta quarta-feira (30) aditivo com a União envolvendo o contrato de concessão de trecho da BR-101 em Santa Catarina, que prevê extensão da concessão e inclusão de novos investimentos de aproximadamente R$ 5 bilhões pela concessionária, além de mecanismo para aumento no preço do pedágio.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-30T21:47:23Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/motiva-assume-trecho-da-br-101-em-sc-com-r-5-bi-em-investimentos",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T21:47:23Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.0,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-30-184646.png?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "38c6ee16cb01f71c",
+      "headline": "Dois jovens jesuítas, uma mesma vocação: viver para a maior glória de Deus",
+      "subtitle": "",
+      "body": "Na Audiência Geral desta quarta-feira, Leão XIV recordou o terceiro centenário da canonização dos dois jesuítas - um italiano e outro polonês - e confiou à sua intercessão as novas gerações, convidadas a escolher, entre tantas propostas do mundo, a via segura e confiável do Evangelho.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-30T11:32:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-sao-estanislau-kostka-sao-luis-gonzaga-jesuitas-jovens.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-30T11:32:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 80.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/30/2026-12-30-udienza-generale/1798624332718.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9b96f556c6f1613e",
+      "headline": "Estudantes hackeiam antena da Starlink e ganham R$ 568 mil",
+      "subtitle": "Dupla austríaca explorou falhas de software.",
+      "body": "Vulnerabilidade já foi corrigida pela empresa de Elon Musk. Dois estudantes universitários da Áustria conseguiram assumir o controle completo de uma antena da Starlink explorando falhas de software. A descoberta rendeu à dupla uma recompensa de US$ 100 mil (aproximadamente R$ 568 mil) da SpaceX, de Elon Musk.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-30T17:02:19Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/estudantes-hackeiam-antena-da-starlink-e-ganham-r-568-mil",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-30T17:02:19Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.9,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2025/04/Capa-Starlink-Mini-1060x596.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a3e5c5373c10691d",
+      "headline": "Galaxy S27 vem aí: saiba a possível data de lançamento",
+      "subtitle": "Samsung pode antecipar a apresentação em cerca de uma semana em relação ao Galaxy S26.",
+      "body": "Nova versão Pro deve ampliar a linha para quatro modelos. A Samsung deve apresentar a linha do Galaxy S27 em 17 de fevereiro de 2027. O perfil especializado em vazamentos @SPYGO19726 divulgou a possível data nesta quarta-feira (30). No último sábado (26), o informante Evan Blass já havia indicado o mês da apresentação. Ao ser questionado na rede social sobre quando seria o evento, ele respondeu apenas “fevereiro”.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-30T19:13:05Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/galaxy-s27-vem-ai-saiba-a-possivel-data-de-lancamento",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-30T19:13:05Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.7,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/12/haxxcsmaiaaszvc-1060x596.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b86915712e8e7f38",
+      "headline": "De novas picapes a SUVs híbridos: veja mais de 30 carros confirmados para o Brasil em 2027",
+      "subtitle": "A lista de lançamentos de 2027 vai de hatches compactos a picapes e SUVs.",
+      "body": "Algumas marcas já apresentaram as novidades, mas só começam a entregar os carros aos clientes em janeiro. É o caso da Fiat, com o Argo X, e da Toyota, com a nova Hilux. Entre as picapes, a Volkswagen vai lançar a Tukan no primeiro semestre e trazer da Argentina a nova geração da Amarok, que até agora só foi exibida com camuflagem. A Toyota prepara ainda a Corolla Deck, picape híbrida flex que será produzida em Sorocaba (SP), e a BYD vai fabricar a Mako, híbrida plug-in, em Camaçari (BA).",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-31T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Carros",
+          "url": "https://g1.globo.com/carros/noticia/2026/12/31/veja-mais-de-30-carros-confirmados-para-o-brasil-em-2027.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-31T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.5,
+      "image_url": "https://s2-g1.glbimg.com/6Frdusl09-eKogJZ_6psBuBA08g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/1/8IisbBS12vBnCF282dlA/byd-dolphin-gt.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e344314ff64ce30d",
+      "headline": "Melhor tecnologia 2027",
+      "subtitle": "2026 será considerado um dos anos mais estranhos da tecnologia.",
+      "body": "Às portas de 2027, ninguém sabe ao certo o que esperar. Mas vamos fazer algumas previsões mesmo assim. Grande parte da atividade deste ano girará em torno de manter o boom da IA: como centros de dados conscientes da rede elétrica e modelos de IA mais rápidos e mais baratos: ou combater o abuso flagrante da IA, como as regras da Califórnia para impedir deepfakes.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-30T13:51:35Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/special-reports/top-tech-2027",
+          "domain": "spectrum.ieee.org",
+          "quality": "A",
+          "published_at": "2026-12-30T13:51:35Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.2,
+      "image_url": "https://spectrum.ieee.org/media-library/colorful-tech-poster-reading-top-tech-2027-innovation-in-interesting-times.png?id=69049141&width=980",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d316d26f4a03b9de",
+      "headline": "Prêmio de Honra do Centro de Engenharia e Segurança da NASA 2026",
+      "subtitle": "",
+      "body": "Prêmio de Liderança NESC Janelle L. Coutts Em reconhecimento à notável liderança técnica no direcionamento de avaliações químicas, de materiais e térmicas para promover a colaboração e a tomada de decisões entre agências. Susana P. Douglas Em reconhecimento à liderança visionária que avança nas avaliações e recomendações de peças comerciais do NESC, transformando a metodologia de aceitação de peças em toda a agência da NASA.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-30T20:20:27Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-30T20:20:27Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.2,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg?w=2048",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "6640fc42b12e610e",
+      "headline": "Iochpe-Maxion compra 15% de controlada na Índia por R$ 145,7 mi",
+      "subtitle": "Com o negócio, empresa passará a deter indiretamente 100% da KMWPL; conselho também aprovou compra do imóvel da fábrica por cerca de R$ 97 milhões.",
+      "body": "A Iochpe-Maxion (MYPK3) anunciou nesta quarta-feira (30) que seu conselho de administração aprovou a compra de 15% da controlada indireta KMWPL, na Índia, de sócio minoritário local, por valor equivalente a R$ 145,7 milhões, segundo ata de reunião. Com o negócio, a empresa passará a deter indiretamente a totalidade do capital da controlada indiana.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-30T22:01:50Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/iochpe-maxion-compra-15-de-controlada-na-india-por-r-1457-mi",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T22:01:50Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2021/11/Iochpe-Maxion.png?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a3da7caa4247ed40",
+      "headline": "Apagões mais que dobram em dezembro e deixam 239 mil imóveis sem luz por dia",
+      "subtitle": "Média diária de interrupções subiu 151% ante dezembro de 2025, com pico de 1,22 milhão de unidades sem energia; Aneel cobrou explicações da Light.",
+      "body": "A média diária de unidades consumidoras afetadas por interrupções no fornecimento de energia elétrica em dezembro é de 238.749 no Brasil, até o momento, alta de aproximadamente 151% em relação ao mesmo período de 2025. Os dados são do monitoramento contínuo feito pela Agência Nacional de Energia Elétrica (Aneel). A situação ocorre em meio a uma onda de calor extremo em diferentes localidades brasileiras. A relação de causa e efeito não foi confirmada pela Aneel e poderá ser objeto de análise.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-30T21:35:15Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/apagoes-mais-que-dobram-em-dezembro-e-deixam-239-mil-imoveis-sem-luz-por-dia",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T21:35:15Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2025/10/46_retro_2023_apagao_em_sao_paulo.webp?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "177ef079a1341271",
+      "headline": "Bispos apelam aos valores cristãos, à responsabilidade dos pais e protecção dos idosos",
+      "subtitle": "",
+      "body": "Em Angola, a educação dos filhos com base no amor, no respeito, no diálogo e no testemunho dos pais, bem como a valorização e protecção das pessoas idosas, marcaram as mensagens dos bispos durante as celebrações da Festa da Sagrada Família de Nazaré, no domingo, 27 de dezembro. Os bispos de Viana, de Luanda e de Caxito dirigiram suas mensagens destacando a importância da família como espaço privilegiado de educação, transmissão de valores cristãos, respeito e promoção da dignidade humana.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-31T08:35:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/africa/news/2026-12/bispos-valores-cristaos-educacao-filhos-idosos-familias-jovens.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-31T08:35:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.2,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/aprile/22/10.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a43f0bd2ede99d99",
+      "headline": "Mercado vê 85% de chance de nova alta de juros do Fed em janeiro",
+      "subtitle": "Após ata de dezembro, investidores mantêm apostas; até março, probabilidade majoritária é de juros entre 4,50% e 4,75% ao ano.",
+      "body": "O mercado manteve inalteradas suas apostas para o caminho dos juros nos EUA em 2027 após a divulgação da ata da reunião de dezembro de política monetária do Federal Reserve (Fed). De acordo com a ferramenta de monitoramento FedWatch, do CME Group, os investidores estimam em 85% a chance de uma nova elevação de juros, de 25 pontos-base, em janeiro. A probabilidade de manutenção na faixa de 4,00% a 4,25% ao ano é de 15%.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-30T21:41:15Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/mercado-ve-85-de-chance-de-nova-alta-de-juros-do-fed-em-janeiro",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T21:41:15Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.0,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/09/Federal-Reserve.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "880dca703e57f713",
+      "headline": "Moody’s atribui nota B3 à Raízen Energia após reestruturação",
+      "subtitle": "Dívida pro forma cai de R$ 57,1 bilhões para R$ 13,4 bilhões, com perspectiva estável, mas agência cita volatilidade operacional e governança a comprovar.",
+      "body": "A agência de classificação de risco Moody’s atribuiu nota de crédito “B3” à Raízen Energia (RESA), com perspectiva estável. A decisão ocorre após a conclusão do plano de reestruturação extrajudicial do grupo, finalizado em dezembro de 2026, que resultou em uma redução significativa do endividamento e no alongamento dos prazos de pagamento da companhia. Segundo a Moody’s, a nova nota reflete uma posição financeira mais robusta após o processo de reestruturação.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-30T21:32:28Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/moodys-atribui-nota-b3-a-raizen-energia-apos-reestruturacao",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T21:32:28Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.0,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/03/E2G_Raizen.webp?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "509c0fea41f2d6e4",
+      "headline": "Papa: cardeal Herranz, serviço à Igreja com estilo silencioso e abnegação generosa",
+      "subtitle": "Leão XIV recordou o purpurado falecido durante as exéquias celebradas na Basílica de São Pedro.",
+      "body": "Sua vida e obra ensinam que servir à Santa Sé amplifica o impulso de anunciar Cristo, \"assumindo uma dimensão universal\". Quem é chamado a esse serviço deve ter no coração \"o bem e a salvação de cada ser humano\".",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-30T16:13:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-missa-exequias-cardeal-julian-herranz-casado-servico-igreja.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-30T16:13:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/30/2026-12-30-cappella-papale-per-le-esequie-del-signor-cardinale-j/1798645920142.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "cee4d4c25447c890",
+      "headline": "100 anos de Bento XVI: comemorações no Vaticano, na Baviera e no mundo",
+      "subtitle": "Em 2027, a Igreja recordará o centenário do nascimento de Bento XVI.",
+      "body": "Entre as iniciativas previstas, destacam-se uma exposição em Roma e uma peregrinação à Terra Santa, revisitando o legado espiritual e intelectual do Papa emérito. Em 2027, uma série de celebrações litúrgicas, congressos e exposições recordará o centenário do nascimento do Papa Bento XVI. Joseph Ratzinger nasceu em 16 de abril de 1927, em Marktl am Inn, na Baviera. Foi Pontífice de 2005 até sua renúncia, em 2013, e faleceu em 31 de dezembro de 2022, no Vaticano.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-30T16:01:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/bento-xvi-100-anos-comemoracoes-vaticano-baviera-mundo.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-30T16:01:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/sequenza-01-02-03-17-24-immagine029.png/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4971be32345efda3",
+      "headline": "Fides: 21 missionários assassinados em 2026",
+      "subtitle": "Foi divulgado o relatório anual da Agência Fides sobre os missionários e agentes pastorais mortos por atos de violência no mundo inteiro.",
+      "body": "Entre as vítimas, um bispo, nove padres, uma religiosa e dez leigos. A África e as Américas continuam sendo os continentes mais afetados. Histórias de fé e de serviço, de homens e mulheres que compartilharam os sofrimentos das comunidades em que viviam, em contextos marcados por guerras, criminalidade e injustiças.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-30T16:13:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/missionarios-igreja-religiao-liberdade-fe-mundo-evangelizacao.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-30T16:13:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.4,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/ottobre/22/La-chiesa-della-missione-a-WauAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "491830f2f01713cd",
+      "headline": "Veja quanto o Fluminense receberá pela venda de Riquelme ao Bragantino",
+      "subtitle": "O Fluminense encaminhou a venda de Riquelme Felipe ao Bragantino na quarta-feira, em negociação que movimentará US$ 8,5 milhões (R$ 48,6 milhões na cotação atual).",
+      "body": "O atacante de 19 anos era um dos principais ativos da base tricolor. Pelo último contrato, assinado em 5 de setembro de 2025 e que duraria até 31 de agosto de 2030, o Fluminense acertou ter 80% dos direitos econômicos do jogador. Os outros 20% eram do próprio atleta, com 10% para seu representante - a informação está registrada no site do clube. O Fluminense vendeu os 80% dos direitos econômicos do jogador por US$ 8,5 milhões.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-31T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/31/veja-quanto-o-fluminense-recebera-pela-venda-de-riquelme-ao-bragantino.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-31T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://s2-ge.glbimg.com/GAI_XpsnHnrVJLWPxEYhD4PQ7hg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/e/i9NFdBRauA7CyXQI3BQQ/20-22-.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4c53136401218de3",
+      "headline": "Retrospectiva 2026: Mogi Basquete aposta em nomes de peso e conquista título após dez anos",
+      "subtitle": "Depois de bons resultados na temporada 2025/26, com o vice-campeonato Paulista e a classificação às quartas de final do NBB, 2026 consolidou a retomada do Mogi Basquete.",
+      "body": "Desde 2025, o clube é gerido por uma Sociedade Anônima do Basquete (SAB). Com a nova estrutura, foi ousado no mercado e acertou as contratações de nomes de peso, como o ala-armador Georginho de Paula e o ala-pivô Lucas Dias, dois dos principais jogadores da modalidade no país. A dupla assinou contrato por três temporadas. A chegada dos dois fez parte de uma reformulação do elenco, que seguiu sob o comando do técnico Fernando Penna, no cargo desde 2023.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-31T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/basquete/noticia/2026/12/31/retrospectiva-2026-mogi-basquete-aposta-em-nomes-de-peso-e-conquista-titulo-apos-dez-anos.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-31T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.7,
+      "image_url": "https://s2-ge.glbimg.com/nAGI7T5TIIRo48qZGOT7CRTV4Cw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/m/00pb5ZTQuTaxhPlI00vg/55592706670-d88d90e5f2-k.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4c9ae31f0f67f5b7",
+      "headline": "Por que os jovens podem se tornar as principais vítimas do calor extremo",
+      "subtitle": "Um estudo alerta que o risco maior de morte relacionado ao calor extremo poderá passar dos idosos para os jovens até o fim do século.",
+      "body": "Em um cenário em que as temperaturas globais médias aumentem em pelo menos 2,8º C além dos níveis pré-industriais até 2100, as pessoas com menos de 35 anos provavelmente sofreriam mais os efeitos de um mundo em aquecimento do que adultos mais velhos. A conclusão é de uma pesquisa realizada com base em dados de mortalidade no México publicada na publicação científica Science Advances, em dezembro de 2024.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-31T06:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/31/por-que-os-jovens-podem-se-tornar-as-principais-vitimas-do-calor-extremo.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-31T06:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.7,
+      "image_url": "https://s2-g1.glbimg.com/jGQshx8oM3nBl9k-LfF_13Xg1Hk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/M/z2I2BTQPA9suTtspDmzg/ato20261229041.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0a655f0b091b446c",
+      "headline": "Onda de calor pode levar SP a recorde histórico de 38°C na tarde desta quarta; virada terá calor e risco de temporais no país",
+      "subtitle": "A onda de calor que atinge boa parte do Brasil desde a semana do Natal deve provocar mais uma tarde de temperaturas extremas nesta quarta-feira (30), penúltimo dia de 2026.",
+      "body": "Em algumas regiões, os termômetros podem marcar até 10°C acima do esperado para esta época do ano. Na cidade de São Paulo, a máxima prevista pela Climatempo é de 38°C. Se confirmada na estação meteorológica do Mirante de Santana, na Zona Norte da capital, será a maior temperatura registrada no local em 83 anos de medições. Segundo dados do Instituto Nacional de Meteorologia (Inmet), o recorde da estação é de 37,8°C, registrado em 17 de outubro de 2014.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-30T15:04:43Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/30/onda-de-calor-sp-recorde-virada-calor-e-risco-de-temporai.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-30T15:04:43Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.4,
+      "image_url": "https://s2-g1.glbimg.com/GK8Sl7YWPSG_9_2xlRLarVWGTC4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/2/N/M86w10TUuRqKHt2t4ktw/drf20240926010.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3528e9f8a96dbc84",
+      "headline": "Só 10 ações sobem em dezembro e 7 caem mais de 14%: os destaques do mês no Ibovespa",
+      "subtitle": "O mês de dezembro de 2026 foi marcado por forte queda de alguns papéis e alta de apenas 10 companhias do Ibovespa.",
+      "body": "O índice brasileiro terminou o último pregão de 2026 com queda de 0,07%, a 168.104,04 pontos, mas com alta de 4,3% no acumulado do ano. Nessa semana mais curta, uma vez que não haverá negociação de ações na B3 nos próximos dois dias, o Ibovespa registrou acréscimo de 0,67%, enquanto somou uma queda de 5,74% no último mês do ano. A MBRF (MBRF3) conquistou lugar de destaque justamente no último pregão do ano, com alta de 7,50% na sessão.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-30T22:28:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/so-10-acoes-sobem-em-dezembro-e-7-caem-mais-de-14-os-destaques-do-mes-no-ibovespa",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T22:28:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/09/B3.png?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ddbc90df56344049",
+      "headline": "Roberta Sá apronta álbum de músicas inéditas para 2027",
+      "subtitle": "Roberta Sá lança álbum de músicas inéditas em meados de 2027.",
+      "body": "Na última apresentação do show “Tudo que cantei sou” no Circo Voador (RJ), em 12 de dezembro, a artista disse ao público que já tinha terminado de pôr voz no disco. Encerrada a turnê revisionista com a qual celebrou 20 anos de carreira entre 2025 e 2026, 20 anos contados a partir da edição do álbum “Braseiro” em 2005, a cantora inicia ciclo com álbum inédito e novo show. A próxima turnê já tem apresentação programada para 10 de julho na casa Vivo Rio, na cidade do Rio de Janeiro (RJ).",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-30T18:02:51Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/30/roberta-sa-apronta-album-de-musicas-ineditas-para-2027.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-30T18:02:51Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.9,
+      "image_url": "https://s2-g1.glbimg.com/-_URunOYsUAz1dI3GYdmM9wE6lw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/M/BjAKLVSbOp3A3H7WhMug/robertasa.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2fbeae62e4451546",
+      "headline": "Evangelho de 31 de dezembro",
+      "subtitle": "Dom Mário Spaki, bispo de Paranavaí, comenta o Evangelho de João 1,1-18.",
+      "body": "No princípio era a Palavra. O mundo foi feito por meio dela, mas o mundo não quis reconhecê-la. Mas a todos que o receberam, deu a graça de se tornarem filhos de Deus. O Evangelho não nos deixa apenas com a tristeza da rejeição. Ele anuncia que, a todos os que receberam a Palavra, foi dado o poder de se tornarem filhos de Deus. Esta é a nossa maior dignidade! Que o Evangelho que nos acompanhou durante esse ano, seja Luz para nós, pois Jesus trouxe a luz ao mundo.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-31T07:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-30-dezembro-2026-dom-mario-spaki0.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-31T07:30:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/12/06/wwww.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "162d6e3da09b26c7",
+      "headline": "Taizé, 9 mil jovens em Łódź em nome do encontro e da paz",
+      "subtitle": "A cidade polonesa acolhe, pela primeira vez, o 49º Encontro Europeu de Jovens, promovido pela Comunidade de Taizé.",
+      "body": "Oração comum, partilha da fé e a hospitalidade das famílias locais unem peregrinos de todo o mundo. Situada no coração da Polônia, Łódź é conhecida como a cidade das quatro culturas. Sua história foi escrita em conjunto por poloneses, alemães, judeus e russos. Já foi um importante centro da indústria têxtil.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-30T11:10:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/taize-lodz-jovens-europa-igreja-papa-leao-vaticano.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-30T11:10:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/29/jira-18.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "18e5f217ff4f841a",
+      "headline": "Cargos do futuro: Instrutor de implantes neurais",
+      "subtitle": "",
+      "body": "Certa manhã, no verão de 2023, Nicholas Card sentou-se para a primeira de 84 sessões de treinamento com Casey Harrell, um ativista climático cuja fala estava gravemente prejudicada pela esclerose lateral amiotrófica (ELA). Dias antes, os cirurgiões implantaram quatro conjuntos de microeletrodos no córtex motor da fala de Harrell, posicionados para registrar comandos que seu corpo não conseguia mais executar, para que algoritmos pudessem traduzi-los em palavras na tela do computador.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-30T10:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer",
+          "domain": "technologyreview.com",
+          "quality": "B",
+          "published_at": "2026-12-30T10:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.4,
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/JOVANAMugosa-jf27.jpg?resize=1200,600",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "7ca684e8dddeb4d3",
+      "headline": "Mesas Redondas: Revelando as 10 Tecnologias Revolucionárias de 2027",
+      "subtitle": "",
+      "body": "Terça-feira, 12 de janeiro de 2027 Todos os anos, o MIT Technology Review publica uma lista anual das dez principais tecnologias inovadoras que terão o maior impacto na forma como viveremos e trabalharemos no futuro.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-30T10:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027",
+          "domain": "technologyreview.com",
+          "quality": "B",
+          "published_at": "2026-12-30T10:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.4,
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2024/01/Mat-Honan-1.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "6d2c015d3cae2bd2",
+      "headline": "Anthropic admite que Claude também coletava dados de celulares",
+      "subtitle": "Empresa diz que interrompeu a coleta de informações em dispositivos Android e iOS.",
+      "body": "Código responsável pelas verificações ainda será removido dos apps. Após a descoberta de um módulo oculto responsável por inspecionar os PCs dos usuários, a Anthropic incluiu em seu comunicado, nesta terça-feira (29/12), que também realizava testes semelhantes nos aplicativos para Android e iOS. A desenvolvedora afirma que interrompeu a coleta de dados e que está apagando as informações obtidas.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-30T12:16:45Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/anthropic-admite-que-claude-tambem-coletava-dados-de-celulares",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-30T12:16:45Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.4,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/07/capas_anthropic-claude-4-1060x596.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "fd36a94bbffb362c",
+      "headline": "A violação do código Gemini AI do Google está sendo investigada pelo FBI",
+      "subtitle": "O FBI está investigando o ataque cibernético contra o Google que permitiu que hackers roubassem código de dois modelos Gemini AI lançados recentemente.",
+      "body": "Citando “uma pessoa familiarizada com o assunto”, o Financial Times relata que o Google está trabalhando com a agência para resolver o incidente, embora a extensão do que foi roubado dos modelos Gemini 4 Hydrogen e Carbon permaneça não confirmada. Na ausência de informações detalhadas sobre o que foi roubado, espalharam-se especulações no X e no Reddit de que o hack poderia ser tão sério quanto o roubo de pesos do modelo Gemini.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-30T14:28:47Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-30T14:28:47Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4ef7d740d0ac1287",
+      "headline": "O Google traz mais um recurso Pixel AI que foi divulgado no lançamento",
+      "subtitle": "Depois de fazer sua estreia no Pixel 10 no ano passado, o Google agora está descartando o recurso Camera Coach, projetado para ajudá-lo a tirar fotos melhores.",
+      "body": "Em um e-mail enviado aos usuários do Pixel, o Google diz que o Camera Coach será removido automaticamente do aplicativo Camera nos dispositivos Pixel 10 e Pixel 11 em 31 de janeiro de 2027. É o segundo recurso de lançamento do Pixel 10 com tecnologia de IA a ser retirado, após a remoção do Daily Hub em setembro do ano passado, que recomendava conteúdo on-line e compilava informações sobre o clima diário e seus eventos de calendário.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-30T11:00:48Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-30T11:00:48Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4c4a3269e921b9d1",
+      "headline": "As entrevistas de Pesquisa FAPESP",
+      "subtitle": "Amir Caldeira, Henrique Toma, Denise Duarte, Antoine Petit e outros: relembre as principais entrevistas com cientistas publicadas em 2026.",
+      "body": "Em 2026, as entrevistas da Revista Pesquisa FAPESP deram voz a pesquisadores e gestores que ajudam a construir a ciência no Brasil e no mundo. O físico Amir Caldeira falou do trabalho teórico ligado ao Nobel de 2025. Reginaldo Prandi e Beatriz Góis Dantas contaram suas pesquisas sobre religiões afro-brasileiras e povos indígenas. Henrique Toma explicou sua técnica para separar terras-raras, e Denise Duarte mostrou como o calor extremo revela desigualdades sociais.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-30T15:15:39Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/as-entrevistas-de-pesquisa-fapesp",
+          "domain": "revistapesquisa.fapesp.br",
+          "quality": "B",
+          "published_at": "2026-12-30T15:15:39Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://revistapesquisa.fapesp.br/wp-content/thumbs/6bf3de79f018c016952d9e19be88bdff6703ad8e_1200-630.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3078b5781cea82d3",
+      "headline": "Retrospectiva 2026: Juventude cumpre meta do acesso, mas falta de título frustra; veja destaques",
+      "subtitle": "Com sua melhor campanha na história da Série B, o Juventude cumpriu com êxito a meta de voltar à elite um ano após o rebaixamento.",
+      "body": "Porém, mesmo com o acesso direto, o apito final no Alfredo Jaconi deixou um sentimento ambíguo no torcedor, com certa frustração pelo vice-campeonato. O Juventude terminou apenas dois pontos atrás do campeão Novorizontino. A falta de título, contudo, não minimiza o desempenho exemplar da equipe que teve a melhor defesa e apenas duas derrotas como mandante na competição. O meia de 24 anos foi o grande achado do Juventude em 2026.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-31T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/31/retrospectiva-2026-juventude-cumpre-meta-do-acesso-mas-falta-de-titulo-frustra-veja-destaques.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-31T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/dbXXyzk392sTLxAIDt3TaYLLRck=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/S/i2rHqMRgCI544llTI8CA/agif26111416571571.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c3963d0aa9d8350b",
+      "headline": "Nove jogadores encerram contrato com o Corinthians; veja quem pode seguir em 2027",
+      "subtitle": "Os contratos de nove jogadores do Corinthians terminam nesta quinta-feira, último dia de 2026.",
+      "body": "Allan, Matheus Pereira e Kaio César estão emprestados, enquanto outros seis têm vínculo definitivo: André Ramalho, Fabrizio Angileri, Hugo Farias, André Carrillo, Jesse Lingard e Vitinho. A diretoria chega à virada do ano com poucas definições sobre as permanências, embora já tenha acertado cinco saídas. O ge atualiza abaixo a situação de cada jogador. Hugo Farias, André Carrillo, Allan, Matheus Pereira e Jesse Lingard já foram avisados de que não vão permanecer no Corinthians.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-31T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/31/nove-jogadores-encerram-contrato-com-o-corinthians-veja-quem-pode-seguir-em-2027.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-31T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/6W34TqmrppWX3qB3Sd2uRklezx8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/R/rhUVdXQyykN7GhoxUeAg/247565.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "79326bbe46af9c41",
+      "headline": "Talisca emplaca oito gols em 10 jogos e termina ano com 27 anotados: \"Trabalho dando resultado\"",
+      "subtitle": "Anderson Talisca encerrou 2026 com chave de ouro.",
+      "body": "Marcou dois na goleada por 4 a 1 sobre o Baniyas, em partida adiada pela sétima rodada da liga dos Emirados Árabes Unidos, e deixou o time ainda mais folgado na liderança da competição, com 30 pontos em 12 jogos, quatro a mais do que soma o rival Al-Ain. Talisca marcou oito gols nos últimos 10 jogos disputados. Com a camisa do Al-Jazira são nove em 14 partidas. Essa vitória foi fundamental para abrirmos quatro pontos na liderança, mas ainda não ganhamos nada.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-31T04:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/31/talisca-emplaca-oito-gols-em-10-jogos-e-termina-ano-com-27-anotados-trabalho-dando-resultado.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-31T04:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/JdiOpgiNMyQTebeRbaIZqIGgo1I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/I/AU2HZGRBiTiB6R5mno9A/colagem-1798676947918.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "247d075eba2dd0e0",
+      "headline": "Como uma onda pode fazer uma lancha inclinar? Entenda o que afeta a estabilidade de uma embarcação",
+      "subtitle": "",
+      "body": "O acidente com uma lancha que matou o goleiro do Santos Diógenes Vinicius da Silva, de 25 anos, e outras três pessoas em Armação dos Búzios (RJ), na terça-feira (29), chamou a atenção para os riscos da navegação em condições de mar agitado. A principal hipótese, segundo a Marinha, é a de que uma onda tenha provocado a inclinação da lancha, lançando passageiros ao mar.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-31T03:01:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/31/como-uma-onda-pode-fazer-uma-lancha-inclinar.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-31T03:01:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-g1.glbimg.com/97PTOtbZwFJtIjCySb5UEjbnJTU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/T/uT62h7TIuxilAYjsWkZg/diogenes-filho-mae.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2d7acb7d9fb93c83",
+      "headline": "Bolhas gigantes de rádio oferecem pistas sobre a origem de estranhos círculos de rádio",
+      "subtitle": "Os astrónomos descobriram duas grandes conchas de rádio sobrepostas em torno da galáxia elíptica LEDA 217397.",
+      "body": "Cada concha tem um raio de quase 114 quiloparsecs, ou cerca de 372.000 anos-luz. Estas estruturas podem conter pistas sobre a origem de misteriosos círculos de rádio fracos, conhecidos como \"círculos de rádio estranhos\". Este tipo de descoberta poderia ajudar a conectar diferentes tipos de estruturas de rádio em grande escala e revelar a origem de estranhos círculos de rádio. O artigo de descoberta foi publicado no The Astrophysical Journal Letters em 25 de novembro.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-30T14:30:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-30T14:30:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/giant-radio-bubbles-of.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "85fafc9a5ce679e3",
+      "headline": "O planeta em formação WISPIT 2b mostra uma órbita moderadamente excêntrica",
+      "subtitle": "Estudar protoplanetas, também chamados de embriões planetários ou planetas “bebês”, é essencial para compreender como a Terra se formou e evoluiu e como podemos procurar vida fora da Terra.",
+      "body": "Para conseguir isso, os astrónomos observam e analisam protoplanetas em sistemas exoplanetários que apresentam características semelhantes às que se pensava terem existido nos primeiros dias do nosso sistema solar, quando os nossos planetas se formavam e evoluíam. Mas quão bem os protoplanetas podem ser observados e estudados, e o que eles podem nos ensinar sobre a formação e evolução planetária?",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-30T13:40:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-planet-wispit-2b-moderately-eccentric.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-30T13:40:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/wispit-2b.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "03e7dc2f3917b4dd",
+      "headline": "Uma pele de museu quase centenária confirma que o lendário marozi manchado do Quênia era um leão",
+      "subtitle": "",
+      "body": "O marozi, uma criatura mítica da África Oriental com pele castanha e juba curta como a de um leão e manchas densas nas pernas e flancos como a de um leopardo, tem sido um enigma científico desde que foi avistado pela primeira vez no início do século XX. Mesmo depois de um espécime ter sido obtido em 1931, este grande felino deixou os investigadores num dilema zoológico até que um estudo recente revisitou o espécime do museu, desta vez com ferramentas para desvendar segredos escondidos no ADN do marozi.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-30T13:20:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-century-museum-skin-kenya-legendary.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-30T13:20:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/a-nearly-century-old-m.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ac6482219545af8d",
+      "headline": "A circunferência da cintura diminuiu entre usuários de um aplicativo de controle de peso",
+      "subtitle": "",
+      "body": "Os participantes que usaram o aplicativo de controle de peso Onnikka em um estudo da Universidade de Oulu publicado na BMC Medicine perderam peso e alguns mantiveram a perda de peso até o final do acompanhamento de 18 meses. As mudanças de peso variaram muito de pessoa para pessoa, no entanto. No final do acompanhamento, a circunferência da cintura dos participantes era menor, em média, do que no início do estudo, e os pesquisadores também observaram mudanças favoráveis a longo prazo na pressão arterial.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-30T12:40:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-waist-circumference-decreased-users-weight.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-30T12:40:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2025/bmi-2.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2c9aadb68de6b845",
+      "headline": "Anthropic diz ter barrado tentativas de invasão semelhantes às do Google",
+      "subtitle": "Empresa afirma não haver indícios de roubo; Google teve código de modelos Gemini furtado no Natal e Mistral também relatou incidente de segurança.",
+      "body": "A Anthropic detectou e impediu tentativas de invadir seus sistemas semelhantes às divulgadas pelo Google na terça-feira (29), disse nesta quarta-feira (30) uma fonte próxima ao caso, acrescentando que a empresa não tem indícios de que algo tenha sido roubado. Segundo a fonte, a Anthropic não encontrou impacto sobre código-fonte, dados de clientes e funcionários, modelos ou pesos dos modelos.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-30T21:43:40Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/anthropic-diz-ter-barrado-tentativas-de-invasao-semelhantes-as-do-google",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T21:43:40Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Captura-de-tela-2026-11-19-091238.png?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "cce848490a3ef66b",
+      "headline": "Estudo identifica plantas invasoras que podem intensificar incêndios florestais no Chile",
+      "subtitle": "",
+      "body": "As alterações climáticas, as secas prolongadas e os verões cada vez mais quentes estão entre os factores que aumentam o risco de incêndios florestais no Chile e contribuem para a sua propagação. Outros factores menos amplamente reconhecidos também podem desempenhar um papel, incluindo a presença de plantas invasoras não nativas, que podem alterar o comportamento do fogo e aumentar a inflamabilidade dos ecossistemas.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-31T01:20:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-31T01:20:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.5,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/study-identifies-invas.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "1dff15f23a6d106b",
+      "headline": "O uso de quimioterapia adjuvante acima do limiar de 4 cm não melhora a sobrevida no CPNPC em estágio inicial com linfonodos negativos",
+      "subtitle": "",
+      "body": "Para câncer de pulmão de células não pequenas (NSCLC) com linfonodos negativos e ressecado cirurgicamente, um aumento observado no uso de quimioterapia adjuvante acima do limite de 4,0 cm não produz uma diferença significativa de sobrevida, de acordo com um estudo publicado no Annals of Internal Medicine.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-30T23:40:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-adjuvant-chemo-cm-threshold-survival.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-30T23:40:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.5,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2024/lung-1.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b65b8ff9869505e3",
+      "headline": "TV Brasil celebra 2027 com shows exclusivos do Trem do Samba",
+      "subtitle": "",
+      "body": "Para celebrar a virada para o ano de 2027 em alto astral, a TV Brasil apresenta nesta quinta-feira (31), às 23h30, as principais atrações do Trem do Samba, tradicional evento da agenda cultural carioca acompanhado pela emissora pública no início de dezembro, com exclusividade, pelo quarto ano consecutivo. A programação reúne a performance de bambas que animam a noite com clássicos do cancioneiro nacional.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2026-12-30T12:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Agência Brasil Cultura",
+          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-2027-com-shows-exclusivos-do-trem-do-samba",
+          "domain": "agenciabrasil.ebc.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T12:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://imagens.ebc.com.br/jNTcqqhiVSC9j10VKaK0MvkJBg8=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/05/1000016863.jpg?itok=xecYhVBL",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3498fc547a505fd5",
+      "headline": "São Silvestre sob calor intenso: como o corpo reage ao exercício em altas temperaturas e quais sinais de alerta não ignorar",
+      "subtitle": "",
+      "body": "A 101ª Corrida Internacional de São Silvestre, realizada nesta quinta-feira (31), em São Paulo, terá um desafio extra para os corredores: a onda de calor que atinge a capital paulista nos últimos dias. Diante da previsão de altas temperaturas, a organização antecipou os horários de largada, que ocorrerão entre 5h50 e 7h25. A medida busca reduzir a exposição dos atletas ao calor e preservar a saúde dos participantes.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-31T05:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/31/sao-silvestre-sob-calor-intenso-como-o-corpo-reage-ao-exercicio-em-altas-temperaturas-e-quais-sinais-de-alerta-nao-ignorar.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-31T05:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/2hPJZqUIR7RlsYvSDIQd14Dnw_8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/x/R/NJwzy5QoSRTIPqBdsyxQ/mulheres-correndo-a-sao-silvestre.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e9a3bbad0d3f1705",
+      "headline": "Como deixar a casa mais fresca no calor: veja o que funciona e o que evitar",
+      "subtitle": "Com a onda de calor que aflige o Brasil (e que deve se prolongar até a primeira semana de janeiro), algumas medidas simples podem ajudar a reduzir o desconforto dentro de casa.",
+      "body": "Orientações de órgãos oficiais, como a Organização Mundial da Saúde (OMS) e a Defesa Civil, indicam que bloquear a entrada de sol, melhorar a circulação do ar e evitar fontes internas de calor estão entre as estratégias mais eficazes para enfrentar os dias quentes. Nem toda solução, porém, funciona da mesma forma em qualquer situação. Em alguns casos, deixar as janelas abertas ou ligar o ventilador o tempo todo pode até piorar a sensação térmica.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-31T05:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/guia/guia-de-compras/casa/como-deixar-a-casa-mais-fresca-no-calor-veja-o-que-funciona-e-o-que-evitar.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-31T05:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/YFHnjmRGZI_I1LFLReRviQQ2KlU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/E/Vm0xxjRWqx2M3F1z0chw/g1-2026-12-26t141349.971.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0574e289c3a731d9",
+      "headline": "Réveillon terá calor em grande parte do Brasil e risco de chuva em algumas capitais; veja a previsão para a virada",
+      "subtitle": "O último dia de 2026 será marcado por temperaturas elevadas em grande parte do Brasil.",
+      "body": "A chegada de uma frente fria, porém, deve mudar as condições do tempo em áreas do Sul e do Sudeste nesta quinta-feira (31), aumentando a possibilidade de chuva durante as comemorações de Réveillon. Segundo Cesar Soares, metereologista da Climatempo, mesmo à meia-noite, algumas capitais brasileiras devem registrar temperaturas próximas ou superiores aos 30°C. É o caso de Manaus (AM), Cuiabá (MT) e Rio de Janeiro (RJ).",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2026-12-31T03:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/31/reveillon-tera-calor-em-grande-parte-do-brasil-e-risco-de-chuva-em-algumas-capitais-veja-a-previsao-para-a-virada.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-31T03:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/kIEwmbNjWrFrX9bzMhVgVFuSzmA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/o/GFDTXqTOGPta813I4J4Q/rj1-limpo-20261228-1115-frame-182842.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "205c350e6542c611",
+      "headline": "Retrospectiva 2026: Grêmio se salva da queda e é coroado com vaga direta na Libertadores",
+      "subtitle": "O turbulento ano de 2026 do Grêmio termina com o torcedor possivelmente alegre e, mais ainda, aliviado pelo desfecho da temporada.",
+      "body": "O time evitou o rebaixamento apenas na última rodada do Brasileirão, mas a salvação foi coroada com vaga na próxima Libertadores. Isso graças a Renato Portaluppi, trazido de volta para ser o super-herói. A participação no torneio continental, após ausência nos últimos dois anos, se deu por ter sido finalista da Copa do Brasil, uma novidade da CBF na temporada.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-31T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/31/retrospectiva-2026-gremio-se-salva-da-queda-e-e-coroado-com-vaga-direta-na-libertadores.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-31T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-ge.glbimg.com/PZnzlGs-EKCbCMS3NHIaF9KFkOQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/5/FlGSLQQY2dNRBXbuNJAg/55687244958-3b02c97778-k.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8e4fbcc3b7de8f85",
+      "headline": "Novo estudo pode ajudar a levar o canto terapêutico a mais pessoas que vivem com a doença de Parkinson",
+      "subtitle": "Numa tarde fria de um dia de semana, uma música alegre percorre o corredor de uma igreja perto do campus da Universidade Estadual de Iowa, onde um grupo de cantores se reuniu para ensaiar.",
+      "body": "Perto da frente de uma aconchegante sala comunitária, Elizabeth Stegemoller está sentada ao piano, conduzindo o grupo por uma lista de favoritos do feriado. Mas este não é um ensaio de coral comum.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-30T18:20:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-therapeutic-people-parkinson-disease.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-30T18:20:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/old-choir.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a73b3f6715404023",
+      "headline": "Qualidade de vida relacionada à saúde física associada a desfechos de infecção em pacientes submetidos à hemodiálise",
+      "subtitle": "",
+      "body": "A pontuação do resumo do componente físico (PCS) do questionário Medical Outcomes Study Short Form 36 prevê morte por infecção e subsequente morte após hospitalização por infecção entre pacientes submetidos a hemodiálise (HD), de acordo com um estudo publicado na Kidney Medicine.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-30T17:20:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-physical-health-quality-life-linked.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-30T17:20:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/dialysis-equipment.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "42217f3add66032a",
+      "headline": "Raro ‘derrame ocular’ por trás do aviso GLP-1 ligado a uma característica ocular comum",
+      "subtitle": "Uma característica ocular comum pode ajudar a mostrar quem tem maior probabilidade de ter um tipo raro de perda súbita de visão, sugere um novo estudo.",
+      "body": "A característica é chamada de disco óptico lotado. O disco fica na frente do nervo óptico que conecta o olho ao cérebro e, em cerca de 1 em cada 10 pessoas, as fibras nervosas têm menos espaço do que o normal.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-30T16:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-rare-eye-glp-linked-common.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-30T16:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/vision-1.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3cdd4e9f6ae3b082",
+      "headline": "A gravidade molda vulcões no fundo do mar em mundos oceânicos",
+      "subtitle": "Quando pensamos em mundos oceânicos, muitas vezes pensamos na Terra, já que é o único planeta que conhecemos que possui oceanos.",
+      "body": "No entanto, embora a Terra tenha oceanos superficiais, existem vários corpos planetários dentro do nosso próprio sistema solar que têm oceanos subterrâneos que podem estar repletos de vida tal como a conhecemos, ou mesmo como não a conhecemos. Estes incluem mundos como a lua de Júpiter, Europa, e a lua de Saturno, Encélado, que abrigam vastos oceanos subterrâneos.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-30T14:20:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-gravity-seafloor-volcanoes-ocean-worlds.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-30T14:20:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.4,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/artists-concepts-of-hy.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "809f8e40c06ad5b1",
+      "headline": "Tecladista que tocou com Chuck Berry e George Martin, Fernando Moura revê 50 anos de música em livro biográfico",
+      "subtitle": "",
+      "body": "Em 1976, quando fez o primeiro show solo de piano no Museu de Arte Moderna, na cidade natal do Rio de Janeiro (RJ), o tecladista Fernando Moura podia até ter sonhado, mas nunca imaginou que iria efetivamente tocar com lendas da música como o cantor norte-americano Chuck Berry (1926 - 2017), o maestro e produtor musical inglês George Martin (1926 - 2017). E, sim, Moura dividiu o palco tanto com um quanto o outro em festival de jazz, shows em estádio e concertos ao ar livre no Rio de Janeiro (RJ).",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-30T12:13:28Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/30/tecladista-que-tocou-com-chuck-berry-e-george-martin-fernando-moura-reve-50-anos-de-musica-em-livro-biografico.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-30T12:13:28Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.4,
+      "image_url": "https://s2-g1.glbimg.com/Qo5en5iOWDe0Jhjb-MXjnNQGJ8o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/M/DCPM1uTvOLX268S82F6w/fernandolivrocapa.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d5883446f43e13c3",
+      "headline": "CEB desiste de solar centralizada e prioriza GD no plano de negócios 2027-2031",
+      "subtitle": "",
+      "body": "A Companhia Energética de Brasília (CEB) concentrará os investimentos na expansão da geração solar fotovoltaica em projetos de geração distribuída (GD) e abandonará os planos de implantação de uma usina de geração centralizada devido às restrições técnicas de conexão ao sistema elétrico e ao risco de cortes de geração.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-30T17:10:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/economia-e-politica/empresas/ceb-desiste-de-solar-centralizada-e-prioriza-gd-no-plano-de-negocios-2027-2031",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T17:10:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/Painel-Solar-Fotovoltaico-Microgeracao-MicroGD-Energia-renovavel-generica10-Foto-Marcos-Santos-USP-Imagens-3.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "5261e9471e4a68ba",
+      "headline": "Cade reabre investigação sobre suposto cartel em licitações após denúncia da Aneel em 2004",
+      "subtitle": "",
+      "body": "A superintendência-geral do Conselho Administrativo de Defesa Econômica (Cade) decidiu reabrir a fase de instrução do processo que apura a formação de um suposto cartel em licitações públicas para a contratação de serviços de terceirização de mão de obra no Distrito Federal.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-30T15:12:47Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/regulacao/cade-reabre-investigacao-sobre-suposto-cartel-em-licitacoes-apos-denuncia-da-aneel-em-2004",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T15:12:47Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/10/55250718561_bf83ac6127_h.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8abf10b6a03de3dc",
+      "headline": "Diamante pede extensão da compensação por tributação do carvão",
+      "subtitle": "",
+      "body": "A Diamante Energia solicitou à Agência Nacional de Energia Elétrica (Aneel) que mantenha até 28 de fevereiro de 2027 a recomposição da receita do Complexo Termelétrico Jorge Lacerda, em Santa Catarina, aprovada para compensar o aumento da carga tributária sobre o carvão mineral.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-30T15:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/economia-e-politica/empresas/diamante-pede-extensao-da-compensacao-por-tributacao-do-carvao",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T15:05:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Estoque-de-carvao-Tractebel-UTE-Jorge-Lacerda-Divulgacao-Agencia-Alesc-2.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c2ddd34e63489d8e",
+      "headline": "Consumidores cobram compensação por erros de distribuidoras no mercado livre",
+      "subtitle": "",
+      "body": "A Associação Nacional dos Consumidores de Energia (Anace) pediu à Agência Nacional de Energia Elétrica (Aneel) que estabeleça regras para o ressarcimento de prejuízos causados por falhas das distribuidoras na medição do consumo e no faturamento de empresas que atuam no mercado livre de energia.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-30T14:03:56Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/distribuicao/consumidores-cobram-compensacao-por-erros-de-distribuidoras-no-mercado-livre",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T14:03:56Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Medidor-Digital-de-Energia-generico-Agencia-Para-de-Noticias-20.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "19d7ca2591a39757",
+      "headline": "Aneel cobra explicações da Light por interrupções prolongadas no Rio",
+      "subtitle": "",
+      "body": "A Agência Nacional de Energia Elétrica (Aneel) cobrou explicações da Light sobre interrupções no fornecimento de energia elétrica superiores a 24 horas no Rio de Janeiro.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-30T12:13:11Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MegaWhat",
+          "url": "https://megawhat.uol.com.br/distribuicao/aneel-cobra-explicacoes-da-light-por-interrupcoes-prolongadas-no-rio",
+          "domain": "megawhat.uol.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T12:13:11Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 72.9,
+      "image_url": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Distribuicao-Eletricistas-fazendo-reparo-em-rede-eletrica-Foto-Divulgacao-Light-Twitter-17.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3ae4ee0a0425d155",
+      "headline": "O recuo nuclear incomum de alta energia leva a uma teoria que propõe uma nova força fundamental",
+      "subtitle": "A matéria escura tem sido principalmente uma explicação para o excesso de gravidade do universo, que não pode ser explicado pela matéria comum observada.",
+      "body": "Até agora, nenhum experimento encontrou partículas de matéria escura.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-30T17:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-30T17:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 71.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2024/dark-matter-1.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "headlines": [
+    {
+      "id": "45cdf0a743a4abca",
+      "headline": "Luanda encerra ano pastoral com balanço positivo e perspectiva novos desafios para 2027",
+      "subtitle": "",
+      "body": "Sacerdotes da Arquidiocese de Luanda, em Angola, destacam o cumprimento das actividades pastorais, a dinamização da acção missionária e a necessidade de reforçar a presença da Igreja nas comunidades, num contexto de crescimento acelerado da população da capital angolana. No final de mais um ano pastoral, vários sacerdotes fazem um balanço das actividades de 2026, apontando também os desafios enfrentados e as perspectivas para o novo ano pastoral de 2027.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-31T08:12:41Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/africa/news/2026-12/evangelizacao-participacao-fieis-catequese-ano-pastoral-jovens.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-31T08:12:41Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 82.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/sacerdotes-de-luanda-3aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "92d66dbbead2022f",
+      "headline": "TB 26-11: Tecido para uso em ambiente com alto teor de oxigênio",
+      "subtitle": "Para obter mais informações, entre em contato com Kamili J. Shaw, Centro de Pesquisa Langley, kamili.j.shaw@nasa.gov.",
+      "body": "Os resultados dos testes de inflamabilidade são relatados para um tecido comercial pronto para uso (COTS) para uso em ambientes com alto teor de oxigênio previsto para futuras missões lunares e marcianas. Um tecido de sarja cinza da Techs Santanderina na Espanha composto por 93% de fibra Teijin Aramid Teijinconex® Dope Dyed do Japão, 5% Teijin Aramid Twaron® e 2% de fibra antiestática passou no teste de inflamabilidade de acordo com o Teste 1 NASA-STD-6001B em J blindado e testes de ignição de…",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-30T19:07:59Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-30T19:07:59Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.2,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "74067d62bfeeabab",
+      "headline": "Foto astronômica do dia: um ano de lançamentos",
+      "subtitle": "Esta noite haverá celebrações e fogos de artifício em muitas partes do mundo.",
+      "body": "Uma exibição profissional normalmente pode ter dezenas a centenas de fogos de artifício por minuto ou mais. Em contraste, a imagem em destaque de hoje apresenta uma exibição muito mais lenta. Como assim? Os rastros de fogo no céu mostrados aqui foram causados por lançamentos de foguetes em diferentes dias do ano, cada um observado durante cerca de cinco minutos a partir de um telhado em Orlando, Flórida, EUA. Foram 27 lançamentos capturados pelas câmeras durante 2026 e registrados nesta imagem.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-31T05:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-31T05:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b1a541d2ecb0322c",
+      "headline": "Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA",
+      "subtitle": "",
+      "body": "Antes da missão Artemis III enviar os astronautas da NASA Randy Bresnik, Andre Douglas, Frank Rubio e o astronauta da ESA (Agência Espacial Europeia) Luca Parmitano para testar uma série de objetivos de encontro e ancoragem na órbita baixa da Terra com versões de teste de sistemas comerciais de pouso humano, a equipe de lançamento do Centro Espacial Kennedy da NASA na Flórida e equipes de apoio em todo o país realizarão um teste de tanque não antes de quarta-feira, 6 de janeiro, do foguete SLS (Sistema de…",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-30T19:21:39Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-30T19:21:39Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "30412994f80a5ee5",
+      "headline": "Motiva assume trecho da BR-101 em SC com R$ 5 bi em investimentos",
+      "subtitle": "Aditivo incorpora 66,89 km do Eixão e do Morro dos Cavalos à concessão e prevê alta real média de 19,1% ao ano no pedágio até 2033.",
+      "body": "A Motiva (MOTV3) informou que sua controlada Motiva Costeira assinou nesta quarta-feira (30) aditivo com a União envolvendo o contrato de concessão de trecho da BR-101 em Santa Catarina, que prevê extensão da concessão e inclusão de novos investimentos de aproximadamente R$ 5 bilhões pela concessionária, além de mecanismo para aumento no preço do pedágio.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-30T21:47:23Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/motiva-assume-trecho-da-br-101-em-sc-com-r-5-bi-em-investimentos",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-30T21:47:23Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.0,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-30-184646.png?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "editorial_summary": "Luanda encerra ano pastoral com balanço positivo e perspectiva novos desafios para 2027 (Religião católica, score 82,7). Sacerdotes da Arquidiocese de Luanda, em Angola, destacam o cumprimento das actividades pastorais, a dinamização da acção missionária e a necessidade de reforçar a presença da…",
+  "trends": [],
+  "discoveries": [
+    {
+      "title": "TB 26-11: Tecido para uso em ambiente com alto teor de oxigênio",
+      "summary": "Os resultados dos testes de inflamabilidade são relatados para um tecido comercial pronto para uso (COTS) para uso em ambientes com alto teor de oxigênio previsto para futuras missões lunares e marcianas.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment"
+    },
+    {
+      "title": "Foto astronômica do dia: um ano de lançamentos",
+      "summary": "Uma exibição profissional normalmente pode ter dezenas a centenas de fogos de artifício por minuto ou mais. Em contraste, a imagem em destaque de hoje apresenta uma exibição muito mais lenta. Como assim?",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches"
+    },
+    {
+      "title": "Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA",
+      "summary": "Antes da missão Artemis III enviar os astronautas da NASA Randy Bresnik, Andre Douglas, Frank Rubio e o astronauta da ESA (Agência Espacial Europeia) Luca Parmitano para testar uma série de objetivos de encontro e ancoragem na órbita baixa…",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained"
+    },
+    {
+      "title": "Estudantes hackeiam antena da Starlink e ganham R$ 568 mil",
+      "summary": "Vulnerabilidade já foi corrigida pela empresa de Elon Musk. Dois estudantes universitários da Áustria conseguiram assumir o controle completo de uma antena da Starlink explorando falhas de software.",
+      "category_name": "Tecnologia e inteligência artificial",
+      "source_name": "Tecnoblog",
+      "source_url": "https://tecnoblog.net/noticias/estudantes-hackeiam-antena-da-starlink-e-ganham-r-568-mil"
+    },
+    {
+      "title": "Prêmio de Honra do Centro de Engenharia e Segurança da NASA 2026",
+      "summary": "Prêmio de Liderança NESC Janelle L. Coutts Em reconhecimento à notável liderança técnica no direcionamento de avaliações químicas, de materiais e térmicas para promover a colaboração e a tomada de decisões entre agências.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards"
+    }
+  ],
+  "market_quotes": [],
+  "source_audit": [
+    {
+      "source_name": "Nature",
+      "source_type": "rss",
+      "url_or_query": "https://www.nature.com/nature.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ScienceDaily",
+      "source_type": "rss",
+      "url_or_query": "https://www.sciencedaily.com/rss/all.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "source_type": "rss",
+      "url_or_query": "https://www.technologyreview.com/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Ars Technica",
+      "source_type": "rss",
+      "url_or_query": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "The Verge",
+      "source_type": "rss",
+      "url_or_query": "https://www.theverge.com/rss/index.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Wired",
+      "source_type": "rss",
+      "url_or_query": "https://www.wired.com/feed/rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "IEEE Spectrum",
+      "source_type": "rss",
+      "url_or_query": "https://spectrum.ieee.org/feeds/feed.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "TechCrunch",
+      "source_type": "rss",
+      "url_or_query": "https://techcrunch.com/feed/",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "NASA Breaking News",
+      "source_type": "rss",
+      "url_or_query": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Phys.org",
+      "source_type": "rss",
+      "url_or_query": "https://phys.org/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Pesquisa FAPESP",
+      "source_type": "rss",
+      "url_or_query": "https://revistapesquisa.fapesp.br/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Tecnoblog",
+      "source_type": "rss",
+      "url_or_query": "https://tecnoblog.net/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "InfoMoney",
+      "source_type": "rss",
+      "url_or_query": "https://www.infomoney.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Vatican News (Português)",
+      "source_type": "rss",
+      "url_or_query": "https://www.vaticannews.va/pt.rss.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ge (Esportes)",
+      "source_type": "rss",
+      "url_or_query": "https://ge.globo.com/rss/ge/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MegaWhat",
+      "source_type": "rss",
+      "url_or_query": "https://megawhat.uol.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Medical Xpress",
+      "source_type": "rss",
+      "url_or_query": "https://medicalxpress.com/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Saúde",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/saude/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Música",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/musica/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Cinema",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/cinema/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Agência Brasil Cultura",
+      "source_type": "rss",
+      "url_or_query": "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Carros",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/carros/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Meio Ambiente",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/meio-ambiente/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    }
+  ],
+  "html_path": "/home/runner/work/novo-nexo-journal/novo-nexo-journal/output/NOVO_NEXO_2026-12-31.html",
+  "pdf_path": null,
+  "edition_type": "real",
+  "ai_enabled": false,
+  "metadata": {}
+}
