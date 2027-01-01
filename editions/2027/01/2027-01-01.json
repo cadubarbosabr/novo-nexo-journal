@@ -1,0 +1,1620 @@
+{
+  "id": "ed_20270101_084556",
+  "created_at": "2027-01-01T08:47:19.088507Z",
+  "period_start": "2026-12-31T08:45:56.827901Z",
+  "period_end": "2027-01-01T08:45:56.827901Z",
+  "timezone": "America/Sao_Paulo",
+  "stories": [
+    {
+      "id": "f0b5f2315499f67d",
+      "headline": "Bahia faz 96 anos em temporada de maior exigência por salto; veja recordes que clube pode alcançar",
+      "subtitle": "Desde 1931 todo início de ano é também o começo de um novo ciclo pessoal para o Esporte Clube Bahia.",
+      "body": "O time fundado no dia primeiro de janeiro daquele ano completa nesta sexta-feira o 96º aniversário ao mesmo tempo em que dá a largada em uma nova temporada para tentar honrar o lema \"nascido para vencer\". Em 2027, o Bahia terá pela frente quatro possibilidades título: Campeonato Baiano, Copa do Brasil, Copa Libertadores e Campeonato Brasileiro.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-01T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2027/01/01/bahia-faz-96-anos-em-temporada-de-maior-exigencia-por-salto-veja-recordes-que-clube-pode-alcancar.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-01T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.7,
+      "image_url": "https://s2-ge.glbimg.com/5D-Zo_HOqWGjv2h7QRHpCRAhX9I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/J/lZMGCcQoSk56bhr0bo1w/55144959084-49a908aabb-k-1-.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a00f21b97892f382",
+      "headline": "Um brinde a um ano de inovação interessante",
+      "subtitle": "Tenho visto muita comédia ao vivo ultimamente.",
+      "body": "Por “muitos”, quero dizer três shows nos últimos dois meses, o que é mais do que a soma total da minha vida até agora. Por que comédia? Porque estes são tempos estranhos, muitas vezes preocupantes, e estou optando por rir em vez de chorar, ou desmaiar, ou assistir compulsivamente o que quer que seja. No programa da noite passada, as divergências geracionais foram uma rica fonte de humor.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-31T14:00:03Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/weird-times-in-tech",
+          "domain": "spectrum.ieee.org",
+          "quality": "A",
+          "published_at": "2026-12-31T14:00:03Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://spectrum.ieee.org/media-library/photo-illustration-of-a-glass-of-water-overlaid-with-a-graph-showing-levels-of-optimism-from-2025-to-2027.png?id=68993448&width=980",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d3beead8f9304a0e",
+      "headline": "Lançamento do conjunto curto Artemis III SLS",
+      "subtitle": "",
+      "body": "O foguete Artemis III SLS (Sistema de Lançamento Espacial) da NASA é visto nesta foto de 28 de dezembro de 2026 em sua configuração short stack enquanto sai do Edifício de Montagem de Veículos para Lançamento do Complexo 39B no Centro Espacial Kennedy da NASA, na Flórida.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-31T15:38:20Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-31T15:38:20Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg?w=1365",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0c34f80cebb64e11",
+      "headline": "Papa Leão no Te Deum: diante do mundo atraído pelo poder, aprender a lógica de Deus",
+      "subtitle": "",
+      "body": "Ao presidir às Primeiras Vésperas da Solenidade de Maria Santíssima, Mãe de Deus, Leão XIV convidou a recordar os acontecimentos do ano transcorrido com um coração agradecido, a aprender com Maria a olhar o mundo com os olhos dos pequenos e a renovar o compromisso com a educação das novas gerações.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-31T16:31:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/te-deum-com-o-papa-leao-homilia-31-dezembro-2026-logica-de-deus.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-31T16:31:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 80.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/31/2026-12-31-maria-santissima-madre-di-dio--primi-vespri-e-te-deum/1798735013124.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ff5811da7ac6d99d",
+      "headline": "Gallagher: Bento XVI ainda tem muito a nos ensinar",
+      "subtitle": "",
+      "body": "O secretário para as Relações com os Estados e as Organizações Internacionais da Santa Sé presidiu, na manhã desta quinta-feira, 31 de dezembro, na Basílica de São Pedro,a celebração eucarística por ocasião do quarto aniversário da morte do Papa Ratzinger e recordou alguns traços de sua personalidade. Eminente estudioso, estava sempre disposto a responder, \"com grande paciência e cortesia\", àqueles que lhe faziam perguntas. Seu ensinamento continuará a exercer influência entre todos.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-31T11:49:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/missa-gallagher-bento-xvi-ainda-tem-muito-a-nos-ensinar.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-31T11:49:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 80.4,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/31/2026-12-31-santa-messa-in-memoria-di-papa-benedetto-xvi/1798715521074.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "26598f8d2e03598f",
+      "headline": "Noventiq lança SOC no Brasil com tecnologia Microsoft e monitoramento de ameaças 24 horas por dia",
+      "subtitle": "Novo centro de operações utiliza o Microsoft Sentinel para monitorar ambientes corporativos e ajudar empresas a identificar e responder a ameaças digitais.",
+      "body": "A Noventiq lançou no Brasil um centro de operações de segurança (SOC) que monitora ambientes corporativos 24 horas por dia, sete dias por semana. Desenvolvido em parceria com a Microsoft, o serviço ajuda empresas a identificar possíveis ameaças e responder a incidentes cibernéticos. O lançamento ocorreu em 3 de dezembro de 2026, em São Paulo, durante um encontro com convidados e profissionais do setor.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-31T15:31:54Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Tecnoblog",
+          "url": "https://tecnoblog.net/publieditoriais/noventiq-lanca-soc-no-brasil-com-tecnologia-microsoft-e-monitoramento-de-ameacas-24-horas-por-dia",
+          "domain": "tecnoblog.net",
+          "quality": "B",
+          "published_at": "2026-12-31T15:31:54Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.7,
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2026/12/noventiq-1060x596.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b4c210bda6781c0f",
+      "headline": "Engenheiro transforma ciência da computação básica em um jogo de tabuleiro familiar",
+      "subtitle": "Por volta de 2002, Allan Pincus queria jogar um jogo de computador com seu filho, Jared.",
+      "body": "O PC da família permitiria que apenas uma pessoa jogasse por vez, então Pincus fez um desejo improvisado. Universidade Tecnológica Nacional, Fort Collins, Colorado. “Gostaria que houvesse um jogo de computador que não estivesse no computador e que todos pudéssemos jogar em volta da mesa”, ele se lembra de ter dito. Então, uma ideia lhe ocorreu: por que não poderia haver um jogo de tabuleiro sobre computadores?",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-31T19:00:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/computer-science-board-game",
+          "domain": "spectrum.ieee.org",
+          "quality": "A",
+          "published_at": "2026-12-31T19:00:02Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.2,
+      "image_url": "https://spectrum.ieee.org/media-library/man-in-a-black-t-shirt-has-his-hand-on-a-board-game-box.jpg?id=69028595&width=980",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "80d62312fa798192",
+      "headline": "APOD - 1º de janeiro de 2027: Um Atlas do Céu de Verão do Sul",
+      "subtitle": "Se você pudesse ver profundamente o céu do sul, que maravilhas poderiam aparecer?",
+      "body": "Nesta imagem composta panorâmica, a Via Láctea forma um arco no céu, mapeando muitos dos objetos do céu profundo de verão mais emblemáticos do Hemisfério Sul, desde o Eridanus Loop e o Barnard’s Loop até a imensa Nebulosa Gum, a Nebulosa Carina e ambas as Nuvens de Magalhães. Esta imagem foi tirada na costa rochosa de Te Arai, na Nova Zelândia, durante um total de 11 horas em várias noites.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2027-01-01T05:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2027-01-01T05:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.2,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900&h=1813&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c2e6d2324466c8f7",
+      "headline": "2027 e ainda contando",
+      "subtitle": "Ciclones, rochas, sedimentos e neve marcam o ano novo, que traz alguns marcos próprios.",
+      "body": "Nota do editor: A história de hoje conclui nossa contagem regressiva para 2027, uma série que apresentou imagens de satélite de fenômenos naturais que têm o formato de números. Para obter mais números e letras terrestres da NASA, consulte a coleção ABCs e 123s e Seu nome no Landsat. Os números podem ser a linguagem da matemática, mas também se escondem à vista de todos em todo o planeta: na terra, na água e no ar.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2027-01-01T05:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2027-01-01T05:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.2,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=1440&h=600&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "fe635931f15b66fe",
+      "headline": "Estar com Deus no ano novo",
+      "subtitle": "Que, ao cruzarmos o limiar de 2027, não nos deixemos vencer pela fugacidade dos dias nem paralisar pelo peso das incertezas.",
+      "body": "Os calendários mudam, as estações passam e os projetos humanos se transformam, mas a Palavra que criou o universo e nos sustentou até aqui segue conosco em cada passo.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-31T13:41:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/dom-orani-estar-com-deus-no-ano-novo.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-31T13:41:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/settembre/30/Eucaristia-Santissimo-Sacramento-adorazione-preghiera-foto1-Mirek-Krajewski.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "95faa1fbfcb87033",
+      "headline": "E aí: dicas de observação do céu de janeiro de 2027 da NASA",
+      "subtitle": "Uma Superlua, uma Chuva de Meteoros e um Cometa Encontre Vénus perto da Lua crescente, veja a chuva de meteoros Quadrantid e explore duas crateras na Lua cheia mais próxima do ano.",
+      "body": "Então procure pelo cometa Encke! Vênus brilha perto da Lua crescente antes do amanhecer, os primeiros meteoros do ano novo, uma superlua e a chance de ver um cometa após o pôr do sol. Antes do nascer do sol em 3 de janeiro, olhe para sudeste em busca da Lua crescente. Aquele ponto de luz brilhante próximo? Essa é Vênus. Você deve ter notado que Vênus só é visível algumas horas antes do nascer do sol ou após o pôr do sol. Isso porque ele orbita mais perto do Sol do que a Terra.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-31T17:00:05Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-31T17:00:05Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.4,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg?w=2048&h=2048&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f8c520a95da55555",
+      "headline": "Ouro fecha dia em alta, mas encerra 2026 como o pior ano desde 2013",
+      "subtitle": "O ouro fechou em alta nesta quinta-feira, 31, em movimento de recuperação contida.",
+      "body": "O avanço não evitou o pior desempenho anual desde 2013, segundo a Reuters, em um ano marcado pela alta dos juros nos Estados Unidos e pelo dólar forte. Na Comex, divisão de metais da New York Mercantile Exchange (Nymex), o ouro para fevereiro encerrou em alta de 1,78%, a US$ 3.596,70 por onça-troy, enquanto a prata para março saltou 5,34%, a US$ 42,73 por onça-troy. Na semana, o ouro caiu 1,37% e a prata recuou 0,04%. Em dezembro, os metais recuaram 1,88% e 1,57%, respectivamente.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-31T20:37:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/ouro-fecha-dia-em-alta-mas-encerra-2026-como-o-pior-ano-desde-2013",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-31T20:37:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.4,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/radar40.png?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8b58bfc8591cc4ce",
+      "headline": "Bispo de Kiev: no Natal, bombas e tensão, mas o vivemos com fé",
+      "subtitle": "“Mesmo neste momento, cerca de 30 foguetes voam em nossa direção.”",
+      "body": "O ordinário da Diocese latina de Kyiv-Zhytomyr relata aos meios de comunicação vaticanos o difícil cotidiano da população ucraniana, marcado pelo cansaço e pelas privações. Fala do Natal, do sofrimento das crianças e de tantas mães, como aquela que, em uma casa sem eletricidade nem aquecimento, é obrigada a envolver sua bebê de quatro meses em várias camadas de roupas para protegê-la do frio.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-31T09:34:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucraina-vescovo-kyiv-kryvytskyi-natale-guerra-tregua-pace-fede.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-31T09:34:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.4,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/incontro-natalizio-in-una-parrocchia-a-kyiv-s-e-m-kryvytskyi.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c8d301c23460f502",
+      "headline": "Terror em Nipepe obriga 1.800 pessoas a fugir, a Igreja mobiliza solidariedade",
+      "subtitle": "",
+      "body": "Cerca de 1.800 pessoas fugiram da violência armada no distrito de Nipepe, província do Niassa (norte de Moçambique), e procuraram refúgio no posto administrativo de Meti, em Lalaua, província de Nampula. Entre os deslocados estão crianças, mulheres grávidas e idosos que abandonaram as suas casas para escapar aos ataques. O Arcebispo de Nampula, Dom Inácio Saúre, mobilizou esta terça-feira (29/12) a Cáritas Arquidiocesana para prestar assistência às vítimas.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-31T09:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/africa/news/2026-12/violencia-mocambique-deslocados-igreja-solidariedade-apelos-paz.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-31T09:30:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 78.4,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/31/jira-02.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "5b2e1c84bca08abc",
+      "headline": "Pedidos de auxílio-desemprego nos EUA sobem 6 mil e chegam a 188 mil",
+      "subtitle": "",
+      "body": "Os pedidos de auxílio-desemprego nos Estados Unidos subiram 6 mil na semana encerrada em 26 de dezembro, para 188 mil, segundo dados divulgados nesta quinta-feira, 31, pelo Departamento do Trabalho. O resultado ficou abaixo da previsão de analistas consultados pela FactSet, de alta a 190 mil solicitações. O total da semana anterior foi revisado de 181 mil para 182 mil. Já os pedidos continuados caíram 1 mil na semana encerrada em 19 de dezembro, para 1,637 milhão. A projeção era de 1,660 milhão.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-31T16:19:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/pedidos-de-auxilio-desemprego-nos-eua-sobem-6-mil-e-chegam-a-188-mil",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-31T16:19:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2025/03/2025-03-13T125225Z_1_LYNXMPEL2C0LK_RTROPTP_4_USA-ECONOMY-JOBS.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "7a039596420b4f7d",
+      "headline": "Do futebol de areia a passagem pela Europa: quem é Fernandinho, aposta do Santa Cruz em 2027",
+      "subtitle": "A trajetória de Fernandinho até chegar ao Santa Cruz começou longe dos gramados.",
+      "body": "Aos sete anos, o volante deu os primeiros passos no futebol de areia, no Rio de Janeiro, por incentivo da mãe. Antes disso, chegou a praticar jiu-jítsu e sonhava em ser lutador. Agora, depois de passar pelo futebol europeu, vê no Tricolor uma oportunidade de dar um novo salto na carreira. O caminho até o profissional, porém, teve obstáculos. Aos 16 anos, Fernandinho tentou ingressar nas categorias de base do Flamengo, mas não foi aprovado.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-01T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2027/01/01/do-futebol-de-areia-a-passagem-pela-europa-quem-e-fernandinho-aposta-do-santa-cruz-em-2027.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-01T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.7,
+      "image_url": "https://s2-ge.glbimg.com/f8zYO1icr5BunSoIxAtRQ_wjlRM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/Z/OwcZe5SaSQC82SfewBqA/foto-fernandinho.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "eaada8225afaeadb",
+      "headline": "Quais são os desejos do Botafogo para 2027? Veja lista de pendências para a temporada",
+      "subtitle": "Um novo ano começa e, com ele, a torcida do Botafogo renova seus desejos.",
+      "body": "As expectativas terão de ser mais baixas devido à participação na Série B pela quarta vez, mas ainda há diversos pedidos possíveis para os alvinegros. O ge mostra alguns dos desejos do Botafogo para 2027 abaixo. O primeiro desejo é também o mais óbvio: voltar à primeira divisão do Campeonato Brasileiro. Após uma queda livre na reta final de 2026, o Botafogo terá que disputar a Série B pela quarta vez na história - uma realidade que força principalmente readequações financeiras.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-01T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/quais-sao-os-desejos-do-botafogo-para-2027-veja-lista-de-pendencias-para-a-temporada.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-01T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.7,
+      "image_url": "https://s2-ge.glbimg.com/uH4Tnw2o_T2dX1H98J5w8mzVvx4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/3/FPQlLMSwC7lIlbglSo5w/agif26042117103094.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "096e07d342265d62",
+      "headline": "Brasil festeja em 2027 o centenário de Tom Jobim, compositor transcendental que fez a trilha de uma nação moderna",
+      "subtitle": "O ano de 2027 entra em cena com um nome soberano na pauta musical.",
+      "body": "Antonio Carlos Brasileiro de Almeida Jobim (25 de janeiro de 1927 - 8 de dezembro de 1994), o maior compositor do Brasil, faria 100 anos neste mês de janeiro. Precisamente no dia 25. As celebrações - shows, festivais, álbuns, livros... - se estenderão ao longo do ano novo para tentar dar conta da grandeza e da importância da efeméride. O centenário de Tom Jobim é assunto que inclusive extrapola a fronteira do Brasil, já que o compositor pôs o país no mapa-múndi da música a partir de 1962.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-01T03:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2027/01/01/brasil-festeja-em-2027-o-centenario-de-tom-jobim-compositor-transcendental-que-fez-a-trilha-de-uma-nacao-moderna.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-01T03:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.7,
+      "image_url": "https://s2-g1.glbimg.com/qzzdSFIpOGQiaoH38Mi81EbpPCw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/f/AJFokJS3qNCiLAJ3i5Wg/jobimcentenario1.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "84e02b99e2b6971a",
+      "headline": "Desarmar o coração e a tecnologia para servir à paz",
+      "subtitle": "É para iluminar essa questão decisiva do nosso tempo que o Papa Leão XIV nos oferece sua Mensagem para o 60º Dia Mundial da Paz, com o tema: “Desarmar a tecnologia, servir a paz.",
+      "body": "Ao iniciarmos o ano de 2027, a Igreja nos convida a contemplar a maternidade divina de Maria e a celebrar o 60º Dia Mundial da Paz. Há sessenta anos, ao instituir esta jornada, São Paulo VI desejava que a bandeira da paz guiasse a humanidade pelas tempestades da história até o porto seguro da fraternidade.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2027-01-01T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2027-01/desarmar-coracao-tecnologia-para-servir-paz.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2027-01-01T07:00:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 77.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/gennaio/09/colomba.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "57fe60311517705c",
+      "headline": "Um grito de raiva pode soar como medo de uma cultura para outra",
+      "subtitle": "",
+      "body": "Num estudo sobre vocalizações de medo e raiva, quando voluntários Hadza na Tanzânia se imaginavam avançando para a batalha e soltavam um grito de raiva, os ouvintes franceses muitas vezes entendiam a cena ao contrário. Eles tiveram que decidir se o grito vinha do agressor ou da pessoa com medo de ser atacada. Eles escolheram o medo 62% das vezes. Quando os voluntários franceses fizeram o papel do atacante, os mesmos ouvintes cometeram esse erro apenas 25% das vezes.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-31T16:40:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-cry-anger-culture.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-31T16:40:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/a-cry-of-anger-can-sou.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "7cfc73ae71d1814b",
+      "headline": "Anvisa libera detergentes e desinfetantes Ypê fabricados a partir de janeiro de 2025",
+      "subtitle": "A Agência Nacional de Vigilância Sanitária (Anvisa) liberou a venda e o uso de detergentes lava-louças e desinfetantes da marca Ypê fabricados a partir de janeiro de 2025.",
+      "body": "A decisão foi publicada no Diário Oficial da União (DOU) desta quinta-feira (31) e atualiza as restrições impostas à fabricante após a identificação de falhas no processo de produção, em maio deste ano. Segundo a agência, a liberação ocorreu após a fabricante Química Amparo apresentar laudos com resultados satisfatórios para todos os lotes de detergentes e desinfetantes produzidos entre janeiro e outubro de 2025.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-31T14:37:33Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/31/anvisa-libera-detergentes-e-desinfetantes-ype.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-31T14:37:33Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.9,
+      "image_url": "https://s2-g1.glbimg.com/AsKwvUbITepRWncsY6UBGrzTrEs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/j/2/1jFiCORUCdUYPj2mm18A/ato20240509038.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "bc0ff00af0543832",
+      "headline": "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca",
+      "subtitle": "Se você vai brindar à chegada do Ano Novo com alguns drinques nesta noite, os alimentos que consumir junto com a bebida podem ajudar a evitar que a ressaca do dia seguinte fique ainda pior.",
+      "body": "Da mesma forma, o que você pedir no delivery a caminho de casa ou preparar na frigideira na manhã seguinte pode agravar a náusea e o desconforto estomacal, segundo especialistas. O médico Andrew Scholey faz parte do Grupo de Pesquisa sobre Ressaca Alcoólica (Alcohol Hangover Research Group), formado por cerca de 20 cientistas de diferentes partes do mundo que estudam os aspectos fisiológicos e sociais da ressaca.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-31T13:49:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/31/vai-beber-na-festa-de-ano-novo-o-que-comer-antes-e-depois-para-evitar-a-ressaca.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-31T13:49:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.9,
+      "image_url": "https://s2-g1.glbimg.com/L8jA8P3-tDL1ISzVgvLul6PJ9IY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/l/aLbB7CSSyzoOVzQHzs7A/download.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "092f746222fc3374",
+      "headline": "Evangelho de 1º de janeiro",
+      "subtitle": "Dom Mário Spaki, bispo de Paranavaí, comenta o Evangelho de Lucas 2,16-21.",
+      "body": "Solenidade de Maria, a Mãe de Deus e dia mundial de oração pela paz. Os pastores foram às pressas a Belém e encontraram Maria e José e o recém-nascido na manjedoura. Jesus é o príncipe da paz e Maria é a Rainha da Paz. O Papa São Paulo VI pediu que o primeiro dia civil do ano seja vivido como dia mundial de oração pela paz. Vivamos esse dia promovendo gestos de paz ao nosso redor.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2027-01-01T07:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2027-01/evangelho-01-dezembro-2026-dom-mario-spaki.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2027-01-01T07:30:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/12/06/wwww.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "04034a12382d849f",
+      "headline": "Curiosidades sobre a Igreja Católica: Guarda Suíça - o menor exército do mundo",
+      "subtitle": "Atualmente a Guarda Suíça é composta por 05 oficiais, 26 sargentos e cabos e 78 soldados, podendo o efetivo total chegar a 135 soldados.",
+      "body": "O Vaticano, como bem sabemos, é um dos menores países do mundo, com área de apenas 44 hectares, o que corresponde a cerca de 0,44 km2, tendo uma população residente perto de mil pessoas. O antecedente do Vaticano, conhecido como Patrimônio de São Pedro (Patrimoniun Petri) ou Estados Pontifícios, nasceu da doação do Imperador Constantino, sendo organizado de vez com a doação dos reis da dinastia carolíngia, existindo entre 756 e 1870, abrangendo a região central da atual Itália, ocupando parte…",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2027-01-01T07:15:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2027-01/curiosidades-igreja-catolica-guarda-suica-menor-exercito.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2027-01-01T07:15:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2018/12/03/basilica-717974.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "63328082b778bab5",
+      "headline": "Como Copenhague traça um caminho para o transporte marítimo limpo",
+      "subtitle": "A Dinamarca está classificada entre os cinco primeiros países no Índice de Desempenho em Alterações Climáticas, que acompanha os esforços das nações para mitigar o aquecimento.",
+      "body": "Mas o transporte internacional - incluindo o transporte marítimo - é uma das maiores indústrias do país escandinavo e é um sector notoriamente sujo, responsável por 57% das emissões do país. Ondas atingem as laterais da balsa elétrica amarelo-banana enquanto ela passa sobre o porto interno de Copenhague. Utkarsh Dubey está sentado à minha frente, observando um punhado de pequenos navios passarem enquanto apresenta uma visão de como portos como este devem evoluir na era das mudanças climáticas.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-31T10:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping",
+          "domain": "technologyreview.com",
+          "quality": "B",
+          "published_at": "2026-12-31T10:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.4,
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/map-jf27.jpg?w=840",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "db55ad5b6784be12",
+      "headline": "Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas",
+      "subtitle": "Embora se espere que cripto se recupere no próximo ano, metas otimistas de preço para 2027 foram reduzidas drasticamente.",
+      "body": "Após um ano difícil para o bitcoin, analistas e executivos do setor esperam que os riscos macroeconômicos e de segurança cibernética pesem sobre a criptomoeda mais amplamente detida do mundo em 2027. O bitcoin registrou uma queda de aproximadamente 42% em 2026 e está no caminho de seu pior desempenho anual desde 2022, afetado pelo aumento das taxas de juros do Federal Reserve, pela volatilidade no mercado de IA e pelos crescentes temores quanto à ameaça da computação quântica ao setor.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-31T20:17:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-31T20:17:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.4,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Bitcoin-BTCUSD-em-forte-queda-Imagem-gerada-com-uso-de-Inteligencia-Artificial-Bruno-Nadai.jpeg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f8415ebb9eb2019a",
+      "headline": "Britânico Tyson Fury é o boxeador com maior faturamento em 2026: R$ 697 milhões",
+      "subtitle": "O britânico Tyson Fury foi o boxeador que mais ganhou dinheiro para subir no ringue em 2026.",
+      "body": "O ex-campeão mundial dos pesos pesados esteve em ação em três oportunidades e somou US$ 122 milhões (cerca de R$ 697 milhões). O segundo a acumular mais dinheiro foi o também britânico Anthony Joshua, que venceu Fury em 11 de dezembro, com um total de US$ 101 milhões após duas apresentações. Já o mexicano Saul Canelo Alvarez, peso supermédio, precisou de apenas uma luta para receber US$ 45 milhões. O ucraniano peso pesado Oleksandr Usyk ficou com US$ 40 milhões por um combate.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-31T18:15:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/britanico-tyson-fury-e-o-boxeador-com-maior-faturamento-em-2026-r-697-milhoes",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-31T18:15:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.4,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Tyson-Fury-boxe-01.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0c582ae265a0baa1",
+      "headline": "Mercedes-AMG GT 55 soa como um V8, muda como um supercarro e não queima gasolina",
+      "subtitle": "Na pista do Circuito das Américas da Fórmula 1 em Austin, Texas, o Mercedes-AMG GT 55 Coupe de 4 portas 2027 pulsa com a ameaça inconfundível do famoso V8 de 4,0 litros da AMG.",
+      "body": "Acionado para o modo Drift com tração traseira, o Mercedes é lançado a partir da linha de largada, estabelecendo faixas de borracha gasta como se estivesse fazendo um teste para um papel em Grand Theft Auto VI. Jogado rudemente em uma curva, um aperto no acelerador faz o Benz deslizar lateralmente, fumaça saindo de seus pneus traseiros, o uivo animal de um V8 ressoando pela pista.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-31T12:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-31T12:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "02a94beb719bf8b9",
+      "headline": "As reportagens mais lidas de cada edição",
+      "subtitle": "Carro voador, super El Niño, sinais precoces do Alzheimer e a matemática diante da IA estão entre os destaques do ano.",
+      "body": "Quais reportagens de ciência mais chamaram a atenção dos leitores em 2026? Nesta retrospectiva, Pesquisa FAPESP reúne as reportagens mais lidas no site de cada uma das dez edições do ano. Da mobilização de pesquisadores e produtores para evitar a extinção dos jumentos à crise da matemática diante da inteligência artificial. Navegue pelas edições e descubra o que mais interessou o público em cada uma delas.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-31T12:02:41Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/as-reportagens-mais-lidas-de-cada-edicao",
+          "domain": "revistapesquisa.fapesp.br",
+          "quality": "B",
+          "published_at": "2026-12-31T12:02:41Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://revistapesquisa.fapesp.br/wp-content/thumbs/092e423529ce0a82673ca6469780f0c8af30d0b3_1200-630.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "986404c5be366d05",
+      "headline": "Inter abre 2027 com seis reforços acertados e prepara anúncios; veja quem são",
+      "subtitle": "Após o traumático 2026, o Inter abre 2027 com a missão de enfrentar a dívida bilionária e sair da Série B. Para buscar o acesso, a nova direção prometeu uma reformulação no elenco.",
+      "body": "O clube já acertou a contratação de seis jogadores e analisa outros nomes para reforçar o grupo de Jair Ventura. Até o momento, a gestão que tomará posse em 4 de janeiro acertou as contratações do goleiro Tadeu, dos zagueiros Pedrão e Lyncon, do lateral-esquerdo Djalma Silva e dos atacantes Dadá Belmonte e Pedro Raul. Tadeu chega para ser o goleiro experiente que a direção buscava. Ídolo do Goiás, o jogador de 34 anos disputará posição com Kauan Jesus e Anthoni.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-01T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2027/01/01/inter-abre-2027-com-seis-reforcos-acertados-e-prepara-anuncios-veja-quem-sao.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-01T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/DUQc57Rx-lyoEneVowSojwqA-vo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/h/mNR5ljQ3CfoN7pdOfUmg/agif26080920225622.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "2c3477c41a01784d",
+      "headline": "Grêmio vira o ano sem acerto com jogadores em fim de contrato; veja situação de cada um",
+      "subtitle": "O ano de 2026 chegou ao fim e com ele o contrato de seis jogadores do Grêmio.",
+      "body": "Destes, três já têm a vida resolvida, enquanto o atacante Amuzu e o volante Dodi ainda negociam a permanência no clube, sem informação de acerto. O lateral Caio Paulista também pode permanecer. Ainda nesta semana, o clube apresentou ao volante oferta de renovação, que prevê redução salarial, compensada com vínculo de três anos. A proposta é analisada pelo estafe do atleta.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-01T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2027/01/01/gremio-vira-o-ano-sem-acerto-com-jogadores-em-fim-de-contrato-veja-situacao-de-cada-um.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-01T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/UL_2WNDCCK-ohbvSRGcW533uMvE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/e/0SPB7YQZmh6IGWHuABVg/55248543292-50ab6fe3fd-k.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ac94ce7fbc66477b",
+      "headline": "Cientistas desvendam a receita secreta da natureza para um composto raro que combate o câncer",
+      "subtitle": "Os pesquisadores decodificaram como as plantas produzem mitrafilina, um composto raro com promissoras propriedades anticancerígenas e antiinflamatórias.",
+      "body": "A descoberta poderá desbloquear a produção sustentável de compostos naturais valiosos que há muito são difíceis de obter. Cientistas da UBC Okanagan descobriram a receita da natureza para produzir um composto raro que poderia ajudar a combater o câncer. A descoberta resolve um mistério de longa data na química das plantas e pode facilitar a produção de compostos naturais valiosos com potencial farmacêutico.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-31T10:27:35Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+          "domain": "sciencedaily.com",
+          "quality": "B",
+          "published_at": "2026-12-31T10:27:35Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.4,
+      "image_url": "https://www.sciencedaily.com/images/1920/bright-glowing-cancer-cell-destruction.webp",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a56918addbba1331",
+      "headline": "Galáxia gigante no amanhecer cósmico está construindo estrelas em um anel inesperado",
+      "subtitle": "Os astrônomos encontraram uma estrutura incomum em forma de anel em RUBIES-166691, uma galáxia massiva e obscurecida por poeira vista quando o universo tinha cerca de 1,5 bilhão de anos.",
+      "body": "As observações do Telescópio Espacial James Webb revelam que, embora a maior parte da massa da galáxia esteja concentrada no seu centro, quase metade da sua formação estelar em curso ocorre num anel externo estendido. O artigo foi postado no servidor de pré-impressão arXiv em 18 de dezembro.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-31T12:20:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-31T12:20:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.4,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/a-giant-galaxy-at-cosm.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "88006eaba84af1a3",
+      "headline": "Novo estudo revela como genes-chave ajudam a moldar a coluna vertebral humana em desenvolvimento",
+      "subtitle": "Os genes HOX são uma família de 39 genes que ajudam as células a determinar onde pertencem ao longo do corpo em desenvolvimento, como pescoço, tórax ou parte inferior das costas.",
+      "body": "Eles estão entre os genes mais conhecidos da biologia. A sua descoberta, que contribuiu para o Prémio Nobel de Fisiologia ou Medicina de 1995, revolucionou a nossa compreensão de como o corpo toma forma durante o desenvolvimento inicial.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-31T17:00:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-reveals-key-genes-human-spine.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-31T17:00:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.4,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2022/xray-spine.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8a7a7db08b77f85a",
+      "headline": "Clientes fiéis se afastam da Gucci, mas controladora mantém apoio ao CEO",
+      "subtitle": "Presidente-executivo da Kering descreveu clientes como “loucos” que poderiam ser “ordenhados como vacas”.",
+      "body": "PARIS/ROMA : Aqila Agha passou 40 anos e gastou quantias consideráveis de dinheiro comprando produtos da Gucci, o que faz dela o que o presidente-executivo do grupo de moda descreveu como uma “cliente muito importante” em uma recente reunião de equipe. Mas, depois de ouvir o presidente-executivo da Kering, Luca de Meo, descrever clientes como ela como “loucos” que poderiam ser “ordenhados como vacas”, ela diz que está dando as costas à grife italiana.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2026-12-31T21:34:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/clientes-fieis-se-afastam-da-gucci-mas-controladora-mantem-apoio-ao-ceo",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2026-12-31T21:34:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/06/RICH-CONSUMERS-TAKING-GLP-1S-ARE-REBUYING-THEIR-WARDROBES-AND-EATING-SMALLER-FANCIER-DISHESITS-A-FACTOR-SAVING-THE-LUXURY-SECTOR-RIGHT-NOW.jpg?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "39d83548c9d028ab",
+      "headline": "O resfriamento do cérebro durante o tratamento do AVC mostra resultados mistos em ensaios clínicos",
+      "subtitle": "Um coágulo sanguíneo bloqueando uma grande artéria no cérebro pode causar um acidente vascular cerebral cujos resultados variam de fraqueza ou paralisia até a morte.",
+      "body": "A trombectomia endovascular (EVT) é um procedimento cirúrgico minimamente invasivo padrão que usa um tubo fino dentro dos vasos sanguíneos para remover esses coágulos sanguíneos em pacientes elegíveis. Mesmo quando a TVP é bem-sucedida e o fluxo sanguíneo é restaurado, muitos pacientes continuam a ter dificuldades com as atividades diárias e a depender de outras pessoas para obter cuidados. Eles precisam de tratamentos adicionais que possam impulsionar sua recuperação.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-31T15:20:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-brain-cooling-treatment-results-clinical.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-31T15:20:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/brain-cooling-during-s.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "6cc736538c65626e",
+      "headline": "E lá se vai 2026 como mais um ano pautado pela salutar diversidade da música produzida no Brasil...",
+      "subtitle": "",
+      "body": "Se 2026 foi o ano de Anitta pela aclamação geral dos dois volumes do álbum “Equilibrium”, como sentenciou Caetano Veloso ao fazer o balanço cultural dos últimos 12 meses nas redes sociais do artista, o ano também foi de Panda, Jão, Juliana Linhares, Pedro Sampaio, Djavan, Seu Jorge... Sem falar em Jeninho e Mariana Fagundes, intérpretes da música - “Peão todo tatuado”, mix de sertanejo e funk - que apareceu de forma recorrente em listas dos grandes hits de 2026.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2026-12-31T11:54:46Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/31/e-la-se-vai-2026-como-mais-um-ano-pautado-pela-salutar-diversidade-da-musica-produzida-no-brasil.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2026-12-31T11:54:46Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://s2-g1.glbimg.com/WmqxtAI5aZyBFMQGt3Md4WjYDAI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/h/PI5NygQK6Yl7VN62ck4Q/anittaretro2026.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "55057390535ac5f2",
+      "headline": "Eu sou enfermeira. Isso é o que eu gostaria que os pacientes soubessem sobre os escribas médicos de IA",
+      "subtitle": "A IA provavelmente estará na sala para gravar e transcrever sua próxima consulta médica.",
+      "body": "Aqui está o que você deve saber sobre os benefícios, riscos e quais são seus direitos como paciente. Este artigo foi republicado de The Conversation sob uma licença Creative Commons. Imagine que você está se recuperando de uma cirurgia no hospital. Sua enfermeira chega para verificar sua incisão, pega um smartphone fornecido pelo hospital e pergunta se não há problema em gravar sua conversa usando um escriba de IA.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-31T10:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes",
+          "domain": "wired.com",
+          "quality": "B",
+          "published_at": "2026-12-31T10:30:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.9,
+      "image_url": "https://media.wired.com/photos/6b1abfd1a3350a7aaacbc3d7/master/pass/GettyImages-1405875628.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a7e951d5fe068966",
+      "headline": "O cemitério da IA: uma lista contínua de projetos e startups que não deram certo",
+      "subtitle": "Desde o repetidamente adiado Siri AI da Apple até o confuso lançamento do “super app” da OpenAI, aqui está uma olhada nos projetos de IA que encerraram ou perderam as expectativas.",
+      "body": "Foi um ano difícil para algumas startups de IA. Em outubro, a plataforma de chatbot Character.ai pediu falência apenas cinco anos após sua fundação. Desde então, o aplicativo de anotações Mem, apoiado pela OpenAI, anunciou que será fechado em janeiro. A startup de codificação Vibe, Rocket, definiu seu encerramento para 31 de dezembro, a rival Anything está abandonando seu construtor de aplicativos de IA e o aplicativo de namoro de IA Sitch planeja fechar no final do ano.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-31T18:30:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+          "domain": "techcrunch.com",
+          "quality": "B",
+          "published_at": "2026-12-31T18:30:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.7,
+      "image_url": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "44d03272e4bd550e",
+      "headline": "Os “pães indígenas” da Amazônia, considerados fungos, eram na verdade pães",
+      "subtitle": "Identificado erroneamente como fungo, os humanos aparentemente os prepararam e armazenaram no solo.",
+      "body": "As pessoas que vivem na Amazônia às vezes desenterram pedaços estranhos enquanto plantam seus jardins ou caminham por trilhas na floresta. Eles são escuros por fora, pálidos por dentro e macios quando saem do solo. Os moradores locais os chamam de pães-de-índio, “pães indígenas”, e alguns dizem que são bons para comer se você fatiá-los e fritá-los na frigideira. Durante décadas, porém, os cientistas pensaram que se tratava de algo completamente diferente: o crescimento de um fungo subterrâneo.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-31T13:00:55Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread",
+          "domain": "arstechnica.com",
+          "quality": "B",
+          "published_at": "2026-12-31T13:00:55Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f24a2dd8d3091dcc",
+      "headline": "O que tornou as tempestades na Califórnia ruins o suficiente para adiar o Desfile das Rosas",
+      "subtitle": "A Califórnia está sofrendo com as chuvas implacáveis e uma série de tempestades que atingem o estado durante o dia de Ano Novo.",
+      "body": "Com o Serviço Meteorológico Nacional (NWS) prevendo \"quantidades extremas de chuva potencialmente trazendo inundações repentinas com risco de vida para a costa sul da Califórnia\", as autoridades adiaram o Rose Parade anual, que acontece quase todo dia 1º de janeiro em Pasadena desde 1890. \"Determinamos que hospedar o desfile naquele dia não é uma opção segura ou viável\", determinaram os organizadores do Rose Parade na quarta-feira.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-31T19:24:54Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2026-12-31T19:24:54Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "653c52147b0dbcbc",
+      "headline": "Não é impressão sua: amigos e familiares tóxicos realmente aceleram o envelhecimento",
+      "subtitle": "Pense nas pessoas do seu círculo social.",
+      "body": "Provavelmente você conseguirá dividi-las em três grandes grupos. Há aquelas que só trazem alegria e com quem você sempre se sente melhor quando as encontra. Outras são tão desagradáveis que você sempre faz questão de evitar a companhia delas. Mas entre esses dois extremos estão as relações ambivalentes: pessoas que nos fazem tão bem quanto mal. Podem ser um dos pais, um irmão, um colega de trabalho, um amigo ou um companheiro.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2027-01-01T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2027/01/01/nao-e-impressao-sua-amigos-e-familiares-toxicos-realmente-aceleram-o-envelhecimento.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-01T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/VKwgsPc2Ga-kOTKInjN7ahGpZvU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/Q/RnXtB8S1aOalRM0lihdw/imagem-cortada-86-.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a1f7ed460ca3b499",
+      "headline": "LISTA: veja os 10 carros de até R$ 200 mil com os maiores porta-malas",
+      "subtitle": "Com a chegada das férias, o espaço no porta-malas vira até motivo de briga: quem vai poder levar mais bagagem na viagem?",
+      "body": "Em alguns carros, cabe pouco mais que uma mochila. Em outros, dá até para deitar e dormir. O g1 reuniu os 10 carros de até R$ 200 mil com os maiores porta-malas. O ranking considera veículos de passeio elétricos, híbridos e movidos apenas a combustão. As picapes ficaram de fora porque a caçamba nem sempre protege a bagagem da chuva, mesmo com capota marítima. Na 10ª posição está o Volkswagen Virtus.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2027-01-01T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Carros",
+          "url": "https://g1.globo.com/carros/noticia/2027/01/01/lista-veja-os-10-carros-de-ate-r-200-mil-com-os-maiores-porta-malas.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-01T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/UrH2Rislpzh47WCPCmynUF1rJBM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/K/BAQTndSjK7Gje95evARg/photo-collage.png.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "038b8bbb1ca0dcac",
+      "headline": "Primeiro dia do ano terá risco de temporais no Sudeste, e calor perde força no fim de semana; veja previsão",
+      "subtitle": "O primeiro dia de 2027 será marcado por calor intenso e risco de temporais em parte do Brasil.",
+      "body": "A frente fria que provocou chuvas fortes na Região Sul nos últimos dias avança pelo Sudeste nesta sexta-feira (1º), favorecendo a formação de tempestades em áreas de São Paulo e do Rio de Janeiro. A passagem do sistema deve contribuir para uma redução das temperaturas ao longo do primeiro fim de semana do ano, principalmente nos dois estados, que enfrentaram uma sequência de dias de calor extremo no fim de dezembro.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2027-01-01T03:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2027/01/01/primeiro-dia-do-ano-tera-risco-de-temporais-no-sudeste-e-calor-perde-forca-no-fim-de-semana-veja-previsao.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-01T03:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/2l5qtAPTtzYE4qDXoK50sJycgrM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/9/LFSARQRtOJVaXM9arEFA/ato20261230056.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "bf3172d443a7027b",
+      "headline": "Descobrindo onde o câncer de mama se espalhou: a IA verifica os registros médicos para detectar doenças metastáticas",
+      "subtitle": "",
+      "body": "Uma das primeiras coisas que notei enquanto trabalhava com dados oncológicos na Clínica Mayo foi como pode ser difícil responder ao que parece ser uma pergunta simples: para onde se espalhou o câncer de um paciente?",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-31T13:50:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-06-breast-cancer-ai-scans-medical.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-31T13:50:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/finding-where-breast-c.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e10f11c2eea58204",
+      "headline": "Construir sua própria lista de reprodução de exercícios é um bom conselho, mostra pesquisa",
+      "subtitle": "",
+      "body": "Austin Head estabeleceu dois recordes mundiais do Guinness este ano para o maior número de estocadas em um e três minutos usando um colete com peso de 9 quilos. E ele tem que agradecer a Beyoncé.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-31T11:13:12Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-playlist-advice.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-31T11:13:12Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/be-well-exercise-playl.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a210113e1c6ebde3",
+      "headline": "Estudo liga sequências de RNA negligenciadas ao início e progressão da ELA",
+      "subtitle": "A esclerose lateral amiotrófica (ELA) é uma condição neurodegenerativa associada a danos progressivos nos neurônios motores, as células nervosas envolvidas nos movimentos voluntários.",
+      "body": "Esta condição é caracterizada por um declínio gradual na capacidade de mover-se, falar, engolir e até respirar.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2026-12-31T12:40:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-links-overlooked-rna-sequences-als.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2026-12-31T12:40:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/rna.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3cc4eaa2d185818a",
+      "headline": "Experimento encontra primeira evidência de absorção de neutrinos solares no argônio",
+      "subtitle": "Neutrinos são partículas elementares sem carga elétrica que interagem muito fracamente com outras matérias.",
+      "body": "Embora as reações de fusão no Sol produzam um grande número de neutrinos, a detecção das suas interações com outras matérias pode ser um desafio e requer instrumentos altamente sensíveis.",
+      "why_it_matters": "",
+      "category": "energy",
+      "category_name": "Energia e recursos",
+      "published_at": "2026-12-31T14:40:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2026-12-31T14:40:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 71.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/experiment-finds-first.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "headlines": [
+    {
+      "id": "f0b5f2315499f67d",
+      "headline": "Bahia faz 96 anos em temporada de maior exigência por salto; veja recordes que clube pode alcançar",
+      "subtitle": "Desde 1931 todo início de ano é também o começo de um novo ciclo pessoal para o Esporte Clube Bahia.",
+      "body": "O time fundado no dia primeiro de janeiro daquele ano completa nesta sexta-feira o 96º aniversário ao mesmo tempo em que dá a largada em uma nova temporada para tentar honrar o lema \"nascido para vencer\". Em 2027, o Bahia terá pela frente quatro possibilidades título: Campeonato Baiano, Copa do Brasil, Copa Libertadores e Campeonato Brasileiro.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-01T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2027/01/01/bahia-faz-96-anos-em-temporada-de-maior-exigencia-por-salto-veja-recordes-que-clube-pode-alcancar.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-01T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.7,
+      "image_url": "https://s2-ge.glbimg.com/5D-Zo_HOqWGjv2h7QRHpCRAhX9I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/J/lZMGCcQoSk56bhr0bo1w/55144959084-49a908aabb-k-1-.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a00f21b97892f382",
+      "headline": "Um brinde a um ano de inovação interessante",
+      "subtitle": "Tenho visto muita comédia ao vivo ultimamente.",
+      "body": "Por “muitos”, quero dizer três shows nos últimos dois meses, o que é mais do que a soma total da minha vida até agora. Por que comédia? Porque estes são tempos estranhos, muitas vezes preocupantes, e estou optando por rir em vez de chorar, ou desmaiar, ou assistir compulsivamente o que quer que seja. No programa da noite passada, as divergências geracionais foram uma rica fonte de humor.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2026-12-31T14:00:03Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/weird-times-in-tech",
+          "domain": "spectrum.ieee.org",
+          "quality": "A",
+          "published_at": "2026-12-31T14:00:03Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://spectrum.ieee.org/media-library/photo-illustration-of-a-glass-of-water-overlaid-with-a-graph-showing-levels-of-optimism-from-2025-to-2027.png?id=68993448&width=980",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d3beead8f9304a0e",
+      "headline": "Lançamento do conjunto curto Artemis III SLS",
+      "subtitle": "",
+      "body": "O foguete Artemis III SLS (Sistema de Lançamento Espacial) da NASA é visto nesta foto de 28 de dezembro de 2026 em sua configuração short stack enquanto sai do Edifício de Montagem de Veículos para Lançamento do Complexo 39B no Centro Espacial Kennedy da NASA, na Flórida.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2026-12-31T15:38:20Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out",
+          "domain": "nasa.gov",
+          "quality": "A",
+          "published_at": "2026-12-31T15:38:20Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 81.0,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg?w=1365",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0c34f80cebb64e11",
+      "headline": "Papa Leão no Te Deum: diante do mundo atraído pelo poder, aprender a lógica de Deus",
+      "subtitle": "",
+      "body": "Ao presidir às Primeiras Vésperas da Solenidade de Maria Santíssima, Mãe de Deus, Leão XIV convidou a recordar os acontecimentos do ano transcorrido com um coração agradecido, a aprender com Maria a olhar o mundo com os olhos dos pequenos e a renovar o compromisso com a educação das novas gerações.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-31T16:31:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2026-12/te-deum-com-o-papa-leao-homilia-31-dezembro-2026-logica-de-deus.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-31T16:31:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 80.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/31/2026-12-31-maria-santissima-madre-di-dio--primi-vespri-e-te-deum/1798735013124.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ff5811da7ac6d99d",
+      "headline": "Gallagher: Bento XVI ainda tem muito a nos ensinar",
+      "subtitle": "",
+      "body": "O secretário para as Relações com os Estados e as Organizações Internacionais da Santa Sé presidiu, na manhã desta quinta-feira, 31 de dezembro, na Basílica de São Pedro,a celebração eucarística por ocasião do quarto aniversário da morte do Papa Ratzinger e recordou alguns traços de sua personalidade. Eminente estudioso, estava sempre disposto a responder, \"com grande paciência e cortesia\", àqueles que lhe faziam perguntas. Seu ensinamento continuará a exercer influência entre todos.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2026-12-31T11:49:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/missa-gallagher-bento-xvi-ainda-tem-muito-a-nos-ensinar.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2026-12-31T11:49:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 80.4,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/31/2026-12-31-santa-messa-in-memoria-di-papa-benedetto-xvi/1798715521074.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "editorial_summary": "Bahia faz 96 anos em temporada de maior exigência por salto; veja recordes que clube pode alcançar (Esportes e entretenimento, score 81,7). Desde 1931 todo início de ano é também o começo de um novo ciclo pessoal para o Esporte Clube Bahia.",
+  "trends": [],
+  "discoveries": [
+    {
+      "title": "Lançamento do conjunto curto Artemis III SLS",
+      "summary": "O foguete Artemis III SLS (Sistema de Lançamento Espacial) da NASA é visto nesta foto de 28 de dezembro de 2026 em sua configuração short stack enquanto sai do Edifício de Montagem de Veículos para Lançamento do Complexo 39B no Centro…",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out"
+    },
+    {
+      "title": "APOD - 1º de janeiro de 2027: Um Atlas do Céu de Verão do Sul",
+      "summary": "Nesta imagem composta panorâmica, a Via Láctea forma um arco no céu, mapeando muitos dos objetos do céu profundo de verão mais emblemáticos do Hemisfério Sul, desde o Eridanus Loop e o Barnard’s Loop até a imensa Nebulosa Gum, a Nebulosa…",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky"
+    },
+    {
+      "title": "2027 e ainda contando",
+      "summary": "Nota do editor: A história de hoje conclui nossa contagem regressiva para 2027, uma série que apresentou imagens de satélite de fenômenos naturais que têm o formato de números.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting"
+    },
+    {
+      "title": "E aí: dicas de observação do céu de janeiro de 2027 da NASA",
+      "summary": "Então procure pelo cometa Encke! Vênus brilha perto da Lua crescente antes do amanhecer, os primeiros meteoros do ano novo, uma superlua e a chance de ver um cometa após o pôr do sol.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa"
+    },
+    {
+      "title": "Um grito de raiva pode soar como medo de uma cultura para outra",
+      "summary": "Num estudo sobre vocalizações de medo e raiva, quando voluntários Hadza na Tanzânia se imaginavam avançando para a batalha e soltavam um grito de raiva, os ouvintes franceses muitas vezes entendiam a cena ao contrário.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-cry-anger-culture.html"
+    }
+  ],
+  "market_quotes": [],
+  "source_audit": [
+    {
+      "source_name": "Nature",
+      "source_type": "rss",
+      "url_or_query": "https://www.nature.com/nature.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ScienceDaily",
+      "source_type": "rss",
+      "url_or_query": "https://www.sciencedaily.com/rss/all.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "source_type": "rss",
+      "url_or_query": "https://www.technologyreview.com/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Ars Technica",
+      "source_type": "rss",
+      "url_or_query": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "The Verge",
+      "source_type": "rss",
+      "url_or_query": "https://www.theverge.com/rss/index.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Wired",
+      "source_type": "rss",
+      "url_or_query": "https://www.wired.com/feed/rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "IEEE Spectrum",
+      "source_type": "rss",
+      "url_or_query": "https://spectrum.ieee.org/feeds/feed.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "TechCrunch",
+      "source_type": "rss",
+      "url_or_query": "https://techcrunch.com/feed/",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "NASA Breaking News",
+      "source_type": "rss",
+      "url_or_query": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Phys.org",
+      "source_type": "rss",
+      "url_or_query": "https://phys.org/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Pesquisa FAPESP",
+      "source_type": "rss",
+      "url_or_query": "https://revistapesquisa.fapesp.br/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Tecnoblog",
+      "source_type": "rss",
+      "url_or_query": "https://tecnoblog.net/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "InfoMoney",
+      "source_type": "rss",
+      "url_or_query": "https://www.infomoney.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Vatican News (Português)",
+      "source_type": "rss",
+      "url_or_query": "https://www.vaticannews.va/pt.rss.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ge (Esportes)",
+      "source_type": "rss",
+      "url_or_query": "https://ge.globo.com/rss/ge/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MegaWhat",
+      "source_type": "rss",
+      "url_or_query": "https://megawhat.uol.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Medical Xpress",
+      "source_type": "rss",
+      "url_or_query": "https://medicalxpress.com/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Saúde",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/saude/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Música",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/musica/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Cinema",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/cinema/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Agência Brasil Cultura",
+      "source_type": "rss",
+      "url_or_query": "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Carros",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/carros/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Meio Ambiente",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/meio-ambiente/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    }
+  ],
+  "html_path": "/home/runner/work/novo-nexo-journal/novo-nexo-journal/output/NOVO_NEXO_2027-01-01.html",
+  "pdf_path": null,
+  "edition_type": "real",
+  "ai_enabled": false,
+  "metadata": {}
+}
