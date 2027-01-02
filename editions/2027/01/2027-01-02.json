@@ -1,0 +1,1393 @@
+{
+  "id": "ed_20270102_084614",
+  "created_at": "2027-01-02T08:47:28.704582Z",
+  "period_start": "2027-01-01T08:46:14.250670Z",
+  "period_end": "2027-01-02T08:46:14.250670Z",
+  "timezone": "America/Sao_Paulo",
+  "stories": [
+    {
+      "id": "f7424d432f32d891",
+      "headline": "Plaud diz que um hacker pode ter acessado suas gravações e conversas privadas",
+      "subtitle": "Alguém já gravou você com um gravador de voz Plaud AI?",
+      "body": "É possível que um hacker agora tenha uma gravação completa, transcrição e/ou resumo de IA do que você disse. Plaud acaba de anunciar uma violação de dados, onde um hacker realmente acessou os dados. Plaud é uma das marcas mais populares de gravadores de voz e anotadores autônomos de IA, que pode ter ultrapassado recentemente meio bilhão de dólares em vendas totais.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2027-01-01T21:08:31Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2027-01-01T21:08:31Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.2,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "59be4f6fd4f4fe55",
+      "headline": "Leão XIV: “Bem-vindos ao ano da graça do Senhor”",
+      "subtitle": "Na Solenidade de Maria Santíssima, Mãe de Deus, e no LX Dia Mundial da Paz, o Papa convidou os fiéis a iniciar o novo ano com a santidade da fé e a concretude das boas obras.",
+      "body": "Diante de um mundo sedento de justiça, liberdade e paz, o Pontífice recordou que dos escombros pode surgir \"a civilização do amor\".",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2027-01-01T09:34:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2027-01/papa-leao-xiv-missa-santa-mae-de-deus-1-janeiro-2027.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2027-01-01T09:34:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 80.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2027/01/01/2027-01-01-santa-messa/1798795931979.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "97d3f40181c1ba2c",
+      "headline": "Com feats com Mosquito e Domenico Lancellotti, Arthur Martins programa para abril a edição do álbum 'Dom'",
+      "subtitle": "",
+      "body": "Samba composto por Flavinho Silva, lançado pelo Grupo 100% em 2005 e amplificado por Diogo Nogueira a partir de 2007, “Fé em Deus” ganha a voz do cantor e compositor carioca Arthur Martins em gravação feita com Mosquito, partideiro de alta estirpe. A gravação integra o segundo álbum de Arthur, “Dom”, programado para ser lançado em 30 de abril justamente com foco na faixa feita com Mosquito.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-02T03:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2027/01/02/com-feats-com-mosquito-e-domenico-lancellotti-arthur-martins-programa-para-abril-a-edicao-do-album-dom.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-02T03:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.7,
+      "image_url": "https://s2-g1.glbimg.com/rJVI9gNX6ncnMWWyad1KMQ2y5Ro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/H/X/dvIIjkReSXumBn3KKRMw/copy-of-gabrielaavilela-122.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8093ef18120debb8",
+      "headline": "Adriano Souza vê evolução do Treze, mas cobra melhora no ataque antes da Recopa",
+      "subtitle": "O Treze encerrou a sequência de amistosos de preparação para a temporada 2027.",
+      "body": "Na última quarta-feira (30), o Galo enfrentou o Palmeira-RN, no Estádio Presidente Vargas, e ficou no empate sem gols. Apesar do resultado, o técnico Adriano Souza avaliou positivamente a movimentação da equipe e a adaptação dos jogadores ao novo desenho tático. O comandante alvinegro destacou o entendimento do elenco em relação à nova formação, que ainda não havia sido utilizada pela equipe durante a disputa da Série D e da Copa Paraíba.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2027-01-02T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pb/futebol/times/treze/noticia/2027/01/02/adriano-souza-ve-evolucao-do-treze-mas-cobra-melhora-no-ataque-antes-da-recopa.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-02T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.5,
+      "image_url": "https://s2-ge.glbimg.com/gan8QqwGRnLuRyFFPlYA87Rlcy8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/N/idW1P4T5O3CPmJTV3yCw/adriano-souza-tecnico-treze.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b5d1299a2367a976",
+      "headline": "Foto astronômica do dia: Galáxias no Espaço",
+      "subtitle": "",
+      "body": "A faixa luminosa da luz das estrelas ao longo do plano da nossa galáxia, a Via Láctea, estende-se para além do limite do planeta Terra nesta fotografia da era espacial captada pelo astronauta Don Pettit. Sua câmera, com pouca luz e configurações de longa exposição, foi apontada para a janela de uma espaçonave da tripulação Dragon acoplada à Estação Espacial Internacional em 29 de janeiro de 2025. O posto avançado orbital estava a uma altitude de cerca de 400 quilômetros acima do Oceano Pacífico na época.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2027-01-02T05:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2027-01-02T05:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.2,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=4096&h=2731&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0f5d509cce8ef626",
+      "headline": "O que aprendi ao analisar 26 mil arrependimentos das pessoas ao redor do mundo : e as lições para ter um 2027 melhor",
+      "subtitle": "Daniel Pink nunca imaginou que, em determinado momento da sua pesquisa sobre o arrependimento, se sentiria como se estivesse diante de um gigantesco confessionário global.",
+      "body": "Depois de convidar pessoas de diferentes países a compartilhar algum arrependimento, o escritor se deparou com relatos comoventes. Com a ajuda da psicologia e da neurociência, entre outras disciplinas, ele se propôs a oferecer \"uma nova compreensão da nossa emoção mais incompreendida\". \"Poucas crenças encontram eco tão forte quanto a ideia de que o arrependimento é algo estúpido, que nos faz perder tempo e sabota nosso bem-estar\", escreveu em seu livro O poder do arrependimento.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2027-01-01T12:29:35Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/saude-mental/noticia/2027/01/01/o-que-aprendi-ao-analisar-26-mil-arrependimentos-das-pessoas-ao-redor-do-mundo-e-as-licoes-para-ter-um-2027-melhor.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-01T12:29:35Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.9,
+      "image_url": "https://s2-g1.glbimg.com/TRkddtzWt8Lcjr6kjeYWmGhh18Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/k/v/iQmohHTPWmNPodsgktxA/043b3016-0934-4410-8866-9ef7aa2a5eaf-1-.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "3d4d0ba49d614ed7",
+      "headline": "Elenco do Corinthians se reapresenta para pré-temporada com baixas e valores a receber",
+      "subtitle": "O elenco do Corinthians se reapresenta na manhã deste sábado, no CT Joaquim Grava, para dar início à pré-temporada de 2027.",
+      "body": "Em relação ao último ano, o grupo comandado pelo técnico Clarence Seedorf deve ter pelo menos oito baixas, entre jogadores que encerraram seus contratos e atletas negociados. Hugo Farias, Allan, Matheus Pereira, André Carrillo, André, Jesse Lingard, Pedro Raul e Yuri Alberto não permanecerão no elenco. Hugo, Allan, Matheus Pereira, Carrillo e Lingard tiveram seus contratos encerrados no último dia 31 de dezembro e não chegaram a um acordo para renovar os vínculos.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-02T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2027/01/02/elenco-do-corinthians-se-reapresenta-para-pre-temporada-com-baixas-e-valores-a-receber.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-02T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 78.0,
+      "image_url": "https://s2-ge.glbimg.com/9Z0xUER5IANK_PgjVgODNasaZhI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/9/zv3yx2Qtu9bPGSeu7aEg/captura-de-tela-2026-10-26-191703.png",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "248020279c9ec673",
+      "headline": "Futuro de Alan Patrick no Inter terá nova discussão depois de reapresentação; saiba mais",
+      "subtitle": "O futuro de Alan Patrick no Inter voltará à pauta na retomada dos treinos no começo do novo ano.",
+      "body": "O empresário do meia, André Cury, projeta uma conversa com a nova direção colorada para discutir a situação do jogador. A nova gestão colorada assume nesta segunda-feira, e a tendência é que o encontro ocorra após a posse. Apesar de o capitão ter contrato até o fim de 2027, o clube trata a permanência como improvável. Dono do maior salário do elenco, o camisa 10 tem vencimentos incompatíveis com a atual realidade financeira do Inter.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-02T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2027/01/02/futuro-de-alan-patrick-no-inter-tera-nova-discussao-depois-de-reapresentacao-saiba-mais.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-02T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.7,
+      "image_url": "https://s2-ge.glbimg.com/Ych1cqcQW_vBxElIPhZMQ5mpLn0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/G/2zTppbQ1qNT7a1BkkIPQ/agif26091301110441.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "fe7926723f297963",
+      "headline": "Sem concessões: entenda como rigidez norteia negociações com elenco do Botafogo para 2027",
+      "subtitle": "O Botafogo segue se movimentando nos primeiros dias de 2027 para arrumar a casa de olho na Série B do Brasileirão.",
+      "body": "Internamente, comandado pelo novo CEO do futebol Rodrigo Caetano, o clube reforçou a rigidez na hora de negociar saídas ou permanências de atletas do elenco atual. A postura é de não fazer quaisquer concessões. A nova filosofia alvinegra é simples: quem não se enquadrar no cenário e teto financeiro propostos não terá meios de continuar no clube carioca.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-02T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/02/sem-concessoes-entenda-como-rigidez-norteia-negociacoes-com-elenco-do-botafogo-para-2027.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-02T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 77.7,
+      "image_url": "https://s2-ge.glbimg.com/yRPoB-HYykm1wjtbMg-94OWSLcY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/0/ukziUjSLy4g0jbjufFhQ/55677442704-780ab2b346-k.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "45401e2e7a4fff7a",
+      "headline": "Moçambique. Reitor da UCM condena massacre de Manlia e solidariza-se com vítimas",
+      "subtitle": "",
+      "body": "O ataque armado de 20 de dezembro contra a comunidade cristã de Manlia, na Paróquia São João de Brito, no distrito de Nipepe, província de Niassa, resultou na morte de mais de 30 homens por decapitação, segundo dados avançados pela Igreja Católica em Moçambique e posteriormente confirmados pela Polícia da República.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2027-01-01T16:28:26Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/africa/news/2027-01/mocambique-ucm-terrorismo-deslocados-internos-solidariedade.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2027-01-01T16:28:26Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2027/gennaio/01/jira-03.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "aa8a9168ec2deaaf",
+      "headline": "Papa no Angelus: a paz já existe e é dom de Deus",
+      "subtitle": "No primeiro Angelus de 2027, o Santo Padre convidou os fiéis a olharem uns para os outros com delicadeza e respeito e a caminharem juntos na concórdia.",
+      "body": "A partir do mistério de Maria, Virgem e Mãe, ressaltou a força da fé diante daquilo que humanamente parece impossível. Com essa saudação, o Papa Leão XIV iniciou a oração do Angelus com os fiéis e peregrinos reunidos na Praça São Pedro, ao meio-dia desta sexta-feira (01/01).",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2027-01-01T11:11:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2027-01/papa-angelus-1-janeiro-2027-a-paz-ja-existe-e-e-dom-de-deus.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2027-01-01T11:11:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2027/01/01/2027-01-01-angelus/1798801619759.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "82e08e7dd40bc4b9",
+      "headline": "Moçambique: Papa pede proteção aos cristãos e respeito à liberdade religiosa",
+      "subtitle": "",
+      "body": "Ao final do Angelus deste primeiro dia de janeiro, Leão XIV manifestou profunda dor pelos ataques contra as comunidades cristãs no norte de Moçambique e pediu às autoridades que garantam os direitos fundamentais da população. No 60ª Dia Mundial da Paz, o Pontífice também agradeceu a todos aqueles que trabalham pela reconciliação e pela superação dos conflitos.",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2027-01-01T11:11:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2027-01/papa-leao-xiv-apelo-angelus-mocambique-paz-1-janeiro-2027.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2027-01-01T11:11:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 76.9,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/22/23/1797977563365.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4db5e86ad880cf25",
+      "headline": "Vórtices quânticos exóticos podem ser modelados com bolhas de sabão",
+      "subtitle": "A matemática que descreve uma solução de sabão passando por um obstáculo corresponde ao comportamento quântico.",
+      "body": "Nos fluidos quânticos, um grande número de partículas compartilham um único estado quântico e se comportam como um só, o que lhes permite fluir sem qualquer atrito. A maioria desses fluidos existe apenas em temperaturas próximas do zero absoluto, e as ondas que neles se formam geralmente abrangem meros micrômetros.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2027-01-01T19:01:50Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+          "domain": "arstechnica.com",
+          "quality": "B",
+          "published_at": "2027-01-01T19:01:50Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d7a7fede52e8b547",
+      "headline": "O que esperar na CES 2027",
+      "subtitle": "A maior feira de tecnologia do ano começa na próxima semana, trazendo os principais players do setor a Las Vegas.",
+      "body": "Estaremos no local para ver as melhores demonstrações de produtos, os novos gadgets mais exclusivos e os fracassos mais confusos. É o melhor lugar onde você pode estar para visualizar a tecnologia que essas empresas (em sua maioria) esperam lançar em 2027. No topo de nossa lista de observação: laptops, TVs, dispositivos domésticos inteligentes, wearables e o enorme impulso para a tecnologia de saúde este ano.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2027-01-01T13:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2027-01-01T13:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.2,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "243d04d6554585e6",
+      "headline": "Os SPACs estão de volta e os fabricantes de robôs estão fazendo fila para usá-los",
+      "subtitle": "As fusões com empresas de aquisição de propósito específico foram uma rota preferida para os mercados públicos em 2026.",
+      "body": "Carros-robôs, drones, satélites - você escolhe. Em 2026, as empresas de robótica que tentavam aplicar a sua tecnologia autónoma ao mundo real confrontaram-se com as restrições de capital das suas ambições. Os mercados de ações públicos pareciam fornecer uma resposta.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2027-01-01T17:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
+          "domain": "techcrunch.com",
+          "quality": "B",
+          "published_at": "2027-01-01T17:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.1,
+      "image_url": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "4b01435958ec43df",
+      "headline": "Menos gastos e confiança na manutenção: Cruzeiro comemora 106 anos em nova era da SAF",
+      "subtitle": "O Cruzeiro comemora 106 anos de existência neste sábado, 2 de janeiro de 2027.",
+      "body": "Data em que chega sem contratações para presentear o torcedor, mas com um cenário de projeto que baliza a confiança do clube na retomada de conquistas expressivas com o time profissional masculino. Este é o sexto aniversário comemorado pelo Cruzeiro como SAF. O primeiro, em 2022, estava cercado de incertezas. Ronaldo Fenômeno havia acabado de assumir a gestão e ainda tomava decisões drásticas em meio ao pior momento da história do clube.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-02T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2027/01/02/menos-gastos-e-confianca-na-manutencao-cruzeiro-comemora-106-anos-em-nova-era-da-saf.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-02T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/9-kkorkPZdnuJLW3EPxOZxIbFsk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/Y/17AHPaSFCfdB4rAj01pA/55732707119-f873c994c4-k.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a6fb682d04983f57",
+      "headline": "Veja como os clubes cearenses chegam para a Copinha 2027",
+      "subtitle": "A Copa São Paulo de Futebol Júnior terá início no dia 2 de janeiro e vai contar com a participação de quatro clubes cearenses: Ceará, Fortaleza, Quixadá e Tirol.",
+      "body": "O ge traz aqui como cada equipe chega para a disputa da Copinha. O Ceará vai disputar a Copinha pela 19ª vez. Com 40 jogadores relacionados, sendo o meia Pará (José Kayck), o lateral-esquerdo João Pedro e o atacante Ravi os mais novos do elenco, todos nascidos em 2011, o Alvinegro quer fazer melhor que em 2026, quando foi eliminado nas quartas de final. Comandado pelo técnico Carlos Larocca, o time estreia no dia 4 de janeiro diante do XV de Piracicaba, no Estádio Antônio Soares de Oliveira.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-02T07:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/ce/futebol/noticia/2027/01/02/veja-como-os-clubes-cearenses-chegam-para-a-copinha-2027.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-02T07:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/YOvEITKXuK4iGXvCa4auq1UH2n4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/V/DutjLwSl2meEkHtB8YyA/whatsapp-image-2026-12-21-at-13.32.13.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "5f17a1de1812de89",
+      "headline": "Sport x Decisão: onde assistir ao vivo, horário e escalações",
+      "subtitle": "Sport e Decisão entram em campo às 16h30 deste sábado, na Ilha do Retiro, na estreia de ambas as equipes no Campeonato Pernambucano.",
+      "body": "O ge acompanha os lances da partida no Tempo Real. O Sport começa o estadual utilizando time com atletas da base. Inclusive, o técnico Fábio Matias ainda não fará sua estreia - o treinador do sub-20, Daniel Neri, estará no comando da equipe neste primeiro jogo. O objetivo do clube rubro-negro é emendar o quinto título seguido da competição. O Decisão vive mais um momento de mudanças administrativas, logísticas e estruturais. O clube deixou a cidade de Goiana e renovou o elenco.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-02T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pe/futebol/campeonato-pernambucano/noticia/2027/01/02/sport-x-decisao-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-02T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 76.0,
+      "image_url": "https://s2-ge.glbimg.com/lMVLdcA-DANSV7f77cJPH5LorZ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/d/QCSaQIRBuLBvlERqvddw/agif26091913500689-1-.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "ce5fbe9ed59cdc5f",
+      "headline": "O que você precisa para vender um carro pelo celular e sem reconhecer firma",
+      "subtitle": "Quem pretende vender um carro usado pode economizar tempo e dinheiro com a documentação.",
+      "body": "Por meio do aplicativo CNH do Brasil, antiga Carteira Digital de Trânsito (CDT), comprador e vendedor conseguem assinar a autorização de transferência de propriedade sem precisar reconhecer firma em cartório. O serviço utiliza a conta Gov.br e a biometria facial para confirmar a identidade das partes. No entanto, a disponibilidade da ferramenta depende da integração do Detran de cada estado ao sistema e das condições da documentação do veículo.",
+      "why_it_matters": "",
+      "category": "markets",
+      "category_name": "Mercados e negócios",
+      "published_at": "2027-01-02T08:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/o-que-voce-precisa-para-vender-um-carro-pelo-celular-e-sem-reconhecer-firma",
+          "domain": "infomoney.com.br",
+          "quality": "B",
+          "published_at": "2027-01-02T08:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Transferencia-de-carro.png?fit=1200%2C1200&quality=70&strip=all",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "0962dca999cad348",
+      "headline": "Calcificações em tecidos corporais causadas por patologia universal",
+      "subtitle": "",
+      "body": "O rim, o coração e a mama humanos são órgãos e tipos de tecidos muito diferentes, mas todos sofrem de depósitos de minerais de cálcio associados a doenças, desde pedras nos rins até enrijecimento das válvulas cardíacas, nódulos mamários e cânceres.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2027-01-01T19:00:08Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-calcifications-body-tissues-driven-universal.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2027-01-01T19:00:08Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 75.2,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/calcifications-in-body.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "bb3ace40207bba24",
+      "headline": "Cupom H&R Block: 25% de desconto DIY + Tax Pro Assist",
+      "subtitle": "Economize mais de 25% ao optar pela oferta online gratuita do H&R Block, além de uma revisão fiscal profissional.",
+      "body": "Como se costuma dizer, as únicas coisas das quais você não pode escapar na vida são a morte e os impostos. Pagar seus próprios impostos só ficou mais fácil com o passar dos anos, mas ainda é muito confuso, especialmente com as regras e taxas federais e estaduais sempre em mudança. Para ajudá-lo a descobrir esse processo confuso, escrevi um guia sobre Como pagar seus impostos online e sobre os melhores serviços fiscais.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2027-01-02T06:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/hr-block-coupon",
+          "domain": "wired.com",
+          "quality": "B",
+          "published_at": "2027-01-02T06:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.9,
+      "image_url": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "cea07c2afade18a7",
+      "headline": "Até que respirar seja bom",
+      "subtitle": "“Possível homicídio em uma fazenda”, diz Huxley na tela do mural.",
+      "body": ": Três suspeitos, todos ainda no local. Vamos, Cu. O ar fresco lhe fará bem. Ele assina simultaneamente, seja para bajulá-la ou porque tem filha esta semana e suas mãos estão acostumadas. Cu perdeu o controle de sua agenda, da dela e de algumas outras coisas.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2027-01-01T10:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good",
+          "domain": "technologyreview.com",
+          "quality": "B",
+          "published_at": "2027-01-01T10:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-1238235682-thumb.jpg?resize=1200,600",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e9b48a212c41a9a1",
+      "headline": "Detritos bacterianos podem redefinir os relógios internos das células",
+      "subtitle": "Células diferentes respondem de maneira diferente e não sabemos o que medeia o efeito.",
+      "body": "Em quase todas as células do corpo humano, um punhado de proteínas sobe e desce num ciclo que dura cerca de 24 horas e funciona como um relógio interno. Esses relógios celulares permanecem compatíveis com o mundo exterior, recebendo dicas de coisas como luz, temperatura e horários das refeições.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2027-01-01T17:01:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks",
+          "domain": "arstechnica.com",
+          "quality": "B",
+          "published_at": "2027-01-01T17:01:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "189c59e6da17ac4e",
+      "headline": "Disney comemora o ano novo com trailer completo de Ahsoka S2",
+      "subtitle": "",
+      "body": "\"Tive uma visão. Vi deuses, guerras e o lado negro.\" Não vimos muito sobre a segunda temporada de Ahsoka desde que o primeiro teaser foi lançado durante o evento de fãs D23 do verão passado. Disney + optou por comemorar o ano novo lançando um trailer completo da temporada de oito episódios e parece que o S2 será cheio de ação. Anteriormente: O Jedi Padawan de Anakin Skywalker, Ahsoka foi apresentado como personagem coadjuvante no filme de animação de 2008 Star Wars: The Clone Wars e na série animada subsequente.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2027-01-01T14:11:07Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2",
+          "domain": "arstechnica.com",
+          "quality": "B",
+          "published_at": "2027-01-01T14:11:07Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "563472f94ee2a76d",
+      "headline": "Google aumenta os preços do Pixel 11 em até US$ 350",
+      "subtitle": "O Google aumentou os preços de sua linha Pixel 11, com o modelo de 512 GB passando de US$ 1.019 para US$ 1.099, conforme visto anteriormente por Tom’s Guide e Droid Life.",
+      "body": "Os aumentos de preço impactam mais os modelos Pixel 11 Pro, já que o preço do Pixel 11 Pro básico com 256 GB de armazenamento saltou de US$ 1.099 para US$ 1.199, enquanto a versão de 1 TB agora custa US$ 350 a mais, passando de US$ 1.449 para US$ 1.799. Isto marca mais um aumento de preços na onda de aumentos na indústria tecnológica ao longo do ano passado, à medida que as exigências da IA colocaram pressão sobre os mercados de memória e armazenamento.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2027-01-01T18:03:32Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2027-01-01T18:03:32Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b6a76c51762a6e61",
+      "headline": "Anthropic diz que enviou ‘involuntariamente’ dados de bate-papo e localização para terceiros",
+      "subtitle": "A Anthropic disse que enviou “involuntariamente” títulos de bate-papo e dados de localização de Claude para a plataforma de prevenção de fraudes de terceiros, Sift, por mais de dois anos.",
+      "body": "Em uma atualização na sexta-feira, a Anthropic escreveu que “o Sift não precisa de todos esses dados e não deveríamos tê-los enviado”, conforme relatado anteriormente pela Axios e Business Insider. O site da Sift afirma coletar informações sobre como os usuários interagem com uma plataforma. A admissão ocorre poucos dias depois que a Anthropic removeu um módulo “Umber Finch” do aplicativo de desktop Claude que coletava informações sobre os dispositivos dos usuários em segundo plano.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2027-01-01T16:56:47Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2027-01-01T16:56:47Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "9d7b4427eba07d83",
+      "headline": "TV Brasil exibe nesta sexta especial Pôr do Som, com Daniela Mercury",
+      "subtitle": "",
+      "body": "Para abrir o ano com sucessos do cancioneiro nacional, a música embala a programação da TV Brasil na primeira noite de 2027 com a exibição do especial Pôr do Som nesta sexta-feira (1º), às 21h, direto do Farol da Barra, em Salvador. Sob o comando da cantora e compositora Daniela Mercury, o show é apresentado em parceria com a TVE Bahia, emissora que integra a Rede Nacional de Comunicação Pública (RNCP). O evento ocorre no final da tarde na capital baiana e ganha a telinha da TV Brasil à noite.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2027-01-01T13:53:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Agência Brasil Cultura",
+          "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-exibe-nesta-sexta-especial-por-do-som-com-daniela-mercury",
+          "domain": "agenciabrasil.ebc.com.br",
+          "quality": "B",
+          "published_at": "2027-01-01T13:53:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.4,
+      "image_url": "https://imagens.ebc.com.br/NmlsMBuMRAP4hR3jDXvb0Y3GWcA=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/30/daniela-mercury-no-festival-da-cultura-exibido-em-2024-pela-tv-brasil-01-credito-gilberto-soares-minc-2.jpg?itok=fi0iksNT",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "44b39982e3e40dd3",
+      "headline": "GWM Tank 300 vira flex sem perder a vocação de jipão; g1 testou na cidade e na trilha",
+      "subtitle": "Carros refletem os gostos e as preferências de seus proprietários, sobretudo nos segmentos de preços mais altos.",
+      "body": "Desfilar com um jipão pela cidade é dizer ao mundo, mesmo que de forma indireta, que o motorista gosta de aventura. O GWM Tank 300 PHEV Flex combina um motor elétrico com um 2.0 turbo que pode rodar com etanol ou gasolina. E a possibilidade de abastecer com os dois combustíveis não mudou a personalidade do modelo. A reportagem do g1 testou o SUV tanto nas ruas estreitas da capital paulista quanto nas estradas de terra do interior.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2027-01-02T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Carros",
+          "url": "https://g1.globo.com/carros/noticia/2027/01/02/gwm-tank-300-vira-flex-sem-perder-a-vocacao-de-jipao-g1-testou-na-cidade-e-na-trilha.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-02T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 74.2,
+      "image_url": "https://s2-g1.glbimg.com/KaYaJnrf5MTK1my-L7_jzGN1djA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/9/yLlUFVToCZc93tCzkGTw/editada-01.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a5a789a4bd40a448",
+      "headline": "Pela primeira vez, os cientistas identificam dois tipos de células cerebrais ligadas à depressão",
+      "subtitle": "",
+      "body": "Os cientistas identificaram dois tipos de células cerebrais com atividade genética alterada em pessoas com depressão, revelando perturbações nos sistemas que regulam o humor, o estresse e a inflamação. A descoberta poderia abrir a porta para uma abordagem totalmente nova no tratamento do distúrbio. Pela primeira vez, os cientistas identificaram dois tipos específicos de células cerebrais que apresentam alterações distintas em pessoas com depressão.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2027-01-01T12:53:41Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+          "domain": "sciencedaily.com",
+          "quality": "B",
+          "published_at": "2027-01-01T12:53:41Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.9,
+      "image_url": "https://www.sciencedaily.com/images/1920/human-brain-activity-neuron-close-up.webp",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "760d5485e0bc0010",
+      "headline": "Morte de Arthur Sales: entenda por que pancadas na cabeça podem ser fatais",
+      "subtitle": "",
+      "body": "O atacante brasileiro Arthur Sales, de 24 anos, morreu nesta sexta-feira (1º), cerca de duas semanas depois de sofrer um choque de cabeça durante um treinamento do Mamelodi Sundowns, clube da África do Sul. Revelado pelo Vasco, o jogador passou por uma cirurgia de emergência e estava internado na Cidade do Cabo. O clube confirmou a morte em nota oficial, mas não detalhou as lesões sofridas pelo atleta nem a causa específica do óbito.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2027-01-01T15:58:10Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Saúde",
+          "url": "https://g1.globo.com/saude/noticia/2027/01/01/arthur-sales-entenda-pancada-na-cabeca.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-01T15:58:10Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.4,
+      "image_url": "https://s2-g1.glbimg.com/aU2-NNX8Xh7pw1dcGEV5tKcxYXM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/h/E/4RWC5zRfCS9ZqM7BKkUw/2026-12-12t194910z-1753560049-up1emcc1j1xpg-rtrmadp-3-soccer-intercontinental-pal-mls.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "889d7e58b51a3ab6",
+      "headline": "Mário Jorge Bruno, mestre na captação do som ouvido em discos de samba e de MPB, morre no Rio aos 72 anos",
+      "subtitle": "",
+      "body": "A partir de 1975, Mário Jorge Bruno (22 de junho de 1954 - 28 de dezembro de 2026) foi nome recorrente nas fichas técnicas de álbuns gravados por Alcione, Antonio Carlos & Jocafi, Beth Carvalho (1946 - 2019), Chico Buarque, Ivan Lins, Joanna, Jorge Ben Jor, Maria Creuza, Martinho da Vila, Nana Caymmi (1941 - 2025) e Nelson Gonçalves (1919 - 1998), entre vários outros nomes da MPB e do samba, em jornada que foi de meados da década de 1970 ao fim dos anos 2010.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-01T20:00:08Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2027/01/01/mario-jorge-bruno-mestre-na-captacao-do-som-ouvido-em-discos-de-samba-e-de-mpb-morre-no-rio-aos-72-anos.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-01T20:00:08Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.4,
+      "image_url": "https://s2-g1.glbimg.com/OTMCD8EibUEuyE-5UQpHsYBxPUI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/5/Z/J5D7ubTKaOlWtCLU548w/mariojorgebruno.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c4a6b73ea9f1a6be",
+      "headline": "Primeiro fim de semana do ano terá temporais em várias regiões; onda de calor persiste em parte do país",
+      "subtitle": "O primeiro fim de semana de 2027 deve ser marcado por temporais em diversas regiões do Brasil e pela persistência do calor intenso em parte do país.",
+      "body": "Segundo a Climatempo, a onda de calor que começou em 23 de dezembro perde abrangência nesta sexta-feira (1º), mas deve continuar até pelo menos 7 de janeiro em uma faixa que se estende do interior de São Paulo ao centro-sul do Piauí. Nessas áreas, as temperaturas devem permanecer entre 5°C e 7°C acima da média para esta época do ano. O fim da onda de calor em outras localidades, no entanto, não significa que as temperaturas deixarão de ser elevadas.",
+      "why_it_matters": "",
+      "category": "other",
+      "category_name": "Outros assuntos úteis",
+      "published_at": "2027-01-01T17:50:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2027/01/01/primeiro-fim-de-semana-do-ano-previsao.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-01T17:50:02Z"
+        },
+        {
+          "name": "g1 Meio Ambiente",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2027/01/02/fim-de-semana-previsao-primeiro-ano.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-02T03:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 73.4,
+      "image_url": "https://s2-g1.glbimg.com/8_rng8A2ghYzMtm9eqbrLjU0z5M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/a/j/poQ8BPT3yH72C7DcYupw/imagem-cortada.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "c013ba71c88a920a",
+      "headline": "Nova tecnologia de imagem detecta genes que moldam raízes de soja",
+      "subtitle": "A população global está crescendo e precisamos de alimentos para a sustentar.",
+      "body": "Ao mesmo tempo, as condições meteorológicas extremas estão tornando-se mais frequentes, aumentando a probabilidade de inundações e secas, mesmo nas regiões agrícolas do mundo. E se a solução para estes problemas tiver crescido sob os nossos pés o tempo todo?",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2027-01-01T19:00:04Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2027-01-01T19:00:04Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração. Verificação HTTP retornou código 403; link mantido conforme registro do feed.",
+      "editorial_score": 71.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/new-imaging-technology-5.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "e801bfd746bae028",
+      "headline": "O tempo é tudo no novo design da vacina contra o câncer",
+      "subtitle": "Quando se trata de treinar o sistema imunológico para combater o câncer, devagar e com firmeza pode vencer a corrida.",
+      "body": "Ao aproveitar a nanomedicina estrutural, os cientistas da Universidade Northwestern descobriram que controlar onde e com que rapidez as células imunitárias processam os ingredientes da vacina pode gerar células T mais poderosas no combate ao câncer.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2027-01-01T19:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-cancer-vaccine.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2027-01-01T19:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 71.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/cancer-vaccine-1.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "a6c6d2ebfe47315a",
+      "headline": "A flexibilidade molecular do colesterol “bom” oferece novas pistas sobre a sua função na hipercolesterolemia familiar",
+      "subtitle": "Ter níveis elevados de colesterol “bom” no sangue não implica necessariamente maior proteção contra doenças cardiovasculares.",
+      "body": "Tão importante quanto a quantidade de colesterol transportado pelas lipoproteínas de alta densidade (HDL) é a capacidade dessas partículas de desempenharem suas funções biológicas.",
+      "why_it_matters": "",
+      "category": "health",
+      "category_name": "Saúde e biotecnologia",
+      "published_at": "2027-01-01T14:20:02Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-molecular-flexibility-good-cholesterol-clues.html",
+          "domain": "medicalxpress.com",
+          "quality": "B",
+          "published_at": "2027-01-01T14:20:02Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 71.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/the-molecular-flexibil-1.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "d49ecdb782c2530f",
+      "headline": "Bactérias comuns podem interferir no tempo dos relógios biológicos, segundo novo estudo",
+      "subtitle": "",
+      "body": "Uma nova pesquisa realizada na Universidade da Califórnia, em Santa Cruz, revela que:juntamente com a luz, a escuridão e a hora do dia:as bactérias comuns podem controlar os nossos relógios biológicos. O estudo, a ser publicado em 1º de janeiro na Science Advances, relata que os componentes bacterianos solúveis alteram diretamente os ritmos circadianos, mudando o tempo interno das células dos mamíferos em horas.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2027-01-01T19:00:06Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2027-01-01T19:00:06Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração. Verificação HTTP retornou código 403; link mantido conforme registro do feed.",
+      "editorial_score": 71.7,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/embargoed-common-bacte.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "f233bfbe008551fd",
+      "headline": "Osso de pinguim-imperador encontrado na doca de Antuérpia pode remontar à expedição belga à Antártica de 1890",
+      "subtitle": "",
+      "body": "Em 2008, o colecionador de fósseis Klaus Weiß estava pesquisando os sedimentos dragados da doca Churchill em Antuérpia, na Bélgica, quando se deparou com um osso incomum: a grande vértebra do pescoço de um pinguim-imperador (Aptenodytes forsteri).",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2027-01-01T17:20:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2027-01-01T17:20:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração. Verificação HTTP retornou código 403; link mantido conforme registro do feed.",
+      "editorial_score": 69.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/emperor-penguin-bone-f.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "bf6be9765417345e",
+      "headline": "Os primeiros agricultores da Espanha cozinharam pedra para fazer lâminas há 7.400 anos",
+      "subtitle": "Os primeiros agricultores do nordeste da Espanha tinham acesso a muitas pedras para fazer lâminas.",
+      "body": "O problema deles era fazer com que quebrasse onde eles queriam. Há cerca de 7.400 anos, já estavam resolvendo esse problema cozinhando a rocha a meio do trabalho.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2027-01-01T15:00:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2027-01-01T15:00:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração. Verificação HTTP retornou código 403; link mantido conforme registro do feed.",
+      "editorial_score": 69.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/early-farmers-in-spain-2.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "349769d8446ab60b",
+      "headline": "Repensando a eletrossíntese AC: a corrente contínua pode ser igualmente seletiva e mais eficiente",
+      "subtitle": "",
+      "body": "Durante mais de um século, os químicos que utilizam eletricidade para conduzir reações químicas confiaram principalmente na corrente contínua (CC), na qual a eletricidade flui numa direção e cada eletrodo mantém uma função fixa. Mais recentemente, a corrente alternada (CA), que inverte periodicamente a direção, tem atraído a atenção pelo seu potencial para controlar reações químicas com mais precisão.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2027-01-01T13:20:01Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html",
+          "domain": "phys.org",
+          "quality": "B",
+          "published_at": "2027-01-01T13:20:01Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração. Verificação HTTP retornou código 403; link mantido conforme registro do feed.",
+      "editorial_score": 69.9,
+      "image_url": "https://scx1.b-cdn.net/csz/news/800a/2026/rethinking-ac-electros.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "headlines": [
+    {
+      "id": "f7424d432f32d891",
+      "headline": "Plaud diz que um hacker pode ter acessado suas gravações e conversas privadas",
+      "subtitle": "Alguém já gravou você com um gravador de voz Plaud AI?",
+      "body": "É possível que um hacker agora tenha uma gravação completa, transcrição e/ou resumo de IA do que você disse. Plaud acaba de anunciar uma violação de dados, onde um hacker realmente acessou os dados. Plaud é uma das marcas mais populares de gravadores de voz e anotadores autônomos de IA, que pode ter ultrapassado recentemente meio bilhão de dólares em vendas totais.",
+      "why_it_matters": "",
+      "category": "technology",
+      "category_name": "Tecnologia e inteligência artificial",
+      "published_at": "2027-01-01T21:08:31Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "domain": "theverge.com",
+          "quality": "B",
+          "published_at": "2027-01-01T21:08:31Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 81.2,
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "59be4f6fd4f4fe55",
+      "headline": "Leão XIV: “Bem-vindos ao ano da graça do Senhor”",
+      "subtitle": "Na Solenidade de Maria Santíssima, Mãe de Deus, e no LX Dia Mundial da Paz, o Papa convidou os fiéis a iniciar o novo ano com a santidade da fé e a concretude das boas obras.",
+      "body": "Diante de um mundo sedento de justiça, liberdade e paz, o Pontífice recordou que dos escombros pode surgir \"a civilização do amor\".",
+      "why_it_matters": "",
+      "category": "catholic",
+      "category_name": "Religião católica",
+      "published_at": "2027-01-01T09:34:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "Vatican News (Português)",
+          "url": "https://www.vaticannews.va/pt/papa/news/2027-01/papa-leao-xiv-missa-santa-mae-de-deus-1-janeiro-2027.html",
+          "domain": "vaticannews.va",
+          "quality": "A",
+          "published_at": "2027-01-01T09:34:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 80.7,
+      "image_url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2027/01/01/2027-01-01-santa-messa/1798795931979.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "97d3f40181c1ba2c",
+      "headline": "Com feats com Mosquito e Domenico Lancellotti, Arthur Martins programa para abril a edição do álbum 'Dom'",
+      "subtitle": "",
+      "body": "Samba composto por Flavinho Silva, lançado pelo Grupo 100% em 2005 e amplificado por Diogo Nogueira a partir de 2007, “Fé em Deus” ganha a voz do cantor e compositor carioca Arthur Martins em gravação feita com Mosquito, partideiro de alta estirpe. A gravação integra o segundo álbum de Arthur, “Dom”, programado para ser lançado em 30 de abril justamente com foco na faixa feita com Mosquito.",
+      "why_it_matters": "",
+      "category": "sports_entertainment",
+      "category_name": "Esportes e entretenimento",
+      "published_at": "2027-01-02T03:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "g1 Música",
+          "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2027/01/02/com-feats-com-mosquito-e-domenico-lancellotti-arthur-martins-programa-para-abril-a-edicao-do-album-dom.ghtml",
+          "domain": "g1.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-02T03:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.7,
+      "image_url": "https://s2-g1.glbimg.com/rJVI9gNX6ncnMWWyad1KMQ2y5Ro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/H/X/dvIIjkReSXumBn3KKRMw/copy-of-gabrielaavilela-122.jpg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "8093ef18120debb8",
+      "headline": "Adriano Souza vê evolução do Treze, mas cobra melhora no ataque antes da Recopa",
+      "subtitle": "O Treze encerrou a sequência de amistosos de preparação para a temporada 2027.",
+      "body": "Na última quarta-feira (30), o Galo enfrentou o Palmeira-RN, no Estádio Presidente Vargas, e ficou no empate sem gols. Apesar do resultado, o técnico Adriano Souza avaliou positivamente a movimentação da equipe e a adaptação dos jogadores ao novo desenho tático. O comandante alvinegro destacou o entendimento do elenco em relação à nova formação, que ainda não havia sido utilizada pela equipe durante a disputa da Série D e da Copa Paraíba.",
+      "why_it_matters": "",
+      "category": "world_events",
+      "category_name": "Festas, shows, eventos esportivos, feiras e eventos culturais",
+      "published_at": "2027-01-02T07:00:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "ge (Esportes)",
+          "url": "https://ge.globo.com/pb/futebol/times/treze/noticia/2027/01/02/adriano-souza-ve-evolucao-do-treze-mas-cobra-melhora-no-ataque-antes-da-recopa.ghtml",
+          "domain": "ge.globo.com",
+          "quality": "B",
+          "published_at": "2027-01-02T07:00:00Z"
+        }
+      ],
+      "confidence_level": "limitada",
+      "confirmation_limitation": "Fonte única sem confirmação independente adicional nesta apuração.",
+      "editorial_score": 79.5,
+      "image_url": "https://s2-ge.glbimg.com/gan8QqwGRnLuRyFFPlYA87Rlcy8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/N/idW1P4T5O3CPmJTV3yCw/adriano-souza-tecnico-treze.jpeg",
+      "ai_synthesized": false,
+      "is_demo": false
+    },
+    {
+      "id": "b5d1299a2367a976",
+      "headline": "Foto astronômica do dia: Galáxias no Espaço",
+      "subtitle": "",
+      "body": "A faixa luminosa da luz das estrelas ao longo do plano da nossa galáxia, a Via Láctea, estende-se para além do limite do planeta Terra nesta fotografia da era espacial captada pelo astronauta Don Pettit. Sua câmera, com pouca luz e configurações de longa exposição, foi apontada para a janela de uma espaçonave da tripulação Dragon acoplada à Estação Espacial Internacional em 29 de janeiro de 2025. O posto avançado orbital estava a uma altitude de cerca de 400 quilômetros acima do Oceano Pacífico na época.",
+      "why_it_matters": "",
+      "category": "science",
+      "category_name": "Ciência e pesquisa",
+      "published_at": "2027-01-02T05:05:00Z",
+      "event_date": null,
+      "sources": [
+        {
+          "name": "NASA Breaking News",
+          "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space",
+          "domain": "science.nasa.gov",
+          "quality": "A",
+          "published_at": "2027-01-02T05:05:00Z"
+        }
+      ],
+      "confidence_level": "média",
+      "confirmation_limitation": "Baseado em fonte primária ou de referência única; sem segunda confirmação independente registrada.",
+      "editorial_score": 79.2,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=4096&h=2731&fit=clip",
+      "ai_synthesized": false,
+      "is_demo": false
+    }
+  ],
+  "editorial_summary": "Plaud diz que um hacker pode ter acessado suas gravações e conversas privadas (Tecnologia e inteligência artificial, score 81,2). Alguém já gravou você com um gravador de voz Plaud AI?",
+  "trends": [],
+  "discoveries": [
+    {
+      "title": "Foto astronômica do dia: Galáxias no Espaço",
+      "summary": "A faixa luminosa da luz das estrelas ao longo do plano da nossa galáxia, a Via Láctea, estende-se para além do limite do planeta Terra nesta fotografia da era espacial captada pelo astronauta Don Pettit.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "NASA Breaking News",
+      "source_url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space"
+    },
+    {
+      "title": "Pela primeira vez, os cientistas identificam dois tipos de células cerebrais ligadas à depressão",
+      "summary": "Os cientistas identificaram dois tipos de células cerebrais com atividade genética alterada em pessoas com depressão, revelando perturbações nos sistemas que regulam o humor, o estresse e a inflamação.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm"
+    },
+    {
+      "title": "Nova tecnologia de imagem detecta genes que moldam raízes de soja",
+      "summary": "Ao mesmo tempo, as condições meteorológicas extremas estão tornando-se mais frequentes, aumentando a probabilidade de inundações e secas, mesmo nas regiões agrícolas do mundo.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html"
+    },
+    {
+      "title": "Bactérias comuns podem interferir no tempo dos relógios biológicos, segundo novo estudo",
+      "summary": "Uma nova pesquisa realizada na Universidade da Califórnia, em Santa Cruz, revela que:juntamente com a luz, a escuridão e a hora do dia:as bactérias comuns podem controlar os nossos relógios biológicos.",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+    },
+    {
+      "title": "Osso de pinguim-imperador encontrado na doca de Antuérpia pode remontar à expedição belga à Antártica de 1890",
+      "summary": "Em 2008, o colecionador de fósseis Klaus Weiß estava pesquisando os sedimentos dragados da doca Churchill em Antuérpia, na Bélgica, quando se deparou com um osso incomum: a grande vértebra do pescoço de um pinguim-imperador (Aptenodytes…",
+      "category_name": "Ciência e pesquisa",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html"
+    }
+  ],
+  "market_quotes": [],
+  "source_audit": [
+    {
+      "source_name": "Nature",
+      "source_type": "rss",
+      "url_or_query": "https://www.nature.com/nature.rss",
+      "status": "ERROR",
+      "items_collected": 0,
+      "error_message": "Feed malformado: <unknown>:15:4: not well-formed (invalid token)"
+    },
+    {
+      "source_name": "ScienceDaily",
+      "source_type": "rss",
+      "url_or_query": "https://www.sciencedaily.com/rss/all.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MIT Technology Review",
+      "source_type": "rss",
+      "url_or_query": "https://www.technologyreview.com/feed/",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Ars Technica",
+      "source_type": "rss",
+      "url_or_query": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "The Verge",
+      "source_type": "rss",
+      "url_or_query": "https://www.theverge.com/rss/index.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Wired",
+      "source_type": "rss",
+      "url_or_query": "https://www.wired.com/feed/rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "IEEE Spectrum",
+      "source_type": "rss",
+      "url_or_query": "https://spectrum.ieee.org/feeds/feed.rss",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "TechCrunch",
+      "source_type": "rss",
+      "url_or_query": "https://techcrunch.com/feed/",
+      "status": "OK",
+      "items_collected": 20,
+      "error_message": null
+    },
+    {
+      "source_name": "NASA Breaking News",
+      "source_type": "rss",
+      "url_or_query": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "Phys.org",
+      "source_type": "rss",
+      "url_or_query": "https://phys.org/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Pesquisa FAPESP",
+      "source_type": "rss",
+      "url_or_query": "https://revistapesquisa.fapesp.br/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Tecnoblog",
+      "source_type": "rss",
+      "url_or_query": "https://tecnoblog.net/feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "InfoMoney",
+      "source_type": "rss",
+      "url_or_query": "https://www.infomoney.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Vatican News (Português)",
+      "source_type": "rss",
+      "url_or_query": "https://www.vaticannews.va/pt.rss.xml",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "ge (Esportes)",
+      "source_type": "rss",
+      "url_or_query": "https://ge.globo.com/rss/ge/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "MegaWhat",
+      "source_type": "rss",
+      "url_or_query": "https://megawhat.uol.com.br/feed/",
+      "status": "OK",
+      "items_collected": 30,
+      "error_message": null
+    },
+    {
+      "source_name": "Medical Xpress",
+      "source_type": "rss",
+      "url_or_query": "https://medicalxpress.com/rss-feed/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Saúde",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/saude/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Música",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/musica/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Cinema",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/pop-arte/cinema/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "Agência Brasil Cultura",
+      "source_type": "rss",
+      "url_or_query": "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml",
+      "status": "OK",
+      "items_collected": 10,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Carros",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/carros/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    },
+    {
+      "source_name": "g1 Meio Ambiente",
+      "source_type": "rss",
+      "url_or_query": "https://g1.globo.com/rss/g1/meio-ambiente/",
+      "status": "OK",
+      "items_collected": 25,
+      "error_message": null
+    }
+  ],
+  "html_path": "/home/runner/work/novo-nexo-journal/novo-nexo-journal/output/NOVO_NEXO_2027-01-02.html",
+  "pdf_path": null,
+  "edition_type": "real",
+  "ai_enabled": false,
+  "metadata": {}
+}
